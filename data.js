@@ -1,30 +1,58 @@
 // ====AUTO-GENERATED-START====
-// 마지막 업데이트: 2026-12-04 06:33:23
+// 마지막 업데이트: 2026-12-04 15:30:08
 window.NEWS_DB = [
   {
-    "id": "nbcd9fa2a",
+    "id": "n92ca63d4",
     "category": "IT",
-    "source": "지디넷코리아",
-    "time": "5시간 전",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12Wkd6RjFvUGoxX196WkU5RUEzSXY5elVZQ3dUQmV4dUtTZVlPanV2R3Bnd3UzbGdjdkNmaEF1N1RVREphbzlCNzBWZW1vWWVWbUJqUDhR?oc=5",
-    "title": "젠슨 황 리스크, '탈엔비디아' 부추기나…AWS·구글·오픈AI, AI칩 경쟁 본격화",
+    "source": "YTN",
+    "time": "1시간 전",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wamtSM3ZnTWxMb1VJZ0RPcG5ma3c3Tllza3RMT3ZTNHJ6ZzFXbWNDckQwd3IzWkpObDRheWkxZExPSkdQZ3A4NjlHSWhfb3pQNTV5MEdpTHZoNTd5U2c?oc=5",
+    "title": "중국에 팔린 엔비디아 칩...이란의 미군 기지 공격에 사용?",
     "summary": [
-      "젠슨 황 리스크, '탈엔비디아' 부추기나…AWS·구글·오픈AI, AI칩 경쟁 본격화 지디넷코리아."
+      "중국에 팔린 엔비디아 칩...이란의 미군 기지 공격에 사용? YTN."
     ],
     "chips": [
-      "#AI",
       "#엔비디아"
     ]
   },
   {
-    "id": "nf2bd90db",
+    "id": "n4adf9fce",
     "category": "IT",
-    "source": "알파경제",
+    "source": "ER 이코노믹리뷰",
     "time": "6시간 전",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hTFpLLTJ6YlJvM3RiVmk1THN1Qmh0Z0ZBcnpKQU9yeTdxSzdETFhzNnUwWGI0eVVKY1JJNGo3M1o3MTQyaXU4N2J1Rmh2UmNDMUlCZHFKRHVycElsRV9rVGR5TV9fb1lGQjI1ZDZ3?oc=5",
-    "title": "[심층] 엔비디아·스페이스X ‘우주 AI 데이터센터’ 띄운다…반도체보다 ‘로켓 합금·태양광’서 돈 먼저 돈다",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uLUEyQVlJRldNV2wzSy1Ma1VuNE00ejJKRElDQWV1OUJueWtSNHBtQkxQdkJJb2VCQzM4b3lIdVB2Vi1YMlFxaU90NXdwRmxQREV5cW52UGdlYUJGNnV0Um0tSWQtNERycXE3LQ?oc=5",
+    "title": "돌아온 '인텔맨' 이석희… HBM 신화, 패키징으로 이어간다",
     "summary": [
-      "[심층] 엔비디아·스페이스X ‘우주 AI 데이터센터’ 띄운다…반도체보다 ‘로켓 합금·태양광’서 돈 먼저 돈다 알파경제."
+      "돌아온 '인텔맨' 이석희… HBM 신화, 패키징으로 이어간다 ER 이코노믹리뷰."
+    ],
+    "chips": [
+      "#반도체"
+    ]
+  },
+  {
+    "id": "n8a0f6938",
+    "category": "IT",
+    "source": "디지털데일리",
+    "time": "7시간 전",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xRjRLRUdFLVY5ZWRsLWV6eXExd1d5dm93N2xGQVYtY1pjRjNDbHRQOWRBeXFSRVpmY3AzTjVnaGh2NVRVSjR5SHd3eUhDOU1obXNVMmFPVnJvUURBbXdXU3BLSU0?oc=5",
+    "title": "‘친정’ SK하이닉스 이어 삼성·마이크론까지…이석희 부사장 “HBM 3사 모두 9배 레티클 패키징 탑재”",
+    "summary": [
+      "‘친정’ SK하이닉스 이어 삼성·마이크론까지…이석희 부사장 “HBM 3사 모두 9배 레티클 패키징 탑재” 디지털데일리."
+    ],
+    "chips": [
+      "#반도체",
+      "#SK하이닉스"
+    ]
+  },
+  {
+    "id": "n91285f0d",
+    "category": "IT",
+    "source": "지디넷코리아",
+    "time": "7시간 전",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OcDk3SkgxZVVjcWIzUnZTRGNjWUpQa2hnbUg5VHVFcXpIWG1PdnlpOVpNQ0JoN2lyTDI0dUZYazQ4dEtVZzhIWFhuRTJ1LWg1V25RQVFR?oc=5",
+    "title": "젠슨 황 청문회 여파에도…엔비디아·K-AI 반도체 협력 순항 전망",
+    "summary": [
+      "젠슨 황 청문회 여파에도…엔비디아·K-AI 반도체 협력 순항 전망 지디넷코리아."
     ],
     "chips": [
       "#AI",
@@ -33,11 +61,11 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "n0584477a",
+    "id": "n039fbfc4",
     "category": "IT",
     "source": "VOA 한국어 홈페이지",
-    "time": "9시간 전",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhUlExcDdybnBjM2p2REdwTS1tNnlrUVB1UFQ5SWE3cFV4YWdPV0hPaEs0X28xZDVIc3d3WHNiVUxrai1PdUR1bTM2SjBTWTJY0gFTQVVfeXFMTVE0b01mTmtqb0l5ekRjUzdRSEdMZHFyUzBzRmhuS2VGT0Q1OGhMMDNoUGYyWWxPVmR3TlViZ2drZXhITG94QmdCWHh6enYwM1JmTkU?oc=5",
+    "time": "18시간 전",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RNG9NZk5ram9JeXpEY1M3UUhHTGRxclMwc0ZobktlRk9ENThoTDAzaFBmMllsT1Zkd05VYmdna2V4SExveEJnQlh4enp2MDNSZk5F0gFTQVVfeXFMTVE0b01mTmtqb0l5ekRjUzdRSEdMZHFyUzBzRmhuS2VGT0Q1OGhMMDNoUGYyWWxPVmR3TlViZ2drZXhITG94QmdCWHh6enYwM1JmTkU?oc=5",
     "title": "젠슨 황 엔비디아 CEO 미 상원 청문회 출석…미 AI 반도체 수출통제 강화, 한국 반도체·AI 업계 파장은?",
     "summary": [
       "젠슨 황 엔비디아 CEO 미 상원 청문회 출석…미 AI 반도체 수출통제 강화, 한국 반도체·AI 업계 파장은? VOA 한국어 홈페이지."
@@ -50,11 +78,11 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "nb9784f73",
+    "id": "n42c35756",
     "category": "경제",
     "source": "경향신문",
-    "time": "19시간 전",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kV0NqbVhib0hyZkdKSGUzVGtkc1hQTzlXeE1lZExnT3lYdGNBeUMybUJldEUxdWprbjF1NElvTnpYWmU3QjVkY2Y0cjhSclJFaElOeXF5Q2tBZ0VJeUhz0gFfQVVfeXFMTmRXQ2ptWGJvSHJmR0pIZTNUa2RzWFBPOVd4TWVkTGdPeVh0Y0F5QzJtQmV0RTF1amtuMXU0SW9OelhaZTdCNWRjZjRyOFJyUkVoSU55cXlDa0FnRUl5SHM?oc=5",
+    "time": "1일 전",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqYkgwSzVUQ0djX0I1WGJUd1NsSXJKMWFwem1qRFVDd3M0ZnhuMkZ5TzlTUlA5SmxnenZNb2NMbUNzdW9BTHV6aUlHcHcwSjBRaElKQ3FGX3Fvd9IBX0FVX3lxTE5kV0NqbVhib0hyZkdKSGUzVGtkc1hQTzlXeE1lZExnT3lYdGNBeUMybUJldEUxdWprbjF1NElvTnpYWmU3QjVkY2Y0cjhSclJFaElOeXF5Q2tBZ0VJeUhz?oc=5",
     "title": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저",
     "summary": [
       "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저 경향신문."
@@ -93,48 +121,17 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "n00d6abf3",
-    "category": "IT",
-    "source": "머니투데이",
-    "time": "2일 전",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XOXQ5SzBJM1Zha3d0Y0NLSmZSTW5Qa3hRc1pfZG9PejhVQjVtckhhMzRnZFRGY2VvOVQwcHF2OGk4R2dGY0l0dkpFbzZMNEs2QWZBaWhPaDhDNnFRd21xS0R6SFcwcXhZZkdVQdIBckFVX3lxTE1DbkxxTHRKUUVMek5DWlN4eE1mWHhoajFsN1U1NC1taDNoRFBGaU1Nc2dOU0k4ekx4dlFIaGM3eGJ4NHpkNnk2em9hemdVUjdfNHJPdjFfczJHamJMdmZELUZheHBpOUNXQzBEZXhpMlE0QQ?oc=5",
-    "title": "AI칩 하나에 HBM 24개까지…삼전닉스, 커지는 성장판",
-    "summary": [
-      "AI칩 하나에 HBM 24개까지…삼전닉스, 커지는 성장판 머니투데이."
-    ],
-    "chips": [
-      "#AI",
-      "#반도체"
-    ]
-  },
-  {
-    "id": "nd594620c",
-    "category": "IT",
-    "source": "뉴스핌",
+    "id": "nf636678a",
+    "category": "스포츠",
+    "source": "스포츠타임스",
     "time": "3일 전",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlVEhLcGlUNmxjODRTc0RONUpNcUN4d21oTmNkNzNobWxUbXJQeDE4ZlBvak5rZnRTNXBaY1lfbmNnLVdYS2FWVHVuZ2JfRHhXOG1lOWROTktCUzNz?oc=5",
-    "title": "아마존 AI칩 외판에 HBM 새 판…삼성·SK하이닉스 공급권 재격돌",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wUDd1ZjA4SmRsai01QWlvZnJIbFFTblhFaEpfZDdSTlNpWjBqM0VpNnhScjduRzR5Nm9Bb0x2bVhiRUpfMzNLMFM4X2hTMWprcTZ5V1dMUE5hU3V2YzZ0MGJ0SGU2a1RDdXR4b2JVaTFRQQ?oc=5",
+    "title": "이강인, 세계 스포츠기자 선정 '아시아 최고 축구 선수'...2위 김민재ㆍ11위 손흥민",
     "summary": [
-      "아마존 AI칩 외판에 HBM 새 판…삼성·SK하이닉스 공급권 재격돌 뉴스핌."
+      "이강인, 세계 스포츠기자 선정 '아시아 최고 축구 선수'...2위 김민재ㆍ11위 손흥민 스포츠타임스."
     ],
     "chips": [
-      "#AI",
-      "#반도체",
-      "#SK하이닉스"
-    ]
-  },
-  {
-    "id": "nfdb63cc0",
-    "category": "경제",
-    "source": "업코리아",
-    "time": "7일 전",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CMkFEdXBqQ3dRX0x4c3Y4M00tU1Z3LWxqcjJEWkFIbTNOR2JNUDNXZFllMExnYkdxVUFDNmQybTJSM2VhQWl4MS1WTDdmYmVDMGMzMUZPWC1WN0pYRmdPWFZCWXVxR0M4a1YwSW93?oc=5",
-    "title": "[오늘 증시 전망] 코스피 4,700선 회복했지만 상승폭 축소…27일 외국인 수급·환율이 관건",
-    "summary": [
-      "[오늘 증시 전망] 코스피 4,700선 회복했지만 상승폭 축소…27일 외국인 수급·환율이 관건 업코리아."
-    ],
-    "chips": [
-      "#환율"
+      "#손흥민"
     ]
   },
   {
@@ -153,26 +150,10 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "nb7e6c7fd",
-    "category": "사회",
-    "source": "https://www.newsgb.co.kr/",
-    "time": "9일 전",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jazVaZWlJM2J5YWNjZ0laWTdWa0ZmZTBkWE1nb29pVXF2QlFCNzdHMFVyRG50YVNTdDVmYm5Tbklad3BWWkljZmc3bkZfSXNvQVZZQnByM1NrVVpYazBXeA?oc=5",
-    "title": "강릉시 일자리지원센터, 지역청년 고용 활성화를 위한 구인·구직 만남의 날 운영",
-    "summary": [
-      "강릉시 일자리지원센터, 지역청년 고용 활성화를 위한 구인·구직 만남의 날 운영 https://www.newsgb.co.kr/."
-    ],
-    "chips": [
-      "#채용",
-      "#취업",
-      "#고용"
-    ]
-  },
-  {
     "id": "n1dfabbf3",
     "category": "부동산",
     "source": "뉴스핌",
-    "time": "9일 전",
+    "time": "10일 전",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SWGtlNU5OTkxTUkdDS2l2dmVWZmd2dnVsbE5LanJBcmRhZnBMbHRkMG10aktXMHZsX0tQNHB1ZEd6QTAyazRTTUhOcmZTVk5BTzFEOF9zODVQb2oz?oc=5",
     "title": "서울 집값 상승폭 반토막…전세 매물 줄고 분양도 급감",
     "summary": [
@@ -200,84 +181,40 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "nc29dfbb1",
+    "id": "nf8efe27f",
     "category": "사회",
-    "source": "더코리아",
-    "time": "13일 전",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGVWVtOENPSzNxaTA2cXprTjBtQW90MFlZRkdCUlNkSlNLaXdxaGhPX1NiNHZueGpOWnpaNFpzZXB6TncyUWh1dGNOSQ?oc=5",
-    "title": "수원특례시, 11월 ‘구인·구직의 날’ 개최 > 뉴스",
+    "source": "경기일보",
+    "time": "36일 전",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05TWdiUnFocFlmYXhjblZpSHpKeERDVzZkUUk4dTI4V3BZTUtsbkFGdGVyZEU3YW5ram9lNDJIbmM1QTAwZEIzVlQ5ZUFLR28yRVR2b2xxWXNQa2s?oc=5",
+    "title": "경동대 취업박람회에 700여명 몰려… 뜨거운 구직열기",
     "summary": [
-      "수원특례시, 11월 ‘구인·구직의 날’ 개최 > 뉴스 더코리아."
+      "경동대 취업박람회에 700여명 몰려… 뜨거운 구직열기 경기일보."
     ],
     "chips": [
-      "#채용",
       "#취업"
     ]
   },
   {
-    "id": "n7dc9ec31",
-    "category": "IT",
-    "source": "캐어유 뉴스",
-    "time": "20일 전",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FQ29uMHRGaTg2X3pHV2loLXpIdGpsLXZPcHdLNUh1TnBIQUJERnAzR1pBNTdIN2JYOUV5ME1LSGRTQ0c3MF8xbEV4RjlORE9NM2tFTDFpU3loeFRtZjYzSmRteXN0Z1BWZEVTbWxR?oc=5",
-    "title": "될성부른 AI 스타트업에 100억 원 이상, 정부가 2030년까지 유니콘 20곳 키웁니다",
+    "id": "nb16c3b86",
+    "category": "사회",
+    "source": "한국경제",
+    "time": "66일 전",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WRTVrbjVJTjdrdkI0WVZYc2RzdHdzRXZWT2daLVRRWkxKaDd6RmpOb2xlQlBiX2lLY2VaRjF2c25SbmlMN0s1RkNDYW9pSmlndlpkLW9BUldwQQ?oc=5",
+    "title": "\"경력직만 뽑고 AI가 일자리 대체\"…청년 구직자 '취업 한파' 체감",
     "summary": [
-      "될성부른 AI 스타트업에 100억 원 이상, 정부가 2030년까지 유니콘 20곳 키웁니다 캐어유 뉴스."
+      "\"경력직만 뽑고 AI가 일자리 대체\"…청년 구직자 '취업 한파' 체감 한국경제."
     ],
     "chips": [
       "#AI",
-      "#스타트업"
-    ]
-  },
-  {
-    "id": "n3a4ded83",
-    "category": "사회",
-    "source": "뉴스핌",
-    "time": "21일 전",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wdmo3ZnFVYXItS0tzNzZjY2FrS1pLNDlRNFpvU2doZUZ2WFpMakRzOXN3TnpSM0RBVGxVZWcyYkFkRHBtOEV5SWk4M0pZcDlNSk53enc5SmVKOVJ2?oc=5",
-    "title": "진로 상담부터 일자리 연계까지...정부, 청년 구직·서비스 현장 점검",
-    "summary": [
-      "진로 상담부터 일자리 연계까지...정부, 청년 구직·서비스 현장 점검 뉴스핌."
-    ],
-    "chips": [
       "#취업",
       "#고용"
-    ]
-  },
-  {
-    "id": "n40b2269d",
-    "category": "IT",
-    "source": "플래텀(Platum)",
-    "time": "23일 전",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zTEZ5QXpJQzlmQmRPaHgzUGJCbFJ0UWM4eVNKTnpGcFJlM2lEeDZwSWdyR21KdU1XTFVHNnA1Z0d2N1Njdnh2Sw?oc=5",
-    "title": "될성부른 AI 스타트업 골라 유니콘까지 끌고 간다, 정부 ‘Beyond유니콘’ 전략",
-    "summary": [
-      "될성부른 AI 스타트업 골라 유니콘까지 끌고 간다, 정부 ‘Beyond유니콘’ 전략 플래텀(Platum)."
-    ],
-    "chips": [
-      "#AI",
-      "#스타트업"
-    ]
-  },
-  {
-    "id": "na01961f6",
-    "category": "스포츠",
-    "source": "위키트리",
-    "time": "23일 전",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JRDFSaDF5ZlBidEhtU2hfd1E3aTRhTm9PNk0xSUVjVVJxcXZJcTdoNU9PY0ZnOTNKM3U4OTlERklxQzNuWmt6dVJkZUVvVHFGNEgzbE53?oc=5",
-    "title": "손흥민 2위, 김연경 3위…11월 스포츠 스타 브랜드 평판 1위는 '이 사람'",
-    "summary": [
-      "손흥민 2위, 김연경 3위…11월 스포츠 스타 브랜드 평판 1위는 '이 사람' 위키트리."
-    ],
-    "chips": [
-      "#손흥민"
     ]
   },
   {
     "id": "na6d22b09",
     "category": "스포츠",
     "source": "경기일보",
-    "time": "72일 전",
+    "time": "73일 전",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11U1hseFNuTzV6YUoyOWxkOURqZjlTV1FEWEo1S09LazhsM2FnNTRLQk4zWjVETkZXLXphOHRxMldQazEzMVhJN2RLV3p5MUphUThhYmZvOE41R1U?oc=5",
     "title": "추석 연휴, 프로야구·축구 현장도 열기 ‘팔팔’",
     "summary": [
@@ -288,25 +225,53 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "ndc7276da",
-    "category": "경제",
-    "source": "한국경제",
-    "time": "116일 전",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xdDBfZHgzbmV6S3pySWJnV3N0T1hKeHZBbGdGRTNyUFJMWXd6SDFjUE5oTGtsallEaXNUbmtVdW42T1FvX0o2WUNTU2ZIODJQaU5UMmU0VFZXdw?oc=5",
-    "title": "미 고용 쇼크 주식시장엔 호재…환율 하락 영향도 주목",
+    "id": "n6c4859cd",
+    "category": "사회",
+    "source": "연합뉴스",
+    "time": "86일 전",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjajZ4SGVkMFFpSy04Q0ZfWDhINjVaN1ljdERjQ0JPNF9ESHctcGJ0NzJZZFBQMU1YUmZNTE00MVREMGN4bDlDWVFENmFRa3V2R0NPa0ZKY0FUQnfSAWBBVV95cUxNVXNSZmw5Q1NpbkVuOTVUdUtIc0VYVVZiWTl6TWdTeXltajJta3RHZkRJOC1vY1h3bjdSMGUzTzJqZDdwekI1anhTX3R3aU1WdmtOamVIelZqQ0F3c2ZDZUI?oc=5",
+    "title": "정부 \"청년 '쉬었음' 감소세…훈련-구직-취업사다리 복원 신호\"(종합)",
     "summary": [
-      "미 고용 쇼크 주식시장엔 호재…환율 하락 영향도 주목 한국경제."
+      "정부 \"청년 '쉬었음' 감소세…훈련-구직-취업사다리 복원 신호\"(종합) 연합뉴스."
     ],
     "chips": [
-      "#환율",
-      "#고용"
+      "#취업"
+    ]
+  },
+  {
+    "id": "n9e2a4d38",
+    "category": "경제",
+    "source": "KB Think",
+    "time": "99일 전",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fQy1DZnp0bUZyT1VRSW44ZTB2WF91c19YOTFicTFpYXpQdFJiZ0NjOUNaM1JhT1JBYzRTYkNVWXdTaUtKUWlLUFd1SjJvQXBaanNQZGFKbGxvaUV5UklaSDEtX2ZGenNsSnlHQl9Ma015UQ?oc=5",
+    "title": "달러-원, 금통위 종료 후 1,380원대 초반…한은 총재 \"환율 어느 정도 안정\"(상보)",
+    "summary": [
+      "달러-원, 금통위 종료 후 1,380원대 초반…한은 총재 \"환율 어느 정도 안정\"(상보) KB Think."
+    ],
+    "chips": [
+      "#환율"
+    ]
+  },
+  {
+    "id": "nabfa15b0",
+    "category": "경제",
+    "source": "YTN",
+    "time": "177일 전",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50bVBaMGNlWG1LRkQ2OEh1YUF0cjlWc1EwdS1URDE1ZzJpajQzYmtTdUpGZk9yOWc0V1REZF9fNmVWOU4yVFVhbzhtQzNzMUg3b0ZfVkhVd1dxVGl0OXc?oc=5",
+    "title": "\"韓 적정 환율은 얼마일까?\" 환율 vs 금리 vs 증시 상관관계 집중해부",
+    "summary": [
+      "\"韓 적정 환율은 얼마일까?\" 환율 vs 금리 vs 증시 상관관계 집중해부 YTN."
+    ],
+    "chips": [
+      "#금리",
+      "#환율"
     ]
   },
   {
     "id": "n63ba87d2",
     "category": "스포츠",
     "source": "푸드투데이",
-    "time": "188일 전",
+    "time": "189일 전",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxY0FXel9BcGxKWkVUN1VXUXFMXzdicTdxQ0pHUnhzOHZmejQ5dGMtYmVmSk1JT2tvY3p0OFd1YnVieFMyOUlxUmNJUzZuSzg3NmlvX0hTU2Z1VVBxd01fWEtzSQ?oc=5",
     "title": "‘손흥민 월드콘.KBO몽쉘’ 축구.야구팬 다 잡자...롯데웰푸드, 스포츠마케팅 총력",
     "summary": [
@@ -318,321 +283,349 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "n018e9dd2",
-    "category": "경제",
-    "source": "테크M",
-    "time": "방금 전",
-    "url": "https://www.techm.kr/news/articleView.html?idxno=158078",
-    "title": "불닭이 쌓은 '10억달러 수출 탑'...내수 넘어 수출 효자로 성장한 K푸드",
-    "summary": [
-      "한국 식품기업들이 해외에서 성장의 보폭을 넓히고 있다.",
-      "삼양식품이 불닭 브랜드를 앞세워 식품업계 최초로 '10억불 수출의 탑'을 받은 가운데, 라면에서 과자·소스·쌀가공식품으로 수출 품목도 다양해지고 있다.",
-      "국내에서 생산한 제품의 수출을 늘리고 현지 유통망을 확충하면서 K푸드가 식품산업의 성장을 이끄는 모습이다.4일 삼양식품은 서울 강남구 코엑스에서 열린 '제63회 무역의 날' 기념식에서 식품업계 최초로 '10억불 수출의 탑'을 받았다고 밝혔다."
-    ],
-    "chips": [
-      "#수출"
-    ]
-  },
-  {
-    "id": "nde9946c1",
-    "category": "스포츠",
-    "source": "테크M",
-    "time": "방금 전",
-    "url": "https://www.techm.kr/news/articleView.html?idxno=158076",
-    "title": "[AGF 26] 서브컬처 강자 위메이드커넥트...신작 '오즈' 첫 공개에 팬들 '환호'",
-    "summary": [
-      "위메이드커넥트가 국내 최대 애니메이션·게임 축제 'AGF 26'에 참가해 서브컬처 팬들의 이목을 사로잡고 있다.",
-      "기존 인기작부터 출시를 앞둔 신작까지 한 자리에 선보이며 이용자 접점 확대에 나서는 모습이다.",
-      "특히 이번 행사에서 처음 공개한 신작 '오즈'를 비롯해 게임별 특색을 살린 체험 콘텐츠와 굿즈 이벤트를 마련하면서 현장 관람객들의 발길을 이끌고 있다.위메이드커넥트는 4일 경기도 고양시 킨텍스 제1전시장에서 개막한 AGF 26에 참가해 부스."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "nde1516e6",
+    "id": "nd334c079",
     "category": "IT",
-    "source": "테크M",
-    "time": "방금 전",
-    "url": "https://www.techm.kr/news/articleView.html?idxno=158072",
-    "title": "AI 기업부터 데이터센터까지...신세계, 미래 성장동력 키운다",
+    "source": "데일리대구경북뉴스",
+    "time": "259일 전",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAycjB1OVI4eEllUGxIZ2hOYkZUOWtUc0luRlNfa3pESV82c25pcXZJbWhUN1RacTctZUhsc3RsM1FINFVlRk14ckVfRWgwYXA5MmRKRWRxVUxEQk9odlBmQUhTcnAzdw?oc=5",
+    "title": "경산시, 딥테크 벤처창업 혁신 거점‘임당유니콘파크’조성 공사 현장 점검",
     "summary": [
-      "신세계그룹이 해외 인공지능(AI) 기업 투자와 국내 데이터센터 사업을 병행하며 미래 성장동력 확보에 나서고 있다.",
-      "유망 기술기업과의 접점을 넓히고 AI 인프라와 서비스를 새로운 사업으로 키우는 한편, 유통 현장의 생산성 개선에도 AI를 활용한다는 구상이다.4일 신세계그룹에 따르면 이마트 산하 미국 벤처투자법인 퍼시픽얼라이언스벤처스(PAV)는 지난 6월 자체 자금과 운용 중인 펀드 자금을 활용해 AI 스타트업 프로메테우스에 투자했다."
+      "경산시, 딥테크 벤처창업 혁신 거점‘임당유니콘파크’조성 공사 현장 점검 데일리대구경북뉴스."
     ],
     "chips": [
-      "#AI",
       "#스타트업"
     ]
   },
   {
-    "id": "ncc95c029",
+    "id": "nbc27bc5a",
+    "category": "IT",
+    "source": "연합뉴스",
+    "time": "282일 전",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UNnlsSTY5eHFYNEZ6ZktBM216dFF6Q0J5Z1NVYm56M3A2TUFNMDM0U081NTNsZVNJTy1MWklmVGc0cEdLVk5NRHFiTWtHbmx2b2ItSkVEV1A2ZFnSAWBBVV95cUxOV3Z3V2F3aWJvV3dDNDc4OXpfRmpyaDgtaExGWC1ZTUxvX2M4ZVZPNC1rZHpQeUtSNXlIZjc0dHdGWTdfUXpJQXdac1lZU3Mza3NvdHVweFFNYXhmdDMyZWs?oc=5",
+    "title": "스타트업·벤처를 유니콘으로…전북도, '창업 천국' 구상 발표",
+    "summary": [
+      "스타트업·벤처를 유니콘으로…전북도, '창업 천국' 구상 발표 연합뉴스."
+    ],
+    "chips": [
+      "#스타트업"
+    ]
+  },
+  {
+    "id": "n5ec51aeb",
     "category": "스포츠",
     "source": "테크M",
     "time": "방금 전",
-    "url": "https://www.techm.kr/news/articleView.html?idxno=158071",
-    "title": "[AGF 26] 韓·中·日 서브컬처 게임 총출동...캐릭터·세계관으로 팬심 잡기 '후끈'",
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158093",
+    "title": "[AGF 26] 네오위즈 '브라운더스트2', 겨울 추위 녹이는 '뜨거운 크리스마스' 선사",
     "summary": [
-      "한국과 중국, 일본의 서브컬처 게임들이 국내 최대 애니메이션·게임 축제 'AGF 26'에 총출동했다.",
-      "각국 게임사들은 게임 콘텐츠를 알릴 수 있는 부스를 꾸리고 인기 캐릭터와 세계관을 앞세워 국내 팬들과의 접점을 넓히고 있는 모습이다.",
-      "4일 경기도 고양시 킨텍스 제1전시장에서 개막한 AGF 26에는 각국을 대표하는 서브컬처 장르의 게임들이 대거 부스를 꾸리고 관람객들을 맞이하고 있다."
+      "네오위즈를 대표하는 장수 인기 서브컬처 게임 '브라운더스트2'가 4일 경기도 고양시 킨텍스에서 열린 'AGF 26' 현장에 참가하고 팬들의 애정에 화답하기 위한 각종 무대 프로그램, 체험 이벤트 등 추위를 잊게 만드는 '열정적인 크리스마스'를 팬들에게 선물했다.",
+      "올해로 3년 연속 AGF를 찾은 브라운더스트2는 올해 현장을 '크리스마스 타운'의 모습으로 마련했다.",
+      "게임 속 주요 인기 캐릭터들이 크리스마스에 어울리는 복장을 입은 모습이 현장의 전면."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "n2600f739",
-    "category": "사회",
-    "source": "뉴시스",
-    "time": "1분 전",
-    "url": "https://www.newsis.com/view/NISX20261204_0003896354",
-    "title": "\"님비·핌피 벗어나야…갈등조정, 행정통합 성공의 관건\"",
+    "id": "nde80f638",
+    "category": "스포츠",
+    "source": "테크M",
+    "time": "방금 전",
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158089",
+    "title": "[AGF 26] \"팬들과 함께 스트리밍 문화 만들죠\"...서브컬처 생태계 확장 시동거는 SOOP",
     "summary": [
-      "[무안=뉴시스]맹대환 기자 = 전남광주통합특별시의회 의원들이 사상 첫 광역행정 통합에 따른 지역 간 갈등 조정이 상생의 첫 단추임을 강조했다.",
-      "김송식(더불어민주당·구례) 의원은 4일 통합시의회 전남청사 본회의장에서 5분 자유발언에서 \"갈등의 상처를 보듬고 서로의 손을 맞잡을 때 비로소 하나된 전남광주통합특별시로 거듭날 수 있다\"고 밝혔다.",
-      "김 의원은 국립의과대 유치에 따른 목포대와 순천대, 서부권과 동부권의 갈등을 언급하며 \"동부권은 오랜시간."
+      "\"서브컬처와 스트리밍 플랫폼은 팬들이 함께 문화를 만들어 나가는 공통점이 있어요\"4일 SOOP은 경기도 고양시 킨텍스에서 열린 'AGF 26' 현장에 부스를 꾸리고 기자간담회를 통해 이같은 의미를 전했다.",
+      "AGF에 처음 참가하는 SOOP은 부스를 찾은 팬 모두에게 특별한 추억을 선사하는 한편, 현장 반응을 토대로 향후 게임사와의 협업 등 서브컬처와 함께하는 다양한 기회를 모색한다는 계획이다.",
+      "이날 기자간담회에는 신현석 SOOP 게임스트리머사업본."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "n053295b8",
-    "category": "경제",
-    "source": "뉴시스",
-    "time": "1분 전",
-    "url": "https://www.newsis.com/view/NISX20261204_0003896365",
-    "title": "[속보]원·달러 환율, 1.4원 오른 1322.7원 마감",
-    "summary": [],
-    "chips": [
-      "#환율"
-    ]
-  },
-  {
-    "id": "n3b095b9c",
-    "category": "사회",
-    "source": "머니투데이",
-    "time": "2분 전",
-    "url": "https://www.mt.co.kr/politics/2026/12/04/2026120411141619151",
-    "title": "'조희대 탄핵' 다음주 분수령...국민의힘 '전면전' 예고, 반사이익 기대",
+    "id": "n15a95bfe",
+    "category": "스포츠",
+    "source": "테크M",
+    "time": "방금 전",
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158091",
+    "title": "[AGF 26] 킨텍스에 고양이가 가득, 네오위즈 '고양이와 스프' 오프라인 접점 확대",
     "summary": [
-      "[the300] 민주당 9일 의총에서 탄핵소추안 보고...이르면 15일 처리도 가능 국민의힘 국회 전면 보이콧 등 검토...중도층 눈 돌릴 계기로 판단 더불어민주당이 조희대 대법원장 탄핵소추안을 오는 9일 의원총회에 보고하기로 하면서 여야가 다시 극한 대치에 돌입할 전망이다.",
-      "조 대법원장 탄핵에 대한 중도층 여론이 우호적이지 않은 데다 사법부의 반발도 거세지고 있는 만큼 국민의힘의 대여 공세가 한층 강화될 것으로 보인다."
+      "네오위즈는 4일 경기도 고양시 킨텍스에서 열린 'AGF 26' 현장에 참가하고 자사의 인기작 '고양이와 스프' 팬들을 위한 특별한 현장을 제공했다.",
+      "귀여운 고양이들로 가득한 부스가 각종 현장 체험, 굿즈 등으로 방문객들의 발길을 이끌었다.고양이와 스프는 킨텍스 제1전시장에서 부스를 마련하고 이용자들과 오프라인에서 만나는 접점을 확대했다.",
+      "네오위즈 측은 \"이용자들에게 따뜻한 연말 선물을 전하고자 행사에 참가해 다양한 이벤트를 마련했다\"고 전했다."
     ],
     "chips": [
-      "#정치"
+      "#뉴스"
     ]
   },
   {
-    "id": "n1711d6e4",
+    "id": "n53feea5a",
+    "category": "스포츠",
+    "source": "테크M",
+    "time": "방금 전",
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158092",
+    "title": "[AGF 26] 출시 첫 오프라인 나들이 '아주르 프로밀리아'...넥슨, 풍성한 이벤트로 팬덤 소통 확장",
+    "summary": [
+      "넥슨이 지난달 정식 출시한 '아주르 프로밀리아'를 들고 국내 최대 애니메이션·게임 축제 'AGF 26'을 찾았다.",
+      "출시 이후 오프라인에서 첫 만나는 아주르 프로밀리아를 통해 게임 속 판타지 세계관을 현실 공간에 구현하고 다양한 프로그램을 통해 관람객들과 소통하는 모습이다.",
+      "넥슨은 4일 경기도 고양시 킨텍스 제1전시장에서 개막한 AGF 26에 참가해 '아주르 프로밀리아'를 이용자들에게 소개했다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n81f65e13",
+    "category": "사회",
+    "source": "연합뉴스",
+    "time": "5분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261204178500079",
+    "title": "美 해상봉쇄 속 이란, 유라시아 정상회의 개최…육로교역에 사활",
+    "summary": [
+      "(카이로=연합뉴스) 김상훈 특파원 = 이란이 미국의 해상 봉쇄와 전방위 제재에 맞서 돌파구를 모색하기 위해 4일(현지시간) 수도 테헤란에서 제1..."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n35e05a52",
     "category": "IT",
-    "source": "뉴시스",
-    "time": "2분 전",
-    "url": "https://www.newsis.com/view/NISX20261204_0003896359",
-    "title": "[속보]삼성전자·SK하이닉스 6%대 동반 급락 마감",
+    "source": "연합뉴스",
+    "time": "6분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261204175051072",
+    "title": "\"SK하이닉스, 美뉴욕주 60조원 규모 낸드 공장 계획 철회\"(종합)",
     "summary": [
-      "[서울=뉴시스] 박주연 기자 = 후속 기사가 이어집니다.",
-      "◎공감언론 뉴시스 pjy@newsis.com."
+      "(뉴욕=연합뉴스) 임수정 특파원 = SK하이닉스가 미국 뉴욕주에 450억달러(59조4천억원) 규모의 낸드플래시 메모리 반도체 공장을 건설하려던 ..."
     ],
     "chips": [
-      "#삼성전자",
+      "#반도체",
       "#SK하이닉스"
     ]
   },
   {
-    "id": "n87d13625",
-    "category": "IT",
-    "source": "뉴시스",
-    "time": "2분 전",
-    "url": "https://www.newsis.com/view/NISX20261204_0003896358",
-    "title": "[평택소식]인공지능 활용 초등생 50명 '바른 자세 체험' 등",
-    "summary": [
-      "[평택=뉴시스] 정숭환 기자 = 경기 평택시는 관내 초등학교 5~6학년 학생 50명을 대상으로 'AI 기반 아동·청소년 바른 자세 체험'을 진행했다고 4일 밝혔다.",
-      "이번 체험은 스마트기기 사용 증가와 신체활동 부족 등으로 성장기 아동·청소년의 자세 불균형 문제가 우려됨에 따라 자신의 체형과 자세 상태를 확인하고 올바른 자세의 중요성을 직접 경험할 수 있도록 진행됐다.",
-      "시는 성장기 아동·청소년이 스스로 자신의 신체 상태에 관심을 갖고 바른 자세와."
-    ],
-    "chips": [
-      "#AI",
-      "#교육"
-    ]
-  },
-  {
-    "id": "n1ba34de5",
+    "id": "n6e528053",
     "category": "사회",
-    "source": "동아일보",
-    "time": "3분 전",
-    "url": "https://www.donga.com/news/People/article/all/20261204/135144236/1",
-    "title": "세종-블랙솔트, 법률·위기관리 통합서비스 구축 MOU 체결[온라인 라운지]",
-    "summary": [
-      "법무법인 세종(대표변호사 오종한)과 위기관리 전문회사 주식회사 블랙솔트(대표이사 제갈 정)가 기업 및 기관 복합 위기에 공동 대응하는 차원으로 3일 법률 위기관리 통합서비스 구축을 위한 업무협약(MOU)를 체결했다고 4일 밝혔다.이번 MOU에 따라 세종은 입법전략자문팀을 중심으로 고객의 규제 현안과 복합 위기 사안에 대한 법률적 해결을 지원할 예정이다.",
-      "블랙솔트는 국회 입법 동향과 정부 규제기관의 정책 동향 등 정무 환경 분석을 비롯해 이해관계."
-    ],
-    "chips": [
-      "#정책",
-      "#정치",
-      "#환경"
-    ]
-  },
-  {
-    "id": "n2b391c5c",
-    "category": "경제",
     "source": "머니투데이",
-    "time": "3분 전",
-    "url": "https://www.mt.co.kr/estate/2026/12/04/2026120415281133213",
-    "title": "국립항공박물관 누적 관람객 200만 돌파...올 상반기에만 25만 명",
+    "time": "7분 전",
+    "url": "https://www.mt.co.kr/society/2026/12/05/2026120500072464892",
+    "title": "'선거물품 입찰비리' 업체 대표 3명 구속영장 기각…\"범죄소명 부족\"",
     "summary": [
-      "국립항공박물관은 누적 관람객이 200만 명을 돌파했다고 4일 밝혔다.",
-      "2020년 7월 문을 연 박물관은 2024년 누적 관람객 100만명을 기록한 뒤 2년 만에 100만명을 더 모았다.",
-      "특히 올해 상반기 관람객은 25만명으로 지난해 같은 기간보다 35% 늘었다."
-    ],
-    "chips": [
-      "#교육"
-    ]
-  },
-  {
-    "id": "n8693db52",
-    "category": "경제",
-    "source": "아시아경제",
-    "time": "4분 전",
-    "url": "https://view.asiae.co.kr/article/2026120415283634674",
-    "title": "[속보] 법원 '평양 무인기' 윤석열·김용현·여인형에 \"공동정범\"",
-    "summary": [
-      "[속보] 법원 '평양 무인기' 윤석열·김용현·여인형에 \"공동정범\"."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "na82ad077",
-    "category": "사회",
-    "source": "연합뉴스",
-    "time": "4분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261204105751004",
-    "title": "'최민희 딸 결혼 화환요구' 발언 이진숙 위증 혐의 조사 불발(종합)",
-    "summary": [
-      "(서울=연합뉴스) 전재훈 기자 = 국민의힘 이진숙 의원이 방송통신위원장 시절 국정감사에서 '최민희 당시 국회 과학기술정보방송통신위원장 측으로부터..."
+      "(상보) 선거관리위원회 직원들과 공모해 150억원 규모의 선거물품 입찰을 방해한 혐의를 받는 공급 업체 대표 등 3명이 구속을 면했다.",
+      "부동식 서울중앙지법 영장전담 부장판사는 4일 입찰방해 등 혐의를 받는 선거용품조합 대표 노모씨와 기표대 등 선거물품 제작 업체 대표 송모씨, 관내 사전투표함 등 또 선거물품 제작 업체 대표 한모씨에 대해 구속영장을 기각했다.",
+      "부 부장판사는 \"범죄혐의에 대한 소명이 부족하고 수사 경과나 현재까지 수집된 증거자료."
     ],
     "chips": [
       "#정치"
     ]
   },
   {
-    "id": "ne2789f9e",
-    "category": "경제",
-    "source": "머니투데이",
-    "time": "4분 전",
-    "url": "https://www.mt.co.kr/living/2026/12/04/2026120415132851630",
-    "title": "새는 수수료 막는다...G마켓, 판매자 정산 직접수행 전환",
+    "id": "n354c1204",
+    "category": "사회",
+    "source": "연합뉴스",
+    "time": "8분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261204178652004",
+    "title": "'선거용품 입찰비리' 구속영장 기각…선관위특검 수사 난항(종합)",
     "summary": [
-      "G마켓이 외부 업체에 위탁해 온 판매자 정산 업무를 직접 수행한다.",
-      "개정 전자금융거래법 시행으로 전자지급결제대행(PG)업 등록 없이도 자체적으로 판매자 정산 업무를 수행할 수 있게 되면서다.",
-      "외부업체에 지급한 수수료를 아낄 수 있어 수익성 개선에 영향을 미칠 것으로 보인다."
+      "(서울=연합뉴스) 황재하 기자 = 이태한 선거관리위원회 특별검사팀이 총 150억원에 달하는 선거용품 입찰 비리 혐의로 업자들을 구속하려 했으나 ..."
     ],
     "chips": [
-      "#뉴스"
+      "#정치"
     ]
   },
   {
-    "id": "n32075f0d",
-    "category": "스포츠",
+    "id": "naabede0e",
+    "category": "사회",
     "source": "조선일보",
-    "time": "5분 전",
-    "url": "https://www.chosun.com/sports/world-football/2026/12/04/MRQTSNBYGU2WCMLCMQZGIYRSMM/",
-    "title": "\"이강인, 모든 걸 쏟았다\" 칭찬한 시메오네, 뒤이어 나온 진심...\"야말이 우리 팀이었다면\"",
+    "time": "10분 전",
+    "url": "https://www.chosun.com/opinion/editorial/2026/12/05/U2HNWYZD6NDG7GBWA7EGMPWAGQ/",
+    "title": "[사설] 曺 탄핵 기각되면 헌재가 아니라 민주당이 문닫아야",
     "summary": [
-      "[OSEN=정승우 기자] 디에고 시메오네(56) 아틀레티코 마드리드 감독은 이강인(25)을 비롯한 자신의 선수들이 모든 것을 쏟아부었다고 평가하면서도 라민 야말(19)을 보유한 FC 바르셀로나를 향한 부러움을 숨기지 않았다.아틀레티코 마드리드는 지난 3일(이하 한국시간) 스페인 바르셀로나의 스포티파이 캄 노우에서 열린 2026-2027시즌 스페인 라리가 2."
+      "[사설] 曺 탄핵 기각되면 헌재가 아니라 민주당이 문닫아야."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "ne8937035",
-    "category": "사회",
-    "source": "연합뉴스",
-    "time": "5분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261204120800063",
-    "title": "세종시 도심 관통 KTX 달린다…\"행정수도 완성 중요 전기 마련\"",
-    "summary": [
-      "(세종=연합뉴스) 양영석 기자 = 기존 경부고속철도선에 지선 형태로 세종시 도심을 관통하는 KTX 노선을 신설하는 사업이 정부 계획에 반영됐다."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "nc51c85c0",
-    "category": "사회",
-    "source": "연합뉴스",
-    "time": "6분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261204122100004",
-    "title": "동대문구, '스마트도시 재인증' 성공",
-    "summary": [
-      "(서울=연합뉴스) 정준영 기자 = 서울 동대문구(구청장 최동민)는 국토교통부로부터 스마트도시 재인증을 받았다고 4일 밝혔다."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n4cf35ec6",
+    "id": "n329d1758",
     "category": "IT",
-    "source": "동아일보",
-    "time": "6분 전",
-    "url": "https://www.donga.com/news/Inter/article/all/20261204/135143973/1",
-    "title": "“엔비디아 반도체로 훈련한 中위성, 이란 美기지 공격”에… 젠슨황 “끔찍”",
+    "source": "뉴시스",
+    "time": "10분 전",
+    "url": "https://www.newsis.com/view/NISX20261205_0003896850",
+    "title": "뉴욕증시, 엔비디아 부진에 혼조 출발…나스닥 2%↓",
     "summary": [
-      "엔비디아가 제작한 인공지능(AI) 칩이 탑재된 중국산 위성이 이란의 미군 기지 공격에 사용됐다고 미 CNBC가 3일(현지 시간) 보도했다.",
-      "젠슨 황 엔비디아 최고경영자(CEO)는 이날 진행된 미국 연방 상원 공개 청문회에서 관련 질의를 받고 “끔찍하다”며 자체 조사 후 의회에 다시 보고하겠다고 밝혔다.문제가 된 칩은 엔비디아의 A800.",
-      "이 칩은 2022년부터 2023년 10월 23일까진 상업적 용도로 중국에 판매하는 게 가능했다."
+      "[서울=뉴시스]고재은 기자 = 4일(현지 시간) 미국 뉴욕증시가 엔비디아 등 인공지능(AI) 종목이 약세를 보이며 혼조 출발했다.",
+      "CNBC 등에 따르면 이날 다우존스산업지수(DJIA)는 한국 시간 5일 오전 12시께 전장 대비 43.18포인트(0.08%) 오른 5만1200.05에 거래 중이다.",
+      "스탠더드앤드푸어스(S&P)500 지수는 73.49포인트(0.99%) 밀린 7332.49을, 기술주 중심의 나스닥 지수는 510.746포인트(2.06%)."
     ],
     "chips": [
       "#AI",
-      "#반도체",
       "#엔비디아"
     ]
   },
   {
-    "id": "n3048b049",
-    "category": "스포츠",
+    "id": "n48b522cd",
+    "category": "사회",
     "source": "조선일보",
-    "time": "6분 전",
-    "url": "https://www.chosun.com/entertainments/enter_general/2026/12/04/MFTDOZLEME4DINTDGQ2TCYTBMQ/",
-    "title": "''결혼 4년 만 임신' 소연, 아들맘인 거 진작 알았다…\"10주부터 엄청난 존재감\"",
+    "time": "11분 전",
+    "url": "https://www.chosun.com/entertainments/broadcast/2026/12/05/MIZTMZRWHEYTKOBRMEZTSODCG4/",
+    "title": "\"박은영 또 결혼 한 줄\" 깜짝 겹경사 소식에 네티즌들 후끈..알고보니 쌍둥이 언니 '품절' [핫피플]",
     "summary": [
-      "[스포츠조선 조민정 기자] 그룹 티아라 출신 소연이 임신 10주 차부터 뱃속 아기의 성별을 알고 있었다고 밝혔다.",
-      "소연은 4일 자신의 개인 계정을 통해 팬들과 질의응답 시간을 가졌다.",
-      "한 팬은 소연에게 임신을 축하한다며 딸과 아들 중 어느 쪽을 더 원했는지 물었다."
+      "[OSEN=김수형 기자] '흑백요리사' 출신 박은영 셰프가 다시 한번 웨딩드레스 자태를 공개해 눈길을 끌었다.",
+      "또 결혼식을 올린 듯한 착각을 불러일으킨 가운데, 알고 보니 쌍둥이 자매에게도 경사가 찾아왔다.4일 박은영은 개인 SNS를 통해 \"저의 결혼식 사진입니다ㅎㅎ\"라며 여러 장의 웨딩사진을 공개했다.공개된 사진에는 지난 5월 의사 남편과 백년가약을 맺었."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "nc63131cf",
-    "category": "사회",
-    "source": "조선일보",
-    "time": "7분 전",
-    "url": "https://www.chosun.com/national/national_general/2026/12/04/ESBLE7UTRBCCBHNYHSYLGCFULU/",
-    "title": "경찰, DL그룹 이해욱 ‘직원 갑질’ 수사 나서... 고발인 조사",
+    "id": "n304a304d",
+    "category": "IT",
+    "source": "머니투데이",
+    "time": "14분 전",
+    "url": "https://www.mt.co.kr/world/2026/12/05/2026120500050970448",
+    "title": "\"젠슨 황 빼면 칩 못 만들어\"…입장 바꾼 트럼프, 다시 구원투수 등판",
     "summary": [
-      "경찰, DL그룹 이해욱 ‘직원 갑질’ 수사 나서... 고발인 조사."
+      "\"지지 입장 바꿀 수 있다\" 하루만에 \"그 없인 엔비디아도, 美 AI 패권도 없을 것\" 도널드 트럼프 미국 대통령이 4일(현지시간) 연방의회 청문회에서 불륜 스캔들과 맞물린 대(對)중국 반도체칩 밀반입 의혹으로 집중 추궁을 받은 젠슨 황 엔비디아 최고경영자(CEO)가 계속 회사를 이끌어야 한다고 다시 한번 엄호하고 나섰다.",
+      "트럼프 대통령은 이날 애리조나주 피닉스에서 열리는 대만 파운드리업체 TSMC 반도체공장 기공식에 참석하기 위해 백악관을 출."
+    ],
+    "chips": [
+      "#AI",
+      "#반도체",
+      "#엔비디아",
+      "#정치"
+    ]
+  },
+  {
+    "id": "nd4a766d3",
+    "category": "사회",
+    "source": "뉴시스",
+    "time": "15분 전",
+    "url": "https://www.newsis.com/view/NISX20261204_0003896838",
+    "title": "'선거용품 입찰비리' 업체 대표 3명 구속영장 기각…\"범죄 소명 부족\"",
+    "summary": [
+      "[서울=뉴시스]박선정 기자 = 150억원 규모의 선거물품과 용역을 공급하는 과정에서 선거관리위원회의 입찰을 방해한 혐의를 받는 공급 업체 대표 등 3명이 구속을 면했다.",
+      "서울중앙지법 부동식 영장전담 부장판사는 4일 중앙선관위와 지역선관위에 선거 물품을 공급한 3개 업체 대표 노모씨와 송모씨, 한모씨에 대한 구속 전 피의자심문(영장실질심사)을 진행한 뒤 이들에 대한 구속영장을 모두 기각했다.",
+      "부 부장판사는 \"범죄 혐의에 대한 소명이 부족하고, 증."
+    ],
+    "chips": [
+      "#정치"
+    ]
+  },
+  {
+    "id": "n51949bfc",
+    "category": "사회",
+    "source": "연합뉴스",
+    "time": "15분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261204178000071",
+    "title": "트럼프, '북중회담' 물음에 대뜸 \"우린 만날 것\" 딱 한마디",
+    "summary": [
+      "(워싱턴=연합뉴스) 박성민 특파원 = 도널드 트럼프 미국 대통령은 4일(현지시간) 북중 정상회담과 관련한 질문에 대뜸 \"우리는 만날 것\"이라고 ..."
+    ],
+    "chips": [
+      "#정치"
+    ]
+  },
+  {
+    "id": "ne0fcb275",
+    "category": "경제",
+    "source": "머니투데이",
+    "time": "18분 전",
+    "url": "https://www.mt.co.kr/sports/2026/12/05/2026120419273438116",
+    "title": "새 속옷 입었는데 \"바비인형 강림\" 팬들 초토화 '테니스 왕자가 반한 이유'... \"결별설 후 더욱 과감해\"",
+    "summary": [
+      "테니스 스타 야닉 시너(25)의 여자친구 라일라 하사노비치(26)가 브라톱을 입은 과감한 자태로 팬들의 시선을 사로잡았다.",
+      "영국 '더선'은 25일(한국시간) \"시너의 여자친구 하사노비치가 실크 느낌의 브라톱을 입고 눈부신 모습을 공개해 팬들의 찬사를 받았다\"고 보도했다.",
+      "덴마크 출신 모델이자 콘텐츠 크리에이터인 하사노비치는 최근 인스타그램에 흰색 실크 느낌의 브라톱 세트를 입고 자신이 설립한 스킨케어 브랜드 'NRD°55'를 홍보하는 영상을 올."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "n91a1cf11",
+    "id": "nde21eba2",
     "category": "사회",
-    "source": "조선일보",
-    "time": "8분 전",
-    "url": "https://www.chosun.com/international/international_general/2026/12/04/HQRL4H4XLZE6DBPI3KOEUJ5CDU/",
-    "title": "美 의회 “중국車 수입·판매, 최소 2042년까지 금지” 초당적 추진",
+    "source": "한국경제",
+    "time": "19분 전",
+    "url": "https://www.hankyung.com/article/202612050907i",
+    "title": "'선관위 선거물품 입찰비리 의혹' 3명 구속영장 기각…특검 \"수사 계속\"",
     "summary": [
-      "美 의회 “중국車 수입·판매, 최소 2042년까지 금지” 초당적 추진."
+      "'선관위 선거물품 입찰비리 의혹' 3명 구속영장 기각…특검 \"수사 계속\"."
+    ],
+    "chips": [
+      "#정치"
+    ]
+  },
+  {
+    "id": "neb9f199d",
+    "category": "사회",
+    "source": "머니투데이",
+    "time": "22분 전",
+    "url": "https://www.mt.co.kr/society/2026/12/05/2026120500061158386",
+    "title": "[속보]'선거물품 입찰비리' 업체 대표 3명 전원 구속영장 기각",
+    "summary": [],
+    "chips": [
+      "#정치"
+    ]
+  },
+  {
+    "id": "nfaffc8e0",
+    "category": "사회",
+    "source": "아시아경제",
+    "time": "24분 전",
+    "url": "https://view.asiae.co.kr/article/2026120500045874134",
+    "title": "경남경찰청, 제9회 지방선거 선거사범 255명 송치",
+    "summary": [
+      "경남경찰청이 제9회 전국동시지방선거 관련 도내 선거사범 653명을 수사해 그중 255명을 공소청에 넘겼다.",
+      "경남청은 이달 3일 공소시효가 만료되는 325건 관련 653명 중 흑색선전 혐의를 받는 1명을 구속 상태로, 254명을 불구속 상태로 창원지방공소청에 송치했다고 4일 밝혔다.",
+      "경찰에 따르면 송치된 인원은 지난 8회 지방선거 당시 434명보다 219명 늘었다."
+    ],
+    "chips": [
+      "#정치"
+    ]
+  },
+  {
+    "id": "n088170bb",
+    "category": "사회",
+    "source": "뉴시스",
+    "time": "25분 전",
+    "url": "https://www.newsis.com/view/NISX20261204_0003896115",
+    "title": "[이주의 공연]뮤지컬 '레베카' '크리스마스 캐럴' '시카고' 外",
+    "summary": [
+      "[서울=뉴시스]이현주 기자 = 품격 있는 문화 생활에 대한 수요는 점차 늘어나고 있지만 정작 무엇을 해야 할지 고민하는 현대인이 많습니다.",
+      "뉴시스 문화부가 삶의 질을 높일 수 있는, 즐길 수 있는 공연을 추천해 드립니다.",
+      "◆3년 만에 돌아온 뮤지컬 '레베카' 뮤지컬 '레베카'가 내년 3월 14일까지 서울 충무아트센터 대극장에서 공연한다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n9046a217",
+    "category": "사회",
+    "source": "뉴시스",
+    "time": "29분 전",
+    "url": "https://www.newsis.com/view/NISX20261204_0003896788",
+    "title": "하리수, 전남편 성전환·폭행 루머에…\"속앓이? 그냥 재밌었다\"",
+    "summary": [
+      "[서울=뉴시스]강주희 기자 = 방송인 하리수가 자신을 둘러싼 루머에 개의치 않는 이유를 밝혔다.",
+      "4일 유튜브 채널 '스튜디오 830'에는 '하리수, 믿기 힘든 황당 루머 직접 공개'라는 제목의 영상이 공개됐다.",
+      "영상에서 하리수는 그룹 쥬얼리 출신 이지현과 함께 근거 없는 소문에 대해 이야기를 나눴다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "na196899f",
+    "category": "경제",
+    "source": "한국경제",
+    "time": "29분 전",
+    "url": "https://www.hankyung.com/article/2026112328737",
+    "title": "[오늘의 운세] 2026년 12월 5일 오행별 행운의 컬러",
+    "summary": [
+      "[오늘의 운세] 2026년 12월 5일 오행별 행운의 컬러."
     ],
     "chips": [
       "#뉴스"
@@ -650,15 +643,15 @@ window.KEYWORD_TOP = [
   },
   {
     "rank": 2,
-    "tag": "AI",
-    "mentions": "2200건",
-    "trend": "+235%"
+    "tag": "정치",
+    "mentions": "1940건",
+    "trend": "+195%"
   },
   {
     "rank": 3,
     "tag": "반도체",
-    "mentions": "1680건",
-    "trend": "+155%"
+    "mentions": "1810건",
+    "trend": "+175%"
   }
 ];
 // ====AUTO-GENERATED-END====
