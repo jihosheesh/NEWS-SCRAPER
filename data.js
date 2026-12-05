@@ -1,11 +1,39 @@
 // ====AUTO-GENERATED-START====
-// 마지막 업데이트: 2026-12-04 22:52:27
+// 마지막 업데이트: 2026-12-05 03:57:49
 window.NEWS_DB = [
+  {
+    "id": "nd06e2086",
+    "category": "IT",
+    "source": "이데일리",
+    "time": "7시간 전",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbTlETmZaRmZyQ2U2OF92NE1SUE4zZEVaSmc2SkRkYjdkRTgtYzg2ZUFFSXNOdTMwOVhCVXdrR0x6cTR4bUNmRE82eEdNMGUxcUtYM1BOdElEbU01SV9XY1RqSzJUVU5YbkVVcUdwaDRxYkZ4T0hqcXNYNUFzZ2R3QQ?oc=5",
+    "title": "TSMC, 美에 132조 추가 투자…삼성 '긴장' SK하이닉스 '기대'",
+    "summary": [
+      "TSMC, 美에 132조 추가 투자…삼성 '긴장' SK하이닉스 '기대' 이데일리."
+    ],
+    "chips": [
+      "#SK하이닉스"
+    ]
+  },
+  {
+    "id": "n92ca63d4",
+    "category": "IT",
+    "source": "YTN",
+    "time": "14시간 전",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wamtSM3ZnTWxMb1VJZ0RPcG5ma3c3Tllza3RMT3ZTNHJ6ZzFXbWNDckQwd3IzWkpObDRheWkxZExPSkdQZ3A4NjlHSWhfb3pQNTV5MEdpTHZoNTd5U2c?oc=5",
+    "title": "중국에 팔린 엔비디아 칩...이란의 미군 기지 공격에 사용?",
+    "summary": [
+      "중국에 팔린 엔비디아 칩...이란의 미군 기지 공격에 사용? YTN."
+    ],
+    "chips": [
+      "#엔비디아"
+    ]
+  },
   {
     "id": "n4bfcc183",
     "category": "IT",
     "source": "재외동포신문",
-    "time": "13시간 전",
+    "time": "18시간 전",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhbXR5ejBJRk5PcXpRbThZcTZ6TFFELTIwd3FmYUMxelV1N0g4UE5aNExITU9LZU5uTmpRa1hVdWVjbmUwbndpSGluenRmMVFlcEFjZ0stS0VXS3dGYjRCdUVvRGlrS1pldzd0Wg?oc=5",
     "title": "젠슨황 스캔들로 격화되는 미·중 AI전쟁…중국 반도체 숨통 옥죈다",
     "summary": [
@@ -20,7 +48,7 @@ window.NEWS_DB = [
     "id": "n8a0f6938",
     "category": "IT",
     "source": "디지털데일리",
-    "time": "14시간 전",
+    "time": "19시간 전",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xRjRLRUdFLVY5ZWRsLWV6eXExd1d5dm93N2xGQVYtY1pjRjNDbHRQOWRBeXFSRVpmY3AzTjVnaGh2NVRVSjR5SHd3eUhDOU1obXNVMmFPVnJvUURBbXdXU3BLSU0?oc=5",
     "title": "‘친정’ SK하이닉스 이어 삼성·마이크론까지…이석희 부사장 “HBM 3사 모두 9배 레티클 패키징 탑재”",
     "summary": [
@@ -35,7 +63,7 @@ window.NEWS_DB = [
     "id": "n91285f0d",
     "category": "IT",
     "source": "지디넷코리아",
-    "time": "15시간 전",
+    "time": "20시간 전",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OcDk3SkgxZVVjcWIzUnZTRGNjWUpQa2hnbUg5VHVFcXpIWG1PdnlpOVpNQ0JoN2lyTDI0dUZYazQ4dEtVZzhIWFhuRTJ1LWg1V25RQVFR?oc=5",
     "title": "젠슨 황 청문회 여파에도…엔비디아·K-AI 반도체 협력 순항 전망",
     "summary": [
@@ -44,20 +72,6 @@ window.NEWS_DB = [
     "chips": [
       "#AI",
       "#반도체",
-      "#엔비디아"
-    ]
-  },
-  {
-    "id": "n72d83ba8",
-    "category": "IT",
-    "source": "YTN 사이언스",
-    "time": "15시간 전",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTnpaaWY5TFhITkUwd0Nvb092dUs5TjUwRWxEdndIQkdoME9TdlVnZW9YTVlXdURibFJEM0JGR1U1X1doakUtMVdCQy10N2dDYU5jREFSMzVmbkk0SXlVa1pDX2hnc1dXd1pBYkJJNlZpaU9BTmI3NnFZMVJzSEdEWmxOZFhQOHk5ZGpDOA?oc=5",
-    "title": "중국에 팔린 엔비디아 칩...이란의 미군 기지 공격에 사용?",
-    "summary": [
-      "중국에 팔린 엔비디아 칩...이란의 미군 기지 공격에 사용? YTN 사이언스."
-    ],
-    "chips": [
       "#엔비디아"
     ]
   },
@@ -94,7 +108,7 @@ window.NEWS_DB = [
     "id": "n4c48deed",
     "category": "IT",
     "source": "코리아리포트",
-    "time": "2일 전",
+    "time": "3일 전",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TMFBJSlMxY3cwQm10Szhjb29ma0V4d2xDYUJFTEo5QzV2bnJpbWllbGh0UXFBbng0MVRmZVNPU3FIaUZ2eFI3LUZaTHNKRWY3eXl5STRqQXZWaTJ4TkFZYVc3ejRNTGNaOTdnTDIxMkE?oc=5",
     "title": "삼성전자·하이닉스, 4분기 영업익 합산 230조원 눈앞...내년 1000조 전망",
     "summary": [
@@ -102,21 +116,6 @@ window.NEWS_DB = [
     ],
     "chips": [
       "#삼성전자"
-    ]
-  },
-  {
-    "id": "n00d6abf3",
-    "category": "IT",
-    "source": "머니투데이",
-    "time": "3일 전",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XOXQ5SzBJM1Zha3d0Y0NLSmZSTW5Qa3hRc1pfZG9PejhVQjVtckhhMzRnZFRGY2VvOVQwcHF2OGk4R2dGY0l0dkpFbzZMNEs2QWZBaWhPaDhDNnFRd21xS0R6SFcwcXhZZkdVQdIBckFVX3lxTE1DbkxxTHRKUUVMek5DWlN4eE1mWHhoajFsN1U1NC1taDNoRFBGaU1Nc2dOU0k4ekx4dlFIaGM3eGJ4NHpkNnk2em9hemdVUjdfNHJPdjFfczJHamJMdmZELUZheHBpOUNXQzBEZXhpMlE0QQ?oc=5",
-    "title": "AI칩 하나에 HBM 24개까지…삼전닉스, 커지는 성장판",
-    "summary": [
-      "AI칩 하나에 HBM 24개까지…삼전닉스, 커지는 성장판 머니투데이."
-    ],
-    "chips": [
-      "#AI",
-      "#반도체"
     ]
   },
   {
@@ -148,25 +147,10 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "nc29bec93",
-    "category": "IT",
-    "source": "유니콘팩토리",
-    "time": "8일 전",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sR0xyd2xRdmd3THAxQUljUjFPcG94VGhDSDRMeWUtN0pva2dfeld3SGlqUkFCeFlhYlBVWlFTS0R5RXVtYjRCRFgzMWFNWVRQRTBJY01jUVMyY3BIcXdZc2QyTzU3dDIwbVVNVQ?oc=5",
-    "title": "창업·벤처 규제 풀어낼 '맞춤형 위원회' 나왔다",
-    "summary": [
-      "창업·벤처 규제 풀어낼 '맞춤형 위원회' 나왔다 유니콘팩토리."
-    ],
-    "chips": [
-      "#스타트업",
-      "#정책"
-    ]
-  },
-  {
     "id": "nb7e6c7fd",
     "category": "사회",
     "source": "https://www.newsgb.co.kr/",
-    "time": "9일 전",
+    "time": "10일 전",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jazVaZWlJM2J5YWNjZ0laWTdWa0ZmZTBkWE1nb29pVXF2QlFCNzdHMFVyRG50YVNTdDVmYm5Tbklad3BWWkljZmc3bkZfSXNvQVZZQnByM1NrVVpYazBXeA?oc=5",
     "title": "강릉시 일자리지원센터, 지역청년 고용 활성화를 위한 구인·구직 만남의 날 운영",
     "summary": [
@@ -210,18 +194,19 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "nc29dfbb1",
+    "id": "n9dc97ea7",
     "category": "사회",
-    "source": "더코리아",
-    "time": "13일 전",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGVWVtOENPSzNxaTA2cXprTjBtQW90MFlZRkdCUlNkSlNLaXdxaGhPX1NiNHZueGpOWnpaNFpzZXB6TncyUWh1dGNOSQ?oc=5",
-    "title": "수원특례시, 11월 ‘구인·구직의 날’ 개최 > 뉴스",
+    "source": "이뉴스투데이",
+    "time": "15일 전",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HM2NfZVJPRGxUN0F2SnJSVWF5Z0RMYURFTkZkMERPZGQ4QktiMi1UZEJMQTBtZmloLVpCTml3U1lUQm4tR1VtUGliY25ZbGpTSUtxNzlZU0dTQl9aMXJHVHgxM1l2Rk5BdEJsdTB1ZWLSAXRBVV95cUxPcFEydzFJOWJYbWlpTE1ZZTEtdklDbklVZGRIZVFFWVNERUx4eDRPelR3N1dNZkdsaW5KZGFOM2ZhNmM2MmVOWko4T2VlTHNNaUhQQndWNEZpbEdnV1B3ZjJZZXZyRDRuMlo4MXhSY1VHcDRKTg?oc=5",
+    "title": "경복대학교 대학일자리플러스센터, ‘2026 남양주시 모두의 일자리 채용박람회’서 청년 지원",
     "summary": [
-      "수원특례시, 11월 ‘구인·구직의 날’ 개최 > 뉴스 더코리아."
+      "경복대학교 대학일자리플러스센터, ‘2026 남양주시 모두의 일자리 채용박람회’서 청년 지원 이뉴스투데이."
     ],
     "chips": [
       "#채용",
-      "#취업"
+      "#고용",
+      "#교육"
     ]
   },
   {
@@ -233,6 +218,20 @@ window.NEWS_DB = [
     "title": "예비, 초기 창업자가 반드시 알아야 할 스타트업 마케팅 방법론 - 제11차 DDM 벤처스타트업 아카데미",
     "summary": [
       "예비, 초기 창업자가 반드시 알아야 할 스타트업 마케팅 방법론 - 제11차 DDM 벤처스타트업 아카데미 스타트업레시피."
+    ],
+    "chips": [
+      "#스타트업"
+    ]
+  },
+  {
+    "id": "n67ad765b",
+    "category": "IT",
+    "source": "에너지안전신문",
+    "time": "17일 전",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UWm1WdExlcmxEcU9fRVhCMTBOU0pybFpudzlKTEdUSmtReUl1dndkYkw3em5tbFVXa29HTDFjMTREV0tPS2ZLczN3T2JkVE80RjZvcXJXT0p3V3YxMkxrSzVxcVM?oc=5",
+    "title": "\"한국을 가장 가고 싶은 나라로\"… 커넥트 스타트업, 유니콘 도전장",
+    "summary": [
+      "\"한국을 가장 가고 싶은 나라로\"… 커넥트 스타트업, 유니콘 도전장 에너지안전신문."
     ],
     "chips": [
       "#스타트업"
@@ -269,6 +268,20 @@ window.NEWS_DB = [
     ]
   },
   {
+    "id": "n5f64d1b6",
+    "category": "경제",
+    "source": "용인신문",
+    "time": "44일 전",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LUDV2aFQxQUg5X2tra1VWaV8wM2JBcUxHb0xCNEJCYldlYkpuQ1d1S3g2eWl1bjN6eGdreE5mMUF6dTVGN09Lbk1OeGNKQTRfZTlTS0FtaFgtN0F4cVROYUpQR2Q?oc=5",
+    "title": "“주가는 출렁이고, 금리는 불안하다”…한국 경제 어디로 가나",
+    "summary": [
+      "“주가는 출렁이고, 금리는 불안하다”…한국 경제 어디로 가나 용인신문."
+    ],
+    "chips": [
+      "#금리"
+    ]
+  },
+  {
     "id": "na6d22b09",
     "category": "스포츠",
     "source": "경기일보",
@@ -280,20 +293,6 @@ window.NEWS_DB = [
     ],
     "chips": [
       "#KBO"
-    ]
-  },
-  {
-    "id": "n657e0140",
-    "category": "경제",
-    "source": "연합뉴스TV",
-    "time": "99일 전",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rdGZhcGJlUmFqWjByaGFpZG1TZHEtUnpFbjM5NF9QdzlWOXliTW0tX0ZYa0pEQXdHbUt3S3pPYVNzUGJJZEtqZHotSHZDVTVFTTlNaW1UZUstNjFGTEt2Rk1hWmZ5MjA?oc=5",
-    "title": "7,000선 넘보던 코스피…금리 인상에 상승폭 축소",
-    "summary": [
-      "7,000선 넘보던 코스피…금리 인상에 상승폭 축소 연합뉴스TV."
-    ],
-    "chips": [
-      "#금리"
     ]
   },
   {
@@ -312,321 +311,319 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "n49acf32b",
-    "category": "사회",
-    "source": "머니투데이",
-    "time": "2분 전",
-    "url": "https://www.mt.co.kr/entertainment/2026/12/05/2026120507340855352",
-    "title": "진성, 혈액암 투병 때 약초 캐러 간 아내 추락 사고…\"둘이 오열\"",
+    "id": "n3213946f",
+    "category": "스포츠",
+    "source": "테크M",
+    "time": "방금 전",
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158103",
+    "title": "[AGF 26] 메인스폰서 존재감 높인 엔씨...서브컬처 축제 흥행 이끄는 든든한 지원군",
     "summary": [
-      "가수 진성이 혈액암 투병 당시 아내가 자신을 위해 산에 올랐다가 사고를 당했다고 털어놨다.",
-      "지난 4일 방송된 MBN·채널S 예능 프로그램 '전현무계획4'에서는 방송인 전현무, 곽튜브가 진성과 함께 강원도 강릉 맛집 탐방에 나섰다.",
-      "이날 방송에서 진성은 오랜 무명 생활 끝에 2008년 '안동역에서'가 입소문을 타면서 인기를 얻게 됐다고 밝혔다."
+      "엔씨가 국내 최대 애니메이션·게임 축제 'AGF 26'의 메인스폰서로 나서며 행사의 성공적은 개최와 흥행을 뒷받침하고 있다.",
+      "역대 최대 규모로 열리는 이번 축제에서 엔씨는 게임을 활용한 다양한 체험 콘텐츠와 현장 프로그램을 마련하고 관람객들의 참여를 이끌어내는 등 메인스폰서의 본분을 다하며 열기를 끌어올리는 모습이다.엔씨는 경기도 고양시 킨텍스 제1전시장에서 오는 6일까지 이어지는 AGF 26에 메인스폰서로 참여했다."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "n5dbb8725",
-    "category": "경제",
-    "source": "머니투데이",
-    "time": "7분 전",
-    "url": "https://www.mt.co.kr/entertainment/2026/12/05/2026120507447214996",
-    "title": "'라이어' 서현진, 유연석 진짜 죽였나 '핏빛 엔딩'...시청률 5.1% [종합]",
+    "id": "ne3d7f5d2",
+    "category": "스포츠",
+    "source": "테크M",
+    "time": "방금 전",
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158102",
+    "title": "[AGF 26] 국내 대표 서브컬처 축제 '인산인해', 쏟아지는 관심 속 열기 '절정'",
     "summary": [
-      "'라이어'가 서현진의 핏빛 엔딩으로 또 한 번 혼란을 선사했다.",
-      "지난 4일 방송된 MBC 금토드라마 '라이어' 11회에서는 방송에서는 민준호(유연석 분)가 죽기 전 사용한 은신처에서 강지선(서현진 분)과 박석구(임성재 분)를 살인자로 지목하는 증거들이 발견됐다.",
-      "앞서 민준호는 죽기 전 강지선의 집에 침입했다."
+      "국내 최대 규모의 서브컬처 게임·애니메이션 축제 'AGF 26'이 지난 4일 개막부터 주말을 맞은 5일까지 끝없이 이어지는 방문객들의 행렬과 함께 성공적인 행사를 이어가고 있다.",
+      "특히, 여느 때보다 많아진 국내외 주요 게임사들의 현장 참가가 전국 각지에 있는 서브컬처 팬들의 발길을 이끌며 '서브컬처 축제'의 인기를 견인했다.AGF 26은 지난 4일 경기도 고양시 킨텍스 제1전시장에서 일곱 번째 행사 개막을 알렸다.",
+      "1홀부터 5홀까지 모든 공간을."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "nf00c0e43",
-    "category": "사회",
-    "source": "머니투데이",
-    "time": "8분 전",
-    "url": "https://www.mt.co.kr/economy/2026/12/05/2026120507402058471",
-    "title": "KMI, '대한민국 공공브랜드 대상' 국가브랜드 부문 최우수상 수상",
+    "id": "ne2cb5400",
+    "category": "IT",
+    "source": "테크M",
+    "time": "방금 전",
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158099",
+    "title": "[AGF 26] 킨텍스를 클럽으로 뒤바꾼 '카오스 제로 나이트메어', 1주년 축제 분위기 '절정'",
     "summary": [
-      "한국해양수산개발원(KMI)은 지난 4일 서울 한국광고문화회관에서 개최된 '제4회 대한민국 공공브랜드 대상' 시상식에서 국가브랜드 부문 공공기관 최우수상을 수상했다고 5일 밝혔다.",
-      "(사)한국공공브랜드진흥원이 주관하고 산업통상부가 후원하는 대한민국 공공브랜드대상은 공공의 가치 증진에 기여한 우수 정책과 사업, 공공브랜드 사례를 발굴·시상하고 있다.",
-      "특히 KMI는 정부출연연구기관으로서는 처음으로 국가브랜드 부문에서 수상하는 성과를 거뒀다."
+      "스마일게이트는 자사 로그라이크 RPG '카오스 제로 나이트메어(카제나)'를 통해 AGF 26 현장에 참가하고 서비스 1주년을 기념하는 '악몽제'의 화려한 피날레와 같은 행사를 제공하며 팬들의 폭발적인 관심을 모았다.스마일게이트는 5일 경기도 고양시 킨텍스에서 열린 AGF 26 현장에서 다채로운 무대 프로그램과 굿즈 스토어를 제공해 팬들의 많은 관심을 모았다.",
+      "무대 프로그램으로는 DJ 'ESAI'의 특별 공연과 개발자와 팬들의 만남 등 다양한 프."
     ],
     "chips": [
-      "#정책"
+      "#AI"
     ]
   },
   {
-    "id": "n5f9affed",
+    "id": "na8c54fae",
+    "category": "스포츠",
+    "source": "테크M",
+    "time": "방금 전",
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158098",
+    "title": "[AGF 26] 4주년 맞은 '승리의 여신: 니케', 장수 인기작 위용 과시",
+    "summary": [
+      "시프트업이 개발하고 레벨 인피니트가 서비스하는 서브컬처 게임 '승리의 여신: 니케(니케)'가 AGF 26 현장에 참가하고 행사 최고 인기 부스의 위용을 떨쳤다.시프트업과 레벨 인피니트는 5일 경기도 고양시 킨텍스에서 열린 AGF 26 현장에 참가하고 게임의 시즌1 완결을 기념하는 각종 무대 프로그램, 현장 이벤트로 팬들에게 특별한 선물을 안겼다.니케는 올해로 4년 연속 AGF 26 현장을 찾았다.",
+      "매년 현장 최고 인기 부스 중 하나로 맹활약을."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n0a5cd3a0",
+    "category": "IT",
+    "source": "뉴시스",
+    "time": "4분 전",
+    "url": "https://www.newsis.com/view/NISX20261205_0003897010",
+    "title": "교보문고, 한때 웹·앱 일부 접속 마비…\"특정 서버 장애\"",
+    "summary": [
+      "[서울=뉴시스] 조기용 기자 = 국내 최대 서점 교보문고 홈페이지와 애플리케이션(앱)이 일부 서버 접속이 마비됐다가 복구됐다.",
+      "교보문고 홈페이지에 따르면 5일 오전 7시부터 10시까지 약 3시간가량 일부 접속 장애가 발생했다.",
+      "교보문고 관계자는 \"특정 서버로 접속할 경우 서버 접속이 이뤄지지 않았다\"고 밝혔다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n72aee413",
     "category": "사회",
     "source": "연합뉴스",
-    "time": "9분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261205013700009",
-    "title": "마운자로 제조사, '한국인 원정구매'에 \"日당뇨환자 공급부담 우려\"",
+    "time": "5분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261205003200005",
+    "title": "'텍스트 힙'의 시대…독서 예능의 부활과 진화",
     "summary": [
-      "(서울=연합뉴스) 고일환 기자 = 비만 치료제 마운자로 제조사가 한국인들의 일본 '원정 구매' 열풍 탓에 현지 당뇨병 환자들이 의약품을 공급받기..."
+      "(서울=연합뉴스) 장진리 기자 = 독서를 소재로 한 예능·교양 프로그램이 안방에 다시 돌아왔다."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "nfabc3642",
+    "id": "n865148e4",
+    "category": "사회",
+    "source": "뉴시스",
+    "time": "6분 전",
+    "url": "https://www.newsis.com/view/NISX20261205_0003897000",
+    "title": "민희진·김간지 함께한 토크쇼 '무아지경' 공개 취소",
+    "summary": [
+      "[서울=뉴시스]이재훈 기자 = 온라인 금융 서비스 토스(Toss)가 운영하는 유튜브 채널 '머니그라피'가 드러머 김간지의 신규 토크쇼 '무아지경' 본편 공개를 취소했다.",
+      "머니그라피 측은 5일 공식 채널 공지를 통해 \"토스는 사업적 관계를 고려해 이번 시리즈를 공개하지 않기로 결정했다\"며 \"촬영과 제작에 성심껏 함께해 준 출연진과 제작진께 고개 숙여 사과드린다.",
+      "공개를 예고한 뒤 결정을 바꾼 책임은 전적으로 토스에 있다\"고 밝혔다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "nebc8372b",
+    "category": "사회",
+    "source": "동아일보",
+    "time": "8분 전",
+    "url": "https://www.donga.com/news/Inter/article/all/20261205/135147781/1",
+    "title": "트럼프 “이란 언제든 끝장낼 수 있어…지속가능한 합의 없으면 재공격”",
+    "summary": [
+      "도널드 트럼프 미국 대통령이 이란에 경제적·군사적으로 사실상 완승을 거뒀다면서 미국이 원할 때 언제든 이란을 끝장낼 수 있다고 주장했다.4일(현지 시간) 폭스뉴스 등에 따르면 트럼프 대통령은 이날 캘리포니아주 시미밸리에서 열린 레이건 국방포럼에서 “우리는 매우 신속하게 군사 행동에 나설 수도 있고 조금 더 기다릴 수도 있다”면서 “우리가 원할 때 언제든 그들을 끝장낼 수 있다”고 밝혔다.이어 “그러나 우리는 그들을 기다리고 있고, 호의를 베풀려."
+    ],
+    "chips": [
+      "#정치"
+    ]
+  },
+  {
+    "id": "n31921307",
+    "category": "사회",
+    "source": "동아일보",
+    "time": "9분 전",
+    "url": "https://www.donga.com/news/Society/article/all/20261205/135147778/1",
+    "title": "주말 전국에 강한 겨울비…다음 주 중반까지 이어져",
+    "summary": [
+      "겨울철로는 이례적으로 많은 양의 비가 주말부터 다음 주 중반까지 이어질 전망이다.",
+      "주말 사이 일부 지역에는 120㎜ 이상의 비가 내리겠고, 9일 오후부터는 기온이 낮아지면서 강원 산지를 중심으로 많은 눈이 내릴 가능성이 있겠다.강혜미 기상청 예보분석관은 5일 오전 수시 예보브리핑에서 이같이 전망했다.우리나라 북쪽과 남쪽에 위치한 고기압 사이로 저기압이 잇따라 통과하면서 다음 주 중반까지 전국에 비가 이어질 전망이다.5~6일 예상 강수량은 전국."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n27a3cf5c",
+    "category": "부동산",
+    "source": "동아일보",
+    "time": "10분 전",
+    "url": "https://www.donga.com/news/Economy/article/all/20261205/135147773/1",
+    "title": "강북도 매물 쌓인다…서울 매물 증가 상위 5곳 모두 강북권",
+    "summary": [
+      "강남3구를 중심으로 나타났던 서울 아파트 매물 증가세가 강북권으로 확산하고 있다.",
+      "중랑·성북·동대문구 등 비강남권에서도 한 달 사이 매물이 두 자릿수 증가율을 기록했다.",
+      "반면 매수 문의는 줄고 매물 소진 속도도 둔화하는 모습이다."
+    ],
+    "chips": [
+      "#부동산"
+    ]
+  },
+  {
+    "id": "n14cdb9a8",
+    "category": "사회",
+    "source": "동아일보",
+    "time": "10분 전",
+    "url": "https://www.donga.com/news/Society/article/all/20261205/135147770/1",
+    "title": "초4 도덕시간에 ‘北 태양절 학습지’ 논란…“교사 수업권”",
+    "summary": [
+      "경기도교육청은 성남의 한 초등학교에서 발생한 통일교육 수업자료 논란에 대해 “특정 사상이나 체제를 찬양하거나 주입하려는 것이 아닌 교사의 자율적 판단에 따른 교육활동”이라고 5일 밝혔다.",
+      "도교육청은 통일교육 수업자료 관련 입장문에서 “해당 수업은 국가 교육과정의 성취기준에 따라 북한 사회를 이해하고 바람직한 통일의 방향을 모색하기 위한 교육의 일환”이라고 설명했다.",
+      "또 “우리 교육과정은 학생들이 북한에 대한 객관적이고 비판적인 시각을 갖출 수."
+    ],
+    "chips": [
+      "#교육"
+    ]
+  },
+  {
+    "id": "nb353fbe2",
+    "category": "사회",
+    "source": "뉴시스",
+    "time": "12분 전",
+    "url": "https://www.newsis.com/view/NISX20261205_0003896972",
+    "title": "하지원, 마린블루 수영복에 드러난 몸매…48세 관리 비결은",
+    "summary": [
+      "[서울=뉴시스]장인혜 인턴 기자 = 배우 하지원이 싱가포르 비치클럽에서 마린블루 수영복을 입고 늘씬한 몸매를 뽐냈다.",
+      "지난 3일 하지원은 자신의 유튜브 채널 '26학번 지원이요'에서 마린블루 수영복 차림으로 비치클럽을 찾았다.",
+      "그는 가녀린 어깨선과 가느다란 다리, 길게 뻗은 기럭지가 시선을 끌었다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n0548fc03",
+    "category": "스포츠",
+    "source": "연합뉴스",
+    "time": "13분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261205003552075",
+    "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 여우주연상 도전(종합2보)",
+    "summary": [
+      "(로스앤젤레스=연합뉴스) 김경윤 특파원 = 이창동 감독의 영화 '가능한 사랑'이 북미 비평가 단체가 주관하는 권위 있는 시상식 크리틱스 초이스 ..."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n48c75133",
+    "category": "스포츠",
+    "source": "뉴시스",
+    "time": "13분 전",
+    "url": "https://www.newsis.com/view/NISX20261205_0003897006",
+    "title": "'한일 홈런더비 우승' 박병호 \"잠실서 너무 못해 충격…연습하고 왔다\"",
+    "summary": [
+      "[서울=뉴시스]문채현 기자 = 오랜만에 고척돔 타석에 선 박병호가 현역 시절의 추억을 되새겼다.",
+      "자신을 응원하던 유니폼을 입고 찾아온 팬들 앞에서 홈런더비 우승까지 차지하며 은퇴 후 또 하나의 추억을 쌓았다.",
+      "박병호는 5일 서울 고척스카이돔에서 열리는 '2026 한일 드림 플레이어즈 게임'을 앞두고 취재진을 만나 \"어제 오랜만에 타석에 들어섰는데 선수 생활을 할 때의 느낌이 났다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n59f2e052",
+    "category": "IT",
+    "source": "연합뉴스",
+    "time": "14분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261205032200055",
+    "title": "익산 주택가 주차 전기차 화재…10시간여 만에 완진",
+    "summary": [
+      "(익산=연합뉴스) 김동철 기자 = 4일 오후 11시 38분께 전북 익산시 신동 주택가에 주차된 2022년식 전기차에서 불이 났다."
+    ],
+    "chips": [
+      "#전기차"
+    ]
+  },
+  {
+    "id": "nc680e09b",
+    "category": "스포츠",
+    "source": "아시아경제",
+    "time": "15분 전",
+    "url": "https://view.asiae.co.kr/article/2026120512422305876",
+    "title": "경원선 연천~백마고지 전철화, 5차 국가철도망 계획안 추진과제 포함",
+    "summary": [
+      "경기 연천에서 강원 철원 백마고지역까지 이어지는 경원선 구간의 전철화 사업이 제5차 국가철도망 구축계획안의 추진과제에 올랐다.",
+      "사업이 추진되면 경기 북부와 강원 북부를 잇는 철도 교통망이 확충되고, 장래 남북철도 연결에도 대비할 수 있을 것으로 연천군은 보고 있다.",
+      "연천군은 지난 4일 국토교통부가 개최한 제5차 국가철도망 구축계획 공청회에서 경원선 연천~백마고지 전철화 사업이 7대 추진 방향에 따른 세부 과제에 포함됐다고 5일 밝혔다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "nac1cf869",
     "category": "스포츠",
     "source": "조선일보",
-    "time": "12분 전",
-    "url": "https://www.chosun.com/sports/world-baseball/2026/12/05/ME4TMYZQGQ4DQZTCGJTDON3DGE/",
-    "title": "삼성은 페덱 효과 톡톡히 봤는데…KT가 품은 미네소타 출신 좌완, 美 매체도 한국행 주목",
+    "time": "17분 전",
+    "url": "https://www.chosun.com/sports/baseball/2026/12/05/HA4DCM3GGVQWGNRQMFTGCNZRG4/",
+    "title": "88타수에 삼진은 단 1개, 삼성에 김혜성 닮은 ‘컨택의 신’이 왔다…“쉽게 아웃되지 않는 게 제 장점” [오!쎈 경산]",
     "summary": [
-      "[OSEN=손찬익 기자] 한때 메이저리그 미네소타 트윈스의 미래를 책임질 투수로 기대를 모았던 루이스 소프가 한국 무대에서 새로운 도전에 나선다.미네소타 트윈스 소식을 다루는 ‘퍼킷스 폰드’는 5일(이하 한국시간) KT 위즈와 계약한 호주 출신 왼손 투수 소프의 야구 인생을 조명했다.호주 출신인 소프는 2012년 국제 아마추어 자유계약을 통해 미네소타에 입."
+      "[OSEN=경산, 손찬익 기자] “쉽게 아웃되지 않는 게 제 장점이고 타석에서 어떤 공이든 컨택할 자신 있다”.프로야구 삼성 라이온즈 신인 내야수 김용휘(휘문고 졸업 예정)는 타고난 컨택 능력을 자신의 가장 큰 무기로 꼽았다.",
+      "고교 시절 성적표를 들여다보면 그 자신감에 고개가 끄덕여진다.2027 KBO 신인 드래프트에서 삼성의 4라운드 지명을 받은 김용휘는."
     ],
     "chips": [
       "#KBO"
     ]
   },
   {
-    "id": "n510ee288",
+    "id": "nfd704e1a",
     "category": "경제",
-    "source": "머니투데이",
-    "time": "13분 전",
-    "url": "https://www.mt.co.kr/entertainment/2026/12/05/2026120507025415308",
-    "title": "하정우♥차정원, 결혼식…콘서트급 라인업 '성시경·잔나비' 축가",
-    "summary": [
-      "배우 하정우(48·본명 김성훈)와 차정원(37·본명 차미영)의 오는 13일 결혼식에서 가수 성시경과 밴드 잔나비가 축가를 부른다.",
-      "4일 OSEN에 따르면 성시경과 잔나비는 하정우와 차정원의 결혼식에서 축가를 부를 예정이다.",
-      "사회는 배우 김남길·주지훈이 맡는다."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n226f4e0f",
-    "category": "사회",
-    "source": "연합뉴스",
-    "time": "14분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261205014700530",
-    "title": "피지 수바 남남동쪽 바다서 규모 6.4 지진 발생",
-    "summary": [
-      "(서울=연합뉴스) 5일 오전 7시 15분 57초(한국시간) 피지 수바 남남동쪽 470km 해역에서 규모 6.4의 지진이 발생했다고 기상청이 외국..."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n370f2cea",
-    "category": "IT",
-    "source": "동아일보",
-    "time": "15분 전",
-    "url": "https://www.donga.com/news/Inter/article/all/20261205/135147407/1",
-    "title": "엔비디아 이사회, “젠슨 황의 불륜 조사” 발표",
-    "summary": [
-      "엔비디아가 4일(현지시각) 미 증권거래위원회(SEC)에 제출한 공시를 통해 분기 보고서인 10-Q 제출을 늦출 것이라고 발표했다고 미 CNN이 보도했다.",
-      "공시 서류에서 엔비디아는 “엔비디아가 재무 보고에 대한 내부 통제에서 중대한 취약점을 확인했다”고 밝혔다.엔비디아는 고위 경영진이 행동강령 정책과 이해상충 방지 정책에서 요구하는 (특정인들과) 관계들을 보고하지 못했다고 밝혔다.공시 서류는 또 “최고위 경영진이 적절한 윤리적 기풍을 확립하지 못."
-    ],
-    "chips": [
-      "#엔비디아",
-      "#정책"
-    ]
-  },
-  {
-    "id": "n471be9b3",
-    "category": "스포츠",
-    "source": "조선일보",
-    "time": "15분 전",
-    "url": "https://www.chosun.com/sports/basketball/2026/12/05/GA2TMNLEGNQWKYJRMRTDINZZMU/",
-    "title": "\"초대박!\" '위닝 3점슛' 국가대표 이현중, 연장전서 승리 이끈 '역전 외곽포' 폭발 환호",
-    "summary": [
-      "[스포츠조선 김가을 기자]국가대표 이현중(립시티 리믹스)이 결승 3점슛으로 팀 승리에 앞장섰다.",
-      "포틀랜드 트레일블레이저스 산하 립시티 소속의 이현중은 4일(이하 한국시각) 미국 오리건주 포틀랜드의 차일스 센터에서 열린 밸리 선스와의 2026~2027시즌 G리그 경기에서 승리 주역이 됐다.",
-      "그는 연장전을 끝내는 짜릿한 3점슛을 꽂아 넣었다."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n8931ef17",
-    "category": "부동산",
-    "source": "동아일보",
-    "time": "18분 전",
-    "url": "https://www.donga.com/news/Economy/article/all/20261205/135147395/1",
-    "title": "서울 지하철 2호선 김포까지 연장…6호선 남양주·위례선 하남 연장",
-    "summary": [
-      "서울 지하철 2호선 신정지선이 경기 김포까지 연장되고, 6호선은 남양주, 8호선은 의정부까지 연결되는 방안이 추진된다.",
-      "위례신사선 하남 연장 등 수도권 주요 지역을 잇는 철도사업도 제5차 국가철도망 구축계획 수립안에 포함됐다.",
-      "서울 접근성이 상대적으로 낮았던 수도권 외곽 지역의 교통 여건이 개선될 수 있을지 관심이 쏠린다.정부가 향후 10년간 수도권 출퇴근 교통난을 완화하고 신규 주택공급에 따른 교통수요에 대응하기 위해 광역철도망 확충에 나선다."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "nc3290e4b",
-    "category": "사회",
-    "source": "뉴시스",
-    "time": "18분 전",
-    "url": "https://www.newsis.com/view/NISX20261205_0003896878",
-    "title": "춘천 행정복지센터 주차장서 승용차 인근 주택으로 추락",
-    "summary": [
-      "[춘천=뉴시스] 이순철 기자 = 지난 4일 오후 7시 59분께 강원 춘천시 효자3동 행정복지센터 주차장에서 승용차가 인근 주택으로 추락하는 사고가 발생했다.",
-      "이 사고로 운전자 A(27·여)씨가 통증을 호소해 병원으로 이송됐다.",
-      "경찰은 A씨의 운전 부주의 등 모든 것을 고려하고 정확한 사고 원인을 조사중이다."
-    ],
-    "chips": [
-      "#의료"
-    ]
-  },
-  {
-    "id": "ne6003f9f",
-    "category": "사회",
-    "source": "동아일보",
-    "time": "19분 전",
-    "url": "https://www.donga.com/news/Inter/article/all/20261205/135147392/1",
-    "title": "존 볼턴 前안보보좌관, 기밀 불법보관 혐의 징역 6개월 ‘실형’",
-    "summary": [
-      "도널드 트럼프 1기 행정부에서 외교안보 정책을 담당했다가 트럼프 대통령 비판가로 돌아선 존 볼턴 전 백악관 국가안보보좌관이 기밀 불법보 혐의로 징역형을 선고받았다.4일(현지 시간) AP통신과 CBS 등에 따르면 시어도어 추앙 미국 메릴랜드 연방법원 판사는 이날 국가방위 정보 불법 보관 혐의로 기소된 볼턴 전 보좌관에게 징역 6개월을 선고했다.",
-      "앞서 미 법무부는 징역 5년을 구형했고, 볼턴 전 보좌관 측은 반성과 오랜 공직생활 등을 근거로 실형을."
-    ],
-    "chips": [
-      "#정책",
-      "#정치"
-    ]
-  },
-  {
-    "id": "n835fb8be",
-    "category": "IT",
-    "source": "뉴시스",
-    "time": "19분 전",
-    "url": "https://www.newsis.com/view/NISX20261205_0003896876",
-    "title": "[단독]한동대 개교 후 '31년 무감독 양심시험'…AI 부정행위 '경종'",
-    "summary": [
-      "[포항=뉴시스]송종욱 기자 = 한동대학교가 1995년 개교 이후 31년간 무감독 양심시험으로 명예 제도(Honor Code)를 실천하고 있어 화제다.",
-      "최근 대학 수학 능력 시험 등 각종 국가 자격 시험에 인공지능(AI)을 활용한 부정 행위로 사회적 파장이 이는 가운데 대학의 무감독 양심시험이 우리 사회에 경종을 울리고 있다.",
-      "이 대학의 무감독 양심 시험은 시험 시간에 교수가 강의실을 비우고, 시험이 끝나면 조교가 답안지를 거둬 교수에게 전달한다."
-    ],
-    "chips": [
-      "#AI",
-      "#교육"
-    ]
-  },
-  {
-    "id": "ncabc05f7",
-    "category": "사회",
-    "source": "연합뉴스",
-    "time": "19분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261205011900005",
-    "title": "[신간] 큐레이터가 된 사회학자…'미술관을 걷다가 사직서를 썼습니다'",
-    "summary": [
-      "(서울=연합뉴스) 양정우 기자 =."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "nb122969b",
-    "category": "사회",
-    "source": "뉴시스",
-    "time": "19분 전",
-    "url": "https://www.newsis.com/view/NISX20261205_0003896871",
-    "title": "진천 돈사서 불…돼지 2000여마리 폐사",
-    "summary": [
-      "[진천=뉴시스] 박은수 기자 = 5일 오전 3시41분께 충북 진천군 이월면의 돈사에서 불이 났다.",
-      "불은 돈사 6개 동과 돼지 2000여마리를 태우고 1시간여 만에 진화됐다.",
-      "소방당국은 정확한 화재 원인과 피해 규모를 조사 중이다."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n47c25093",
-    "category": "사회",
-    "source": "뉴시스",
-    "time": "19분 전",
-    "url": "https://www.newsis.com/view/NISX20261205_0003896867",
-    "title": "충북, 대체로 흐리고 30~80㎜ 비…한낮 9~13도",
-    "summary": [
-      "[청주=뉴시스] 박은수 기자 = 토요일인 5일 충북지역은 대체로 흐리고 곳곳에 비가 내리겠다.",
-      "예상 강수량은 30~80㎜다.",
-      "청주기상지청에 따르면 이날 아침 최저기온은 -1.1~5.5도로 전날(-3~1.8도)보다 2~4도가량 높다."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n6cf8778d",
-    "category": "사회",
-    "source": "동아일보",
-    "time": "19분 전",
-    "url": "https://www.donga.com/news/Society/article/all/20261205/135147388/1",
-    "title": "12월 첫 주말, 제법 많은 비…최대 100mm 이상 오는 곳도",
-    "summary": [
-      "12월의 첫 주말인 5일 대전·세종·충남은 오전부터 비가 내리기 시작해 다음 날까지 비교적 많은 양의 비가 내릴 것으로 예상된다.대전지방기상청에 따르면 이날 대전충남 지역은 중국 산둥반도 부근에서 중부지방을 지나는 저기압의 영향을 받아 대체로 흐린 가운데 비가 내리겠다.이날 비는 오전부터 내리기 시작해 다음 날(6일) 오후까지 이어질 전망이다.이틀 동안 예상되는 강수량은 30~80mm, 많은 곳은 100mm 이상으로 비교적 많은 양이 내릴 것으."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n8e85d633",
-    "category": "IT",
-    "source": "연합뉴스",
-    "time": "21분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261205013300071",
-    "title": "젠슨황 다음 타깃으로 궁지 몰린 러트닉…트럼프는 계속 엄호",
-    "summary": [
-      "(워싱턴=연합뉴스) 박성민 특파원 = 젠슨 황 엔비디아 최고경영자(CEO)의 중국 스파이 의심 여성과의 불륜 및 국가안보 위험 의혹에서 황 CE..."
-    ],
-    "chips": [
-      "#엔비디아"
-    ]
-  },
-  {
-    "id": "naa4e02df",
-    "category": "부동산",
     "source": "아시아경제",
-    "time": "45분 전",
-    "url": "https://view.asiae.co.kr/article/2026113014371476295",
-    "title": "\"월세보다 싼데 청소도 해줘요\"…中 MZ가 집 떠나는 이유[중국.zip]",
+    "time": "18분 전",
+    "url": "https://view.asiae.co.kr/article/2026120512354098378",
+    "title": "'3000원으로 맞춤형 선물'…벌써 품절이라는 다이소 제품",
     "summary": [
-      "편집자주거대하고 복잡한 중국의 경제, 사회, 문화 방면의 재밌는 이야기를 파헤쳐 알짜배기만 쏙쏙 '압축 해제'해 드리는 연재 기획입니다.",
-      "최근 중국 MZ세대(밀레니얼+Z세대)들 사이에서 집이 아닌 호텔에서 장기 투숙하는 것이 유행처럼 번지고 있다.",
-      "출퇴근 시간을 줄여줄 뿐 아니라 공과금, 주차비가 별도로 들지 않고 조식과 청소 서비스까지 제공된다는 점이 장점으로 꼽히면서 사회관계망서비스(SNS)에는 가성비 장기 투숙 호텔을 공유하는 글이 잇따르."
+      "크리스마스까지 하루에 하나씩 선물을 꺼낼 수 있는 '어드벤트 캘린더'가 다이소에 출시돼 지난해에 이어 품절 대란이 예상된다.",
+      "5일 관련 업계에 따르면 다이소의 집 모양 어드벤트 캘린더는 5000원이다.",
+      "지난해 품절 사태를 빚었던 상품이어서 올해도 벌써 구매하기 힘들다는 반응이 나온다."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "n66b4b524",
-    "category": "경제",
-    "source": "연합뉴스(경제)",
-    "time": "52분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261203118300898",
-    "title": "[우분투칼럼] 나이지리아 가스관 두 길…사하라인가 대서양인가",
+    "id": "nb6af5514",
+    "category": "사회",
+    "source": "조선일보",
+    "time": "19분 전",
+    "url": "https://www.chosun.com/entertainments/broadcast/2026/12/05/HBTDIMLEMM3DSNRVGY4WCM3BGU/",
+    "title": "‘제자 성폭행’ 남경주 2심 간다..공소청, ‘징역 1년 6개월’에 항소 [Oh!쎈 이슈]",
     "summary": [
-      "[※ 편집자 주 = 연합뉴스 글로벌문화교류단이 국내 주요 대학 아프리카 연구기관 등과 손잡고 '우분투 칼럼'을 게재합니다."
+      "[OSEN=김채연 기자] 공소청이 제자를 성폭행한 혐의로 징역 1년 6개월을 선고받은 뮤지컬배우 남경주의 1심 판결에 불복하며 항소장을 제출했다.5일 법조계에 따르면, 공소청은 전날인 4일 서울중앙지법 형사합의29부(엄기표 부장판사)에 항소장을 냈다.남경주는 지난해 12월 홍익대 공연예술학부 부교수로 재직하던 중 서울 서초구에서 자신의 지위를 이용해 제자를."
     ],
     "chips": [
-      "#교육"
+      "#뉴스"
     ]
   },
   {
-    "id": "n9dfe6b1e",
+    "id": "n23087a75",
     "category": "경제",
-    "source": "연합뉴스(경제)",
-    "time": "52분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261204108600030",
-    "title": "[신상잇슈] 하이트진로 '일품진로 겨울 에디션'·파리바게뜨 '베리밤'",
+    "source": "아시아경제",
+    "time": "23분 전",
+    "url": "https://view.asiae.co.kr/article/2026120512283490009",
+    "title": "\"자부심이었는데\"…한국 여권 파워, 세계 29위로 추락, '자산 보호·위기 대응' 깎여",
     "summary": [
-      "[신상잇슈] 하이트진로 '일품진로 겨울 에디션'·파리바게뜨 '베리밤'."
+      "한국 여권의 종합 경쟁력이 세계 29위로 지난해보다 3계단 하락한 것으로 나타났다.",
+      "무비자 입국 가능 국가뿐 아니라 자산 보호와 삶의 질, 위기 상황에서의 대체 거주 가능성 등을 종합적으로 평가한 결과다.",
+      "5일 글로벌 투자·이민 컨설팅 업체 이미그런트 인베스트(Immigrant Invest)가 발표한 '2026년 360도 여권 종합지수'에 따르면 한국은 76.16점을 받아 평가 대상 193개국 가운데 29위를 기록했다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "na67c5fea",
+    "category": "사회",
+    "source": "연합뉴스",
+    "time": "25분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261205031900527",
+    "title": "충남 태안에 호우주의보",
+    "summary": [
+      "(대전=연합뉴스) 기상청은 5일 낮 12시 25분을 기해 태안에 호우주의보를 발효한다고 밝혔다."
     ],
     "chips": [
       "#뉴스"
@@ -639,20 +636,20 @@ window.KEYWORD_TOP = [
   {
     "rank": 1,
     "tag": "뉴스",
-    "mentions": "2590건",
-    "trend": "+295%"
+    "mentions": "2850건",
+    "trend": "+335%"
   },
   {
     "rank": 2,
     "tag": "AI",
-    "mentions": "1550건",
-    "trend": "+135%"
+    "mentions": "1420건",
+    "trend": "+115%"
   },
   {
     "rank": 3,
     "tag": "반도체",
-    "mentions": "1550건",
-    "trend": "+135%"
+    "mentions": "1420건",
+    "trend": "+115%"
   }
 ];
 // ====AUTO-GENERATED-END====
