@@ -1,11 +1,55 @@
 // ====AUTO-GENERATED-START====
-// 마지막 업데이트: 2026-12-08 22:46:00
+// 마지막 업데이트: 2026-12-09 07:19:02
 window.NEWS_DB = [
+  {
+    "id": "n0ee485a0",
+    "category": "사회",
+    "source": "더펜뉴스",
+    "time": "4시간 전",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BcFdQbTJORUZnN0xsRFVEc2JyX2NaOTVEdFVmd3YtcEUyYWNmSXVlYVpsNEVYaTB6djdDbjFMX09OZk1WNmRSR2U3UG1Ka1phYzA4OElWQ055SkpBVDZINWJnNA?oc=5",
+    "title": "농촌 고용의 한계를 맞춤형 일자리로 극복…무주군, 일자리사업 평가 최고등급",
+    "summary": [
+      "농촌 고용의 한계를 맞춤형 일자리로 극복…무주군, 일자리사업 평가 최고등급 더펜뉴스."
+    ],
+    "chips": [
+      "#고용"
+    ]
+  },
+  {
+    "id": "n81624c55",
+    "category": "IT",
+    "source": "경향신문",
+    "time": "4시간 전",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WX0gwQkVXTG5FaWxDYjBpQlF1aEhNbnAzRzhldGRGVUJlMGdCOE5FVDlINWNhalJETUozTWdHTVYxanRPMjJKajM2Z2F6RVBaWEx5RV91UE5pQQ?oc=5",
+    "title": "미 법무 “엔비디아 AI 서버 25억달러어치 중국행···일본·동남아 거쳐 밀반출”",
+    "summary": [
+      "미 법무 “엔비디아 AI 서버 25억달러어치 중국행···일본·동남아 거쳐 밀반출” 경향신문."
+    ],
+    "chips": [
+      "#AI",
+      "#엔비디아"
+    ]
+  },
+  {
+    "id": "n97eff3f7",
+    "category": "IT",
+    "source": "머니투데이",
+    "time": "4시간 전",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjV1lWNnVyM3R6eHJXRFY1cVRwdGFvX3MtX1AyUmhjcEtOWXZUTTIwejNQM3RzbUdqUmZCUVFrWGRHcXJkWkZPN0hxcGZnc21YZVBXSW0xQlNkd0V1OUxVZEJ1LUZNczU30gFuQVVfeXFMUHlMRGJiYWZEX2JrSGg4TTN5NkhmTjhMNTNsU3hROEozNWFlRk5haTV4S0hETl90VjZHcWFJYW9abG9CVnZELU94V0ZOdFdVckp3a3hEUkNLSWxRTU50YkhhbzF1N011TW1xQmNGOWc?oc=5",
+    "title": "엔비디아 악재·美 금리인상 경계감…닛케이, 0.96%↓[Asia 오전]",
+    "summary": [
+      "엔비디아 악재·美 금리인상 경계감…닛케이, 0.96%↓[Asia 오전] 머니투데이."
+    ],
+    "chips": [
+      "#엔비디아",
+      "#금리"
+    ]
+  },
   {
     "id": "n5c75f3a4",
     "category": "IT",
     "source": "디지털투데이",
-    "time": "15분 전",
+    "time": "8시간 전",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pZWR5Z1UxYWNQenRlS0twb2hLWnNUSnYtSjFwemNSVE4tN1VOYXZ1MGx6WVR5dHNGQVZzOVE2N0dkT2hPcldPenhrMVA2bEtMSTdYamtjYzhIRzZISjI1VGFMN2Q1ZzhQR19ENDNoMnBYRTQ?oc=5",
     "title": "'메모리 병목 뚫어라'...HBM4 경쟁, 파운드리 로직 공정까지 확대",
     "summary": [
@@ -16,72 +60,40 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "n89b87f9e",
+    "id": "n512c19a4",
     "category": "IT",
     "source": "제민일보",
-    "time": "9시간 전",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IalRzal90MEVLQU42T0tETjBGZHJxcXhYQmVERFpzV2tESm9iRFpXMlhCSE12cUNCal9rc0VNTlIta3BOTlhfaVQ1T2hOSkZlamxkUTJqdjZHLUtMaG1EMU10NlMtZw?oc=5",
-    "title": "엔비디아, 중앙아시아 AI 시장 공략…카자흐스탄서 4억 달러 이상 주문 확보",
+    "time": "8시간 전",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EQldIUjZVNWx3WWs2bFhERjJHX3lmYzJjdDRySEZJWWtRUlpZcUdaVzhnLVBwWWZqeE45N1loUHZyeFFFdllQcWJzNnpLamUzRWd1ZmI1dWVnRUZuMmx1LXdVTGdadw?oc=5",
+    "title": "엔비디아, 5거래일째 내리막…AI 반도체 투자심리 위축",
     "summary": [
-      "엔비디아, 중앙아시아 AI 시장 공략…카자흐스탄서 4억 달러 이상 주문 확보 제민일보."
+      "엔비디아, 5거래일째 내리막…AI 반도체 투자심리 위축 제민일보."
     ],
     "chips": [
       "#AI",
-      "#엔비디아"
-    ]
-  },
-  {
-    "id": "n7a6972ff",
-    "category": "IT",
-    "source": "뉴시스",
-    "time": "15시간 전",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tSEpJV0hmN1BsWlNKLU5fMVhyTWRxQ1d6LWtPNTJDYlRjY2h0VS1zMDN3X29HMjJ4ZWFWRHhUalRrb1ZOR2R0SmktX2pRR3V2UFlsZm1ROU1LcnZGQ3NxatIBeEFVX3lxTE9Za2NIUmRvUENHSS1OcFkxZ1EtdWItTUQ3eUttRE5fN3B4alVUOGtia29JSlRZb1h3WnpyVXF3SEtVNE8zbzd0LWU5bDh4LUwwZ3oxRVhCSXBVNXMxTGdlVmx4ZFpIVWtCRnMwYTR0dWJfeXNIMmlRMA?oc=5",
-    "title": "젠슨 황 넘어 핵심 경영진으로…엔비디아 中 반도체 밀반출 스캔들 확산",
-    "summary": [
-      "젠슨 황 넘어 핵심 경영진으로…엔비디아 中 반도체 밀반출 스캔들 확산 뉴시스."
-    ],
-    "chips": [
       "#반도체",
       "#엔비디아"
     ]
   },
   {
-    "id": "n986b61d6",
+    "id": "n044c53f0",
     "category": "IT",
-    "source": "MBC 뉴스",
-    "time": "1일 전",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZM0U4ODhyUVBMVzdmMnpWVG11bkZaOGNNaHZ3ZjI5eHRKM2FXbTN4ZkNlQ2UtTFVvMHNSekZKaXJwbVFjSWdIb2VqdTFwTWluYm9qMXh1N2Npb1NfbVY1eVRMQjJBMjZPXzlEUzV6V205SEV20gF0QVVfeXFMUDN2WVN6RHBXM0NOcU9NMWxHazRhUGhna05qVTVxOXFvcGtoZ0IyS190akZfUlhRVWpPTWJ3NzdhQlkxLWdvcGJiUjZUWW1ZZkZpWFFxTGRVM3J2MzBNSUV4R0FCd1I3OVNReDljZkNVTEh5bFM?oc=5",
-    "title": "엔비디아 대만 직원, AI 서버 74대 中 밀수출하다 적발‥부당 이익 279억 원",
+    "source": "국민뉴스",
+    "time": "16시간 전",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE45Q3hVT2JtRzI1dnRMZWZCakY3RE5MSng2ZFk4YmRvYmxoTkItaWY5ZnJvNFgzWnF1ZlMtQWhvZE1aSjZTSFNQUDl3?oc=5",
+    "title": "국내 유니콘 88% 투자 모태펀드…연기금 벤처투자 참여 늘린다",
     "summary": [
-      "엔비디아 대만 직원, AI 서버 74대 中 밀수출하다 적발‥부당 이익 279억 원 MBC 뉴스."
+      "국내 유니콘 88% 투자 모태펀드…연기금 벤처투자 참여 늘린다 국민뉴스."
     ],
     "chips": [
-      "#AI",
-      "#엔비디아",
-      "#수출"
-    ]
-  },
-  {
-    "id": "nf9162c1b",
-    "category": "IT",
-    "source": "세계일보",
-    "time": "4일 전",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BV05TWEpQb2k5cFZDZTZ1VjJjdzVPSzNZcHR3akJaTVJkLWRiS0VubmFLOXRNVFRoMXRreWVBM05ENVJHS1p2VVNiMERBekdMeFRWTTFHNVTSAVRBVV95cUxNMzJfaDYtSDhHTTFzS1NNMGxoOEFucWp2aTBId3FrSWV6U2R3VjNKTjg0UjNfT19FTEhZYnBPeHNDakNDcHB5ZXI5ZlMtUnF0am40aVU?oc=5",
-    "title": "엔비디아 막힌 中, 年26조원 ‘자국산 반도체’로…삼성·SK하이닉스에도 새 경쟁 변수",
-    "summary": [
-      "엔비디아 막힌 中, 年26조원 ‘자국산 반도체’로…삼성·SK하이닉스에도 새 경쟁 변수 세계일보."
-    ],
-    "chips": [
-      "#반도체",
-      "#엔비디아",
-      "#SK하이닉스"
+      "#스타트업"
     ]
   },
   {
     "id": "naf6b7912",
     "category": "사회",
     "source": "Vietnam.vn",
-    "time": "4일 전",
+    "time": "5일 전",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYmxRY04zclF3U2VvdG8zMVhrRmR6NzB2YVpZaF84aGFvQVU4QVZDaFBRTlpQTm9UcmlBeU1lVnMwTmhrQWFkZl9aaGtfVjBncVZIcVZ3dTdFSWRsRWxEOHZIdjRGVU1jaDNjc0RaaXlGdmtNaTJ0S2J0RUJSemxOQWM2anhUUGt5eEtQQllxM2h5dw?oc=5",
     "title": "12월 취업 박람회에서 다양한 일자리 기회를 찾아볼 수 있습니다.",
     "summary": [
@@ -96,7 +108,7 @@ window.NEWS_DB = [
     "id": "nf1040792",
     "category": "부동산",
     "source": "한국주택경제신문",
-    "time": "5일 전",
+    "time": "6일 전",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TWEo2dXVlWXRTQm5OWVRfS1lzUkZCRlhEV3ZheGkxNkdFak42cVM1LVhCRXJXNmJCTjRxTEJLYl9TS3dkQ0p6bmtEVjYwYnFuRlB4VFNMOUZMZ3MwTlgyRjJWYXRncE5k?oc=5",
     "title": "강남 지고 강북·경기 떴다…수도권 집값 혼조세",
     "summary": [
@@ -110,7 +122,7 @@ window.NEWS_DB = [
     "id": "n4c48deed",
     "category": "IT",
     "source": "코리아리포트",
-    "time": "6일 전",
+    "time": "7일 전",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TMFBJSlMxY3cwQm10Szhjb29ma0V4d2xDYUJFTEo5QzV2bnJpbWllbGh0UXFBbng0MVRmZVNPU3FIaUZ2eFI3LUZaTHNKRWY3eXl5STRqQXZWaTJ4TkFZYVc3ejRNTGNaOTdnTDIxMkE?oc=5",
     "title": "삼성전자·하이닉스, 4분기 영업익 합산 230조원 눈앞...내년 1000조 전망",
     "summary": [
@@ -135,10 +147,54 @@ window.NEWS_DB = [
     ]
   },
   {
+    "id": "nfdb63cc0",
+    "category": "경제",
+    "source": "업코리아",
+    "time": "12일 전",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CMkFEdXBqQ3dRX0x4c3Y4M00tU1Z3LWxqcjJEWkFIbTNOR2JNUDNXZFllMExnYkdxVUFDNmQybTJSM2VhQWl4MS1WTDdmYmVDMGMzMUZPWC1WN0pYRmdPWFZCWXVxR0M4a1YwSW93?oc=5",
+    "title": "[오늘 증시 전망] 코스피 4,700선 회복했지만 상승폭 축소…27일 외국인 수급·환율이 관건",
+    "summary": [
+      "[오늘 증시 전망] 코스피 4,700선 회복했지만 상승폭 축소…27일 외국인 수급·환율이 관건 업코리아."
+    ],
+    "chips": [
+      "#환율"
+    ]
+  },
+  {
+    "id": "nef226581",
+    "category": "IT",
+    "source": "뉴스핌",
+    "time": "13일 전",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mOURlRUExMVdmaTJfRnJhVy10eHJ3TEpCWDlhS1FHWDg5cExuUHQ5N1RZQzVmRFpQbUM2amsyQVZlMEZ0VjdoMFU2aDlUbXVVNE0zOGYyX25tZFRW?oc=5",
+    "title": "삼성, HBM값 하락 대비 고심...'커스텀 설계'로 수익성 방어키로",
+    "summary": [
+      "삼성, HBM값 하락 대비 고심...'커스텀 설계'로 수익성 방어키로 뉴스핌."
+    ],
+    "chips": [
+      "#반도체"
+    ]
+  },
+  {
+    "id": "nfc044467",
+    "category": "IT",
+    "source": "네이버 프리미엄콘텐츠",
+    "time": "13일 전",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNUl6MGIwT1lrUTA0Q3hkbUd0dzhzQzQxRnVVTGhUaThaLW1YS2x5YTdaTzFINVdwbTliYTBLY2RXQzd4NDd3cUxyenl2WndidWFqOG9CZFBhcEMwaEtmUERFWEl0QldWcTFuRTdTMGV1Q0gzdG9PTldNOHhhSmpkZ0xXY0tYNHE2YUF3bWZiellXYU93?oc=5",
+    "title": "내일 금통위, 기준금리 3.25%로 오를까… 반도체 호황이 부른 금리 인상, 과거 25번은 '왜 올리느냐'가 갈랐다",
+    "summary": [
+      "내일 금통위, 기준금리 3.25%로 오를까… 반도체 호황이 부른 금리 인상, 과거 25번은 '왜 올리느냐'가 갈랐다 네이버 프리미엄콘텐츠."
+    ],
+    "chips": [
+      "#반도체",
+      "#금리",
+      "#네이버"
+    ]
+  },
+  {
     "id": "nb7e6c7fd",
     "category": "사회",
     "source": "https://www.newsgb.co.kr/",
-    "time": "13일 전",
+    "time": "14일 전",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jazVaZWlJM2J5YWNjZ0laWTdWa0ZmZTBkWE1nb29pVXF2QlFCNzdHMFVyRG50YVNTdDVmYm5Tbklad3BWWkljZmc3bkZfSXNvQVZZQnByM1NrVVpYazBXeA?oc=5",
     "title": "강릉시 일자리지원센터, 지역청년 고용 활성화를 위한 구인·구직 만남의 날 운영",
     "summary": [
@@ -182,37 +238,6 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "n0a509221",
-    "category": "사회",
-    "source": "스페셜경제",
-    "time": "15일 전",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mM2syanVvQUJmcmh2eVdZWGl4NlVVRTZGbl9qOXV0ZGlYQVJNaE9mR0IzdGVlSG9HVlpITE4xemxvTGNvazVFSExDYk9feDZ4WUVmV2QzWHkwOF81UVNDZWJ0VGRIX3hXOE5xRg?oc=5",
-    "title": "대학생 45% 취업난 체감…AI에 청년 일자리 위협",
-    "summary": [
-      "대학생 45% 취업난 체감…AI에 청년 일자리 위협 스페셜경제."
-    ],
-    "chips": [
-      "#AI",
-      "#취업",
-      "#고용",
-      "#교육"
-    ]
-  },
-  {
-    "id": "n221a07dd",
-    "category": "IT",
-    "source": "스타트업레시피",
-    "time": "20일 전",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BclFDbEduRDl6cl9RRVM3SmdXdWVRN3NUcGVDbThsUlY5VnZCRUQ0TkFHb1gtWWF6V3BrVEtFRklsRDBiMXhDSUVzaXdLMGlMTmhUMkFwdmxlNTlj?oc=5",
-    "title": "예비, 초기 창업자가 반드시 알아야 할 스타트업 마케팅 방법론 - 제11차 DDM 벤처스타트업 아카데미",
-    "summary": [
-      "예비, 초기 창업자가 반드시 알아야 할 스타트업 마케팅 방법론 - 제11차 DDM 벤처스타트업 아카데미 스타트업레시피."
-    ],
-    "chips": [
-      "#스타트업"
-    ]
-  },
-  {
     "id": "n67ad765b",
     "category": "IT",
     "source": "에너지안전신문",
@@ -245,7 +270,7 @@ window.NEWS_DB = [
     "id": "na6d22b09",
     "category": "스포츠",
     "source": "경기일보",
-    "time": "77일 전",
+    "time": "78일 전",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11U1hseFNuTzV6YUoyOWxkOURqZjlTV1FEWEo1S09LazhsM2FnNTRLQk4zWjVETkZXLXphOHRxMldQazEzMVhJN2RLV3p5MUphUThhYmZvOE41R1U?oc=5",
     "title": "추석 연휴, 프로야구·축구 현장도 열기 ‘팔팔’",
     "summary": [
@@ -256,10 +281,24 @@ window.NEWS_DB = [
     ]
   },
   {
+    "id": "n657e0140",
+    "category": "경제",
+    "source": "연합뉴스TV",
+    "time": "104일 전",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rdGZhcGJlUmFqWjByaGFpZG1TZHEtUnpFbjM5NF9QdzlWOXliTW0tX0ZYa0pEQXdHbUt3S3pPYVNzUGJJZEtqZHotSHZDVTVFTTlNaW1UZUstNjFGTEt2Rk1hWmZ5MjA?oc=5",
+    "title": "7,000선 넘보던 코스피…금리 인상에 상승폭 축소",
+    "summary": [
+      "7,000선 넘보던 코스피…금리 인상에 상승폭 축소 연합뉴스TV."
+    ],
+    "chips": [
+      "#금리"
+    ]
+  },
+  {
     "id": "n63ba87d2",
     "category": "스포츠",
     "source": "푸드투데이",
-    "time": "193일 전",
+    "time": "194일 전",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxY0FXel9BcGxKWkVUN1VXUXFMXzdicTdxQ0pHUnhzOHZmejQ5dGMtYmVmSk1JT2tvY3p0OFd1YnVieFMyOUlxUmNJUzZuSzg3NmlvX0hTU2Z1VVBxd01fWEtzSQ?oc=5",
     "title": "‘손흥민 월드콘.KBO몽쉘’ 축구.야구팬 다 잡자...롯데웰푸드, 스포츠마케팅 총력",
     "summary": [
@@ -271,32 +310,48 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "n8359adb0",
+    "id": "n4b1157de",
     "category": "IT",
     "source": "테크M",
     "time": "방금 전",
-    "url": "https://www.techm.kr/news/articleView.html?idxno=158173",
-    "title": "현대카드에 예탁결제원까지...구멍 난 금융 보안에 불안 가중",
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158201",
+    "title": "'K-콘텐츠' 중심에 선 웹툰...네이버웹툰·카카오페이지, 대한민국 콘텐츠 대상 휩쓸어",
     "summary": [
-      "한국예탁결제원과 현대카드에서 개인정보 유출 정황이 잇따라 확인되면서 금융권 보안에 대한 불안이 커지고 있다.",
-      "9일 금융권에 따르면 현대카드는 지난 8일 가맹점주 개인정보 약 80만건이 외부로 유출된 정황을 확인했다고 밝혔다.",
-      "중복을 제거한 가맹점주 기준으로 집계한 규모다."
+      "국내 대표 웹툰 플랫폼인 네이버웹툰과 카카오페이지의 웹툰들이 '2026 대한민국 콘텐츠 대상'에서 대통령상과 문화체육관광부 장관상 등을 휩쓸며 K-콘텐츠 경쟁력을 입증했다.",
+      "수상작들은 탄탄한 스토리와 독창적인 세계관을 기반으로 국내를 넘어 글로벌 시장에서도 흥행 성과를 거두고 있다.",
+      "특히 드라마와 애니메이션, 게임 등 다양한 형태로 지적재산권(IP)의 외연을 넓히며 K-웹툰이 글로벌 콘텐츠 산업의 핵심 원천 IP로 자리매김하고 있다.9일 네이버."
     ],
     "chips": [
-      "#뉴스"
+      "#네이버",
+      "#카카오",
+      "#정치"
     ]
   },
   {
-    "id": "na2d0583e",
+    "id": "n0b9755fb",
     "category": "IT",
     "source": "테크M",
     "time": "방금 전",
-    "url": "https://www.techm.kr/news/articleView.html?idxno=158168",
-    "title": "[써봤다] 스마트안경, '기대'와 '우려' 어디로 갈까...삼성전자 '인텔리전트 아이웨어'",
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158200",
+    "title": "카카오게임즈 '아키에이지S' 공식 홈페이지 오픈...1월 테스트 '원작 정체성 계승·발전' 예고",
     "summary": [
-      "10일 삼성전자는 스마트안경 '인텔리전트 아이웨어'를 출시한다.",
-      "국내는 젠틀몬스터와 손을 잡았다.",
-      "젠틀몬스터 매장에서 구입할 수 있다."
+      "카카오게임즈가 PC MMORPG '아키에이지S 자유의 해협(아키에이지S)' 공식 홈페이지를 오픈하고 내년 1월 테스트 진행 소식을 알렸다.",
+      "신작은 원작 '아키에이지'의 고유한 개성을 계승 및 발전시킨 콘텐츠를 예고하며 이용자들의 기대를 키우고 있다.9일 카카오게임즈에 따르면, 얼라인스튜디오가 개발 중인 PC MMORPG 신작 아키에이지S는 공식 홈페이지를 통해 12월 개발자 노트를 공개하고 1월 테스트 등 향후의 주요 계획을 알렸다."
+    ],
+    "chips": [
+      "#카카오"
+    ]
+  },
+  {
+    "id": "ne8717a75",
+    "category": "IT",
+    "source": "테크M",
+    "time": "방금 전",
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158199",
+    "title": "[6G 비전 페스트] 삼성전자 \"6G, AI-RAN 필수...韓 통신사와 기술 고도화\"",
+    "summary": [
+      "삼성전자가 6세대(6G) 이동통신을 통신 장비 사업 퀀텀 점프 기회로 삼는다.",
+      "인공지능(AI)-무선접속망(RAN) 기술을 공개했다.9일 삼성전자는 인천 연수구 송도컨벤시아에서 열린 '6G 비전 페스트 2026'에 참가했다.6G 비전 페스트는 과학기술정보통신부가 주최한 차세대 통신 기술 전시회다.삼성전자는 이번 행사에서 통신사와 협력한 피지컬(물리) AI 실증 사례와 AI-RAN 기술을 전시했다.삼성전자는 ▲SK텔레콤 ▲KT와 5세대(5G) 이동."
     ],
     "chips": [
       "#AI",
@@ -304,342 +359,280 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "nffcea816",
-    "category": "스포츠",
-    "source": "머니투데이",
-    "time": "4분 전",
-    "url": "https://www.mt.co.kr/sports/2026/12/09/2026120819255087406",
-    "title": "美서 150㎞ 찍고 6개월 재활, 휘문고 좌완 조성준 '왜' 전학 선택했나 \"확실히 준비해서... 시즌 내내 150㎞ 던져볼게요\" [인터뷰]",
-    "summary": [
-      "미국에서 시속 150㎞ 강속구로 메이저리그 스카우트들을 놀라게 했던 좌완 유망주가 고교 마지막 시즌을 앞두고 새로운 출발선에 섰다.",
-      "6개월 가까이 재활에 매달렸던 조성준(17)이 충암고를 떠나 휘문고에서 다시 한번 자신의 가치를 증명하려 한다.",
-      "조성준은 일찌감치 2028 KBO 신인드래프트 전체 1순위 후보로 주목받은 왼손 투수다."
-    ],
-    "chips": [
-      "#KBO"
-    ]
-  },
-  {
-    "id": "n12cc5b27",
-    "category": "사회",
-    "source": "조선일보",
-    "time": "4분 전",
-    "url": "https://www.chosun.com/entertainments/broadcast/2026/12/09/MFRWENRYMJRTMZLFMRRTAMLDME/",
-    "title": "‘양성애자와 열애설 해명’ 조권, 3시간짜리 팩으로 홈케어…왁스 “여배우도 그렇게 안해”[핫피플]",
-    "summary": [
-      "[OSEN=강서정 기자] 가수 조권이 역대급 홈케어 과정을 공개했다.",
-      "지난 8일 유튜브 채널 ‘왁스-조혜리’에 ‘헬스장에서 복근 운동하다가 왁스 콘서트 섭외된 썰 (Feat.",
-      "이별이야기)’라는 제목의 영상이 게재됐다."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n0177d976",
-    "category": "사회",
-    "source": "뉴시스",
-    "time": "5분 전",
-    "url": "https://www.newsis.com/view/NISX20261209_0003901092",
-    "title": "美민주 \"트럼프 행정부와 이란 전쟁 예산 절충안 합의 거의 근접\"",
-    "summary": [
-      "[서울=뉴시스] 김승민 기자 = 미국 민주당 상원 지도부가 예산 정국 최대 쟁점인 대(對)이란 전쟁 예산 삭감 문제에 관해 도널드 트럼프 행정부와 접점을 찾아가고 있다고 밝혔다.",
-      "워싱턴포스트(WP) 등에 따르면 상원 예산 협상을 주도하는 태미 더크워스 민주당 상원의원(일리노이)은 8일(현지 시간) 기자들과 만나 \"트럼프 행정부와 합의에 거의 근접했다(We're very close)\"고 말했다.",
-      "더크워스 의원과 이란 전쟁 예산안 협상에 나서고 있."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n83167ec0",
-    "category": "경제",
-    "source": "머니투데이",
-    "time": "5분 전",
-    "url": "https://www.mt.co.kr/entertainment/2026/12/09/2026120907407228018",
-    "title": "'옥문아' 보만 스님, 김종국 무욕 고백에 \"그게 출가자 마인드\" [종합]",
-    "summary": [
-      "'옥탑방의 문제아들' 보만 스님이 화를 다스리는 법을 전하고 층간소음과 주식 손실 등 출연진의 고민에 답했다.",
-      "지난 8일 방송한 KBS2 예능 프로그램 '옥탑방의 문제아들'(이하 '옥문아') 337회는 새 단장한 세트에서 처음 진행한 녹화분으로 꾸며졌다.",
-      "'불교 방송계 유재석'으로 불리는 보만 스님이 게스트로 출연해 송은이, 김숙, 김종국, 홍진경, 양세찬, 주우재를 만났다."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n3d1aead7",
+    "id": "n128df829",
     "category": "IT",
-    "source": "뉴시스",
-    "time": "6분 전",
-    "url": "https://www.newsis.com/view/NISX20261209_0003901121",
-    "title": "[대구·경북 조간 헤드라인]",
+    "source": "테크M",
+    "time": "방금 전",
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158196",
+    "title": "[6G 비전 페스트] SKT \"6G AI 국제 고속도로 구축\"",
     "summary": [
-      "[대구=뉴시스] ▲경북도민일보 = 추경호, 최태원에 \"대구 투자·AI 인재센터 검토해달라\" ▲경북신문 = 道, '농업대전환' 결실…농가소득 5858만 원 '전국 2위' ▲경북일보 = \"AI 시티 대변신 대구에 투자 확대해 달라\" ▲경상매일신문 = 내란과 무관한 YTN까지…특수본 정치적 중립성 논란 ▲대구신문 = 추경호·최태원 'AI시티 대구' 한뜻…인재 양성 시동 ▲대구일보 = 대구시-SK '산업 동맹', 2년 만에 다시 굳건 ▲매일신문 = 글."
-    ],
-    "chips": [
-      "#AI",
-      "#정치"
-    ]
-  },
-  {
-    "id": "n18831402",
-    "category": "사회",
-    "source": "아시아경제",
-    "time": "6분 전",
-    "url": "https://view.asiae.co.kr/article/2026120907393543246",
-    "title": "안민석 교육감, 8일 용인 신봉초 학교 안전시설 점검",
-    "summary": [
-      "안민석 경기도교육감이 이종원 경기남부경찰청장과 함께 8일 용인 신봉초등학교를 찾아 교내 출입시설과 통학로 주변의 안전시설을 점검했다.",
-      "이번 점검은 학교 안팎의 안전 취약 요소를 살피고 학생들이 안심하고 등하교할 수 있는 환경을 조성하기 위해 마련됐다.",
-      "점검에는 학교 관계자, 학부모폴리스, 자율방범대, 녹색어머니회 회원 등도 함께했다."
-    ],
-    "chips": [
-      "#교육",
-      "#환경"
-    ]
-  },
-  {
-    "id": "n1e91f306",
-    "category": "경제",
-    "source": "아시아경제",
-    "time": "7분 전",
-    "url": "https://view.asiae.co.kr/article/2026120815591751488",
-    "title": "증안펀드 재무부담 우려 딛고 금융주 '훨훨'",
-    "summary": [
-      "증권시장안정펀드로 인한 재무 부담 우려에도 불구하고 금융주 주가가 오르고 있다.",
-      "비과세 배당에 대한 기대감과 방어주로서의 입지가 맞물려 자금이 몰리고 있는 것으로 풀이된다.",
-      "9일 한국거래소에 따르면 전날 우리금융지주는 전 거래일 대비 4.23%, BNK금융지주 3.93%, KB금융 3.62%, 신한지주 2.70%, 하나금융지주 2.43%, iM금융지주 2.10% 등 상승 마감하며 금융주 전반 강세를 보였다."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n45b0d250",
-    "category": "스포츠",
-    "source": "머니투데이",
-    "time": "7분 전",
-    "url": "https://www.mt.co.kr/sports/2026/12/09/2026120907050865086",
-    "title": "조별리그는 남북전, 8강은 한일전? U-20 김정수호, 내년 아시안컵 '도장 깨기' 대진표... 북한·이라크·태국과 C조",
-    "summary": [
-      "김정수 감독이 이끄는 대한민국 20세 이하(U-20) 축구 국가대표팀이 2027 아시아축구연맹(AFC) U-20 아시안컵 본선 조별리그에서 북한과 맞붙는다.",
-      "AFC는 지난 8일(한국시간) 중국 항저우에서 2027 AFC U-20 아시안컵 본선 조 추첨을 진행했다.",
-      "1포트에 배정된 한국은 이라크(2포트), 태국(3포트), 북한(4포트)과 함께 C조에 편성됐다."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n9f0fc113",
-    "category": "사회",
-    "source": "동아일보",
-    "time": "9분 전",
-    "url": "https://www.donga.com/news/Society/article/all/20261209/135166289/1",
-    "title": "산지 50㎝ 폭설, 동해안 100㎜ 폭우…강원 ‘극과 극’ 날씨",
-    "summary": [
-      "강원 산지에 50㎝에 육박하는 폭설이 쏟아진 가운데 동해안과 그 인접 지역에는 100㎜에 가까운 많은 비가 내리는 등 지역과 고도에 따라 극과 극의 겨울 날씨가 나타나고 있다.9일 기상청에 따르면 이날 오전 7시 기준 최근 24시간 동안 주요 지점 최심신적설은 향로봉 49.2㎝, 설악산 33.3㎝, 미시령 26.2㎝, 구룡령 17.9㎝, 진부령 9.6㎝, 대관령 8.6㎝, 조침령 8.5㎝, 평창 용산·고성 미시령터널 각 8.4㎝ 등이다.이어 삼."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n01fee29f",
-    "category": "사회",
-    "source": "뉴시스",
-    "time": "10분 전",
-    "url": "https://www.newsis.com/view/NISX20261209_0003901120",
-    "title": "부산서 '대한민국 지역大포럼' 개최…부울경 미래 논의",
-    "summary": [
-      "[부산=뉴시스] 하경민 기자 = 부산·울산·경남 단체장들이 한자리에 모여 동남권의 미래를 논의하는 행사가 부산에서 열린다.",
-      "부산시는 9일 오전 10시 해운대구 벡스코 컨벤션홀에서 '2026 대한민국 지역大포럼'이 개최된다고 밝혔다.",
-      "이날 포럼에는 전재수 부산시장과 박완수 경남도지사, 신민식 울산시 경제부시장, 기업인, 대학총장, 학계인사 등 300여 명이 참석한 가운데 개회식, 부울경 시·도 주제발표, 특별발제 등의 순으로 진행된다."
-    ],
-    "chips": [
-      "#교육"
-    ]
-  },
-  {
-    "id": "n13745f21",
-    "category": "사회",
-    "source": "머니투데이",
-    "time": "10분 전",
-    "url": "https://www.mt.co.kr/world/2026/12/09/2026120906565981174",
-    "title": "\"내년 3월까지\" 美 하원, '셧다운 방지' 임시예산안 마련…9일 표결",
-    "summary": [
-      "이란전쟁 예산 등 갈등 요인 빠진 단순 연장안, 셧다운 위기 피하고 협상 시간 확보하려는 의도 미국 하원이 8일(현지시간) 연방정부 셧다운(일시적 업무 정지)을 막기 위해 연방부처·기관 예산을 2027년 3월19일까지 현 수준으로 유지하는 임시예산안을 마련했다.",
-      "로이터통신 등에 따르면 마이크 존슨(공화·루이지애나) 하원의장은 이날 셧다운 방지를 위해 마련한 임시예산안 표결을 9일 진행할 예정이라고 밝혔다.",
-      "하원이 마련한 임시예산안에는 연방정부."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "nc7c254f3",
-    "category": "스포츠",
-    "source": "동아일보",
-    "time": "10분 전",
-    "url": "https://www.donga.com/news/Entertainment/article/all/20261209/135166282/1",
-    "title": "구교환·김윤석 ‘폭설’ 이틀 연속 1위…누적 관객 138만 돌파",
-    "summary": [
-      "영화 ‘폭설’(감독 홍의정, 박선우)이 박스오피스 1위 탈환 후 이틀 연속 그 자리를 지켰다.9일 영화진흥위원회 영화관 입장권 통합전산망 집계에 따르면 ‘폭설’은 지난 8일 하루 동안 2만 5103명의 관객을 동원하면서 박스오피스 1위에 올랐다.",
-      "누적 관객 수는 138만 8219명이다.‘폭설’은 폭설로 고립된 시골 기차역에서 퇴직을 앞둔 역장 갑수(김윤석 분)와 새로 온 후임 현택(구교환 분) 앞에 의문의 시신이 발견되며 벌어지는 미스터리 드라."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "nd5f4f00b",
-    "category": "IT",
-    "source": "연합뉴스",
-    "time": "10분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261209013600091",
-    "title": "\"AI끼리 인간 이해불가 '신경어'로 대화\"…MS, AI 안전법 촉구",
-    "summary": [
-      "(샌프란시스코=연합뉴스) 권영전 특파원 = 앤트로픽과 오픈AI가 주창해오던 인공지능(AI) 속도조절론에 마이크로소프트(MS)도 동참했다."
+      "SK텔레콤이 6세대(6G) 이동통신 시대도 이동통신 1등을 이어간다.",
+      "인공지능(AI)을 결합한 6G 기술을 안내했다.9일 SK텔레콤은 인천 연수구 송도컨벤시아에서 열린 '6G 비전 페스트 2026'에 참가했다고 밝혔다.6G 비전 페스트는 과학기술정보통신부가 주최한 차세대 통신 기술 전시회다.SK텔레콤 전시 주제는 'AI가 이끄는 진화, SK텔레콤이 이끌어가는 6G 미래(SK Telecom: Leading the 6G Future, Powered."
     ],
     "chips": [
       "#AI"
     ]
   },
   {
-    "id": "nd68a2cdf",
-    "category": "사회",
-    "source": "연합뉴스",
-    "time": "13분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261209015300004",
-    "title": "민변, 촉법소년 연령 하향에 \"비겁하고 무책임한 대응\" 규탄",
+    "id": "n847fde74",
+    "category": "IT",
+    "source": "머니투데이",
+    "time": "방금 전",
+    "url": "https://www.mt.co.kr/stock/2026/12/09/2026120913124991774",
+    "title": "본시스템즈, 일본 모터제조사와 맞손…글로벌 사업 기회",
     "summary": [
-      "(서울=연합뉴스) 이밝음 기자 = 정부가 촉법소년 연령 하향 방침을 공식화한 가운데 민주사회를 위한 변호사모임(민변)과 한국여성변호사회(여변)에..."
+      "로봇 전문기업인 코넥스 상장사 본시스템즈가 일본 모터 제조기업 이가라시전기제작소(IGARASHI ELECTRIC WORKS, 이하 이가라시) 및 배성이가라시와 기술 및 사업 협력을 위한 업무협약(MOU)을 체결했다고 9일 밝혔다.",
+      "본시스템즈는 독자적인 핀리스(Pinless) 사이클로이드 감속 기술을 기반으로 로봇 감속기 국산화를 추진하고 있으며 이가라시는 지난 1952년 일본에서 설립된 소형 직류(DC) 모터 제조기업으로 모빌리티, 산업기기,."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "ne0e1741e",
-    "category": "스포츠",
-    "source": "아시아경제",
-    "time": "14분 전",
-    "url": "https://view.asiae.co.kr/article/2026120907311023969",
-    "title": "남종섭 의장, 8일 대한불교조계종 총무원장 예방…\"화합 상생위해 노력\"",
-    "summary": [
-      "남종섭 경기도의회 의장(더민주, 용인3)이 8일 불교문화유산연구소를 방문해 대한불교조계종 진우 총무원장을 예방하고 불교계 관계자들과 환담했다.",
-      "이날 자리에는 불교문화유산연구소장 혜공스님과 조계종 총무원 기획실장 묘장스님이 함께했으며, 경기도의회에서는 안광률 더불어민주당 대표의원, 최종현 지방의회법 제정 추진 TF 단장, 채명신 의원 등이 참석했다.",
-      "이번 방문은 불교계와의 교류를 통해 소통의 폭을 넓히고, 지역사회 화합과 상생의 가치를 나누는 자."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n8e797938",
-    "category": "사회",
-    "source": "연합뉴스",
-    "time": "14분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261208173400005",
-    "title": "[신간] 포퓰리즘, 민주주의의 적인가…'포퓰리즘이라는 오해'",
-    "summary": [
-      "(서울=연합뉴스) 양정우 기자 =."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n5a49ba2e",
+    "id": "n4ff8ee8f",
     "category": "경제",
-    "source": "아시아경제",
-    "time": "15분 전",
-    "url": "https://view.asiae.co.kr/article/2026120701563097127",
-    "title": "[만국박람회 KOREA③]미국 큐레이터 사로잡은 '박 씨'의 윷가락",
+    "source": "머니투데이",
+    "time": "방금 전",
+    "url": "https://www.mt.co.kr/industry/2026/12/09/2026120916141955654",
+    "title": "SK이노, 글로벌 원자재 기업 '비톨'과 인천석화 공동경영 추진",
     "summary": [
-      "1893년 미국 시카고 만국박람회에서 조선인 한 명이 나무 막대기 네 개를 던졌다.",
-      "조선의 윷놀이는 미국 민족학자들의 관심을 끌었다.",
-      "뉴멕시코주 원주민인 주니족의 놀이와 흡사했기 때문이다."
+      "SK이노베이션이 자회사 SK인천석유화학을 글로벌 원자재 트레이딩 기업 비톨(Vitol)과 공동경영하는 방안을 추진한다.",
+      "9일 관련 업계에 따르면 SK이노베이션은 비톨과 연내에 SK인천석유화학 지분 50%와 관련한 SPA(주식매매계약)를 체결하는 것을 목표로 협상을 진행하고 있다.",
+      "현재 SK이노베이션은 SK인천석유화학의 지분 100%를 보유하고 있는데 이의 절반을 내놓기로 한 것이다."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "n30a16241",
-    "category": "경제",
-    "source": "연합뉴스(경제)",
-    "time": "15분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261209015700011",
-    "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+    "id": "nc7399f9f",
+    "category": "IT",
+    "source": "머니투데이",
+    "time": "1분 전",
+    "url": "https://www.mt.co.kr/policy/2026/12/09/2026120914371788141",
+    "title": "안심소득·손목닥터 9988 등 '오세훈 예산' 줄줄이 삭감 어쩌나",
     "summary": [
-      "[연합뉴스 이 시각 헤드라인] - 07:30."
+      "서울시의회, 16일 본회의 전까지 예산증감 조정중 서울런·50플러스재단 등 예산 특정 항목, 이유 없이 '일방삭감' 손목닥터 9988 포인트·AI서울테크연구지원사업·공무원해외 연수 예산도 삭감 민선9기 첫 서울시 예산안을 두고 서울시의회에서 여야 간 공방이 계속되고 있다.",
+      "시의회 118석 가운데 더불어민주당이 80석을 차지한 상황에서 민주당은 오세훈 서울시장의 주요 사업인 서울런, 손목닥터 9988, AI(인공지능) 인재 양성 등을 위한 예산을."
     ],
     "chips": [
-      "#뉴스"
+      "#AI"
     ]
   },
   {
-    "id": "n2543e941",
+    "id": "n3c4b4103",
     "category": "사회",
     "source": "뉴시스",
-    "time": "15분 전",
-    "url": "https://www.newsis.com/view/NISX20261208_0003900807",
-    "title": "민간인으로 치안 공백 메운다?…'안심순찰대' 실효성 의문",
+    "time": "1분 전",
+    "url": "https://www.newsis.com/view/NISX20261209_0003902321",
+    "title": "대구 곽병원 \"위안부 피해자 이용수 할머니 99세 생일 축하\"",
     "summary": [
-      "[서울=뉴시스]최은수 기자 = 경찰이 이상동기 범죄와 스토킹 등 관계성 범죄 예방을 위해 민간인으로 구성된 '지역사회 안심순찰대' 신설에 나섰다.",
-      "내년 상반기 1500명을 시작으로 최대 1만명까지 확대해 치안 사각지대를 줄이고 공공일자리도 창출하겠다는 구상이다.",
-      "다만 경찰관과 같은 법 집행 권한이 없는 민간 인력이 실질적인 범죄예방 효과를 거두고 경찰의 업무 부담까지 줄일 수 있을지는 과제로 남아 있다."
-    ],
-    "chips": [
-      "#고용"
-    ]
-  },
-  {
-    "id": "nb5b42eeb",
-    "category": "사회",
-    "source": "동아일보",
-    "time": "16분 전",
-    "url": "https://www.donga.com/news/Society/article/all/20261209/135166271/1",
-    "title": "서울 마포구 4층 건물서 불…3명 병원 이송",
-    "summary": [
-      "9일 오전 5시 29분쯤 서울 마포구 상수동의 한 4층짜리 건물 2층에서 불이 났다.이 불로 5명이 구조됐으며 이 중 10대 2명과 80대 1명 등 3명이 연기 흡입으로 병원에 이송됐다.나머지 구조자 2명은 현장에서 응급조치를 받았다.",
-      "3명은 자력으로 대피했다.소방 당국은 차량 17대와 인력 59명을 투입해 화재 발생 41분 만인 오전 6시 10분쯤 불을 완전히 껐다.소방 당국은 정확한 화재 원인을 조사 중이다.(서울=뉴스1)."
+      "[대구=뉴시스]정재익 기자 = 대구 곽병원이 일본군 '위안부' 피해자 이용수 할머니의 99세 생일을 앞두고 축하 행사를 열었다.",
+      "9일 곽병원에 따르면 곽동협 병원장과 병원 간부들은 이날 오전 본관 1층 대합실에서 이 할머니에게 꽃다발과 선물을 건네고 기념사진을 찍었다.",
+      "병원은 오는 11일 백수연과 13일 생일을 앞둔 이 할머니를 위해 이번 자리를 마련했다."
     ],
     "chips": [
       "#의료"
     ]
   },
   {
-    "id": "n276d9d31",
+    "id": "n49afc5e8",
     "category": "경제",
-    "source": "동아일보",
-    "time": "17분 전",
-    "url": "https://www.donga.com/news/Society/article/all/20261209/135166268/1",
-    "title": "민희진 vs 하이브 ‘225억 풋옵션’ 소송 항소심 오늘 시작",
+    "source": "뉴시스",
+    "time": "1분 전",
+    "url": "https://www.newsis.com/view/NISX20261209_0003902147",
+    "title": "물가 안 꺾이자…투자자들 \"주요국 2029년까지 고금리\" 베팅",
     "summary": [
-      "민희진 전 어도어 대표와 하이브 간 255억원 상당의 풋옵션(주식매수청구권) 소송 항소심이 9일 시작된다.",
-      "서울고법 민사12-3부(부장판사 서승렬·장석조·함상훈)는 이날 오전 10시10분 민 전 대표(현 오케이레코즈 대표)가 하이브를 상대로 제기한 주식매매대금 청구 소송 항소심 첫 변론기일을 진행한다.",
-      "민 전 대표와 하이브는 2024년 4월부터 경영권 탈취 의혹과 뉴진스 차별 대우 의혹 등으로 갈등을 빚었다.하이브는 2024년 8월 공개한 반기."
+      "[서울=뉴시스]신정원 기자 = 시장에서 2029년까지 주요국 정책금리가 현재 수준을 웃돌 것이란 전망이 나오고 있다고 파이낸셜타임스(FT)가 9일(현지 시간) 보도했다.",
+      "고물가 고착화로 각국 중앙은행들이 긴축 기조를 장기간 유지할 수 있다는 판단이다.",
+      "금리 선물시장에서는 미국 연방준비제도(Fed·연준)와 유럽중앙은행(ECB), 영란은행(BoE), 일본은행(BoJ) 등이 모두 2029년까지 기준금리를 현재보다 높게 유지할 것으로 예상하고 있다."
+    ],
+    "chips": [
+      "#금리",
+      "#정책"
+    ]
+  },
+  {
+    "id": "n5a8db217",
+    "category": "사회",
+    "source": "머니투데이",
+    "time": "2분 전",
+    "url": "https://www.mt.co.kr/society/2026/12/09/2026120914191725401",
+    "title": "음료 가져간 발달장애인에 '수갑'…빗속 오체투지 나선 발달장애인 부모들",
+    "summary": [
+      "장애인단체, 서울경찰청 앞 오체투지 결의대회 경미범죄심사 대상 확대·경찰 인권교육 강화 촉구 경찰이 발달장애인을 체포·수사하는 과정에서 과도한 물리력을 행사했다는 의혹이 제기되면서 장애인단체들이 진상규명과 경찰의 공식 사과를 촉구했다.",
+      "발달장애인의 특성을 고려하지 않은 수사 관행이 반복되고 있다며 재발 방지 대책도 요구했다.",
+      "전국장애인부모연대(부모연대) 서울지부와 장애인차별금지추진연대는 9일 서울 종로구 서울경찰청 앞에서 '발달장애인 대상 공권."
+    ],
+    "chips": [
+      "#교육"
+    ]
+  },
+  {
+    "id": "n58d93811",
+    "category": "사회",
+    "source": "뉴시스",
+    "time": "2분 전",
+    "url": "https://www.newsis.com/view/NISX20261209_0003902286",
+    "title": "시흥시, 전국 기초지자체 재난평가서 2년 연속 최우수'",
+    "summary": [
+      "[시흥=뉴시스] 박석희 기자 = 침수·교량 붕괴 같은 재난 위험이 커지는 가운데 시흥시가 전국 기초지자체 재난관리 평가에서 2년 연속 최고 등급을 받았다.",
+      "재난 대응 역량이 외부 평가를 통해 다시 검증되면서 시민 안전 수준과 재난 대응 체계 관심도 커질 전망이다.",
+      "경기 시흥시는 행정안전부가 실시한 '2026년 재난관리평가'에서 전국 227개 기초지방자치단체 가운데 최우수기관으로 선정돼 2년 연속 대통령 표창을 받았다고 9일 밝혔다."
+    ],
+    "chips": [
+      "#정치"
+    ]
+  },
+  {
+    "id": "n38a9a839",
+    "category": "사회",
+    "source": "뉴시스",
+    "time": "3분 전",
+    "url": "https://www.newsis.com/view/NISX20261209_0003902270",
+    "title": "남해안남중권, \"전라선 고속화·한반도 KTX\" 등 지원건의",
+    "summary": [
+      "[고흥=뉴시스] 김석훈 기자 = 전남광주·경남 9개 시·군이 참여하는 '남해안남중권발전협의회'가 전라선 철도 고속화와 한반도 KTX 건설, 남해바다 이순신해 병행 표기 등을 국가에 공동 건의했다.",
+      "남해안남중권발전협의회는 9일 9개 시·군 단체장 등이 참석한 가운데 고흥썬밸리리조트에서 제27차 정기회를 열고 공동 현안 해결을 위한 공동건의문 3건을 채택했다.",
+      "공동건의문에는 전라선 고속화 철도와 한반도 KTX 건설을 통한 남해안 교통 접근성 개선,."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "n1fb168ac",
-    "category": "IT",
+    "id": "n00cd0430",
+    "category": "경제",
     "source": "연합뉴스(경제)",
-    "time": "38분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261208167700546",
-    "title": "[글로컬] 견제받지 않는 '황제들'의 위험한 독주",
+    "time": "5분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261209143600002",
+    "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
     "summary": [
-      "(서울=연합뉴스) 한승호 선임기자 = 인공지능(AI)이 인류의 미래를 바꿀 것이라는 기대 속에 각광을 받아온 엔비디아의 최고경영자(CEO) 젠슨..."
+      "(서울=연합뉴스) 김지연 기자 = 원/달러 환율은 미국 기준금리 결정을 앞둔 9일 외국인의 달러 매매에 장중 급등했다가 하락세로 돌아섰다."
     ],
     "chips": [
-      "#AI",
-      "#엔비디아"
+      "#금리",
+      "#환율"
+    ]
+  },
+  {
+    "id": "n99bfb115",
+    "category": "사회",
+    "source": "연합뉴스",
+    "time": "5분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261209142300005",
+    "title": "RM·닝닝, 뉴욕 피살 中 이민자 추모…\"아시안 혐오 멈추라\"",
+    "summary": [
+      "(서울=연합뉴스) 이태수 기자 = 미국 뉴욕 지하철에서 10대 흑인 청소년들의 폭행으로 중국계 남성 재키 량(량제차이·梁傑財·42)이 사망한 사..."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "nb8da81c6",
+    "category": "사회",
+    "source": "연합뉴스",
+    "time": "5분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261209142000055",
+    "title": "'22억 연구비 편취' 이장호 전 군산대 총장 2심서 법정구속",
+    "summary": [
+      "(전주=연합뉴스) 나보배 기자 = 정부 지원 연구비 22억원을 빼돌린 혐의로 이장호(61) 전 국립군산대학교 총장이 2심에서 실형을 선고받고 법..."
+    ],
+    "chips": [
+      "#교육"
+    ]
+  },
+  {
+    "id": "n1c938a92",
+    "category": "사회",
+    "source": "연합뉴스",
+    "time": "6분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261209144200065",
+    "title": "[부고] 이석상(유한타스 대표)씨 모친상",
+    "summary": [
+      "[부고] 이석상(유한타스 대표)씨 모친상."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "nfc8c227d",
+    "category": "IT",
+    "source": "연합뉴스(경제)",
+    "time": "6분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261209144100065",
+    "title": "인천로봇랜드 산업용지 첫 분양…로봇기업 집적화 시동",
+    "summary": [
+      "(인천=연합뉴스) 신민재 기자 = 인천도시공사(iH)는 인천로봇랜드 도시첨단산업단지 내 산업시설용지를 처음으로 공급한다고 9일 밝혔다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n284520ba",
+    "category": "경제",
+    "source": "아시아경제",
+    "time": "8분 전",
+    "url": "https://view.asiae.co.kr/article/2026120916094489814",
+    "title": "유명현 산청군수, 기업과 함께 지역경제 해법 찾는다",
+    "summary": [
+      "경남 산청군이 지역 기업인들과 간담회를 열고 근로자 정주 여건과 농공단지 기반시설 개선 등 기업 현장의 건의 사항을 들었다.",
+      "군은 건의 내용을 검토해 행정 지원과 향후 사업계획에 반영할 방침이다.",
+      "산청군은 9일 군청 대회의실에서 '민선 9기 군민과의 대화의 날 기업인 간담회'를 개최했다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n8e12bdee",
+    "category": "IT",
+    "source": "연합뉴스(경제)",
+    "time": "9분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261209041951008",
+    "title": "[특징주] 삼전 2.5%·하이닉스 3.2% 하락…하루만에 약세 전환(종합)",
+    "summary": [
+      "(서울=연합뉴스) 곽윤아 기자 = 삼성전자[005930]와 SK하이닉스[000660]가 9일 동반 하락했다."
+    ],
+    "chips": [
+      "#삼성전자",
+      "#SK하이닉스"
+    ]
+  },
+  {
+    "id": "n8c10c2de",
+    "category": "경제",
+    "source": "아시아경제",
+    "time": "9분 전",
+    "url": "https://view.asiae.co.kr/article/2026120916032363390",
+    "title": "[단독] 빚으로 몸집 키운 상장리츠…주주에 손 벌렸다[각자도생 제이알리츠]",
+    "summary": [
+      "국내 상장 부동산투자회사(리츠·REITs)가 저금리기에 빚을 내 몸집을 키우고, 금리가 오르자 유상증자로 주주에게 다시 돈을 조달해 빚을 갚아 왔다는 연구 결과가 나왔다.",
+      "순이익보다 많은 배당금을 지급하는 관행 탓에 유동성 위기에 대응할 자금을 내부에 충분히 쌓지 못했다는 분석이다.",
+      "제이알글로벌리츠 사태를 계기로 배당과 자금조달 구조를 손질해야 한다는 지적이 나온다."
+    ],
+    "chips": [
+      "#부동산",
+      "#금리"
+    ]
+  },
+  {
+    "id": "nefb9d652",
+    "category": "경제",
+    "source": "아시아경제",
+    "time": "10분 전",
+    "url": "https://view.asiae.co.kr/article/2026120914285377108",
+    "title": "모건스탠리, 내년 1분기 브렌트유 전망치 95달러로 하향…\"공급 과잉 전망\"",
+    "summary": [
+      "모건스탠리가 내년 글로벌 원유 시장이 다시 공급 과잉 상태에 접어들 가능성이 크다며 1분기 국제유가 전망치를 하향 조정했다.",
+      "모건스탠리는 8일(현지시간) 보고서를 통해 내년 1분기 브렌트유 현물 가격 전망치를 기존 배럴당 100달러에서 95달러로 낮췄다.",
+      "모건스탠리는 \"전쟁이 종식되고 미국의 봉쇄 조치가 해제되면 이론적으로 원유 공급이 비교적 빠르게 회복될 수 있다\"면서도 \"공급이 내년 내내 지금처럼 제한적인 수준에 머물 가능성도 있다\"고 설명."
+    ],
+    "chips": [
+      "#뉴스"
     ]
   }
 ];
@@ -649,20 +642,20 @@ window.KEYWORD_TOP = [
   {
     "rank": 1,
     "tag": "뉴스",
-    "mentions": "2850건",
-    "trend": "+335%"
-  },
-  {
-    "rank": 2,
-    "tag": "AI",
     "mentions": "1940건",
     "trend": "+195%"
   },
   {
+    "rank": 2,
+    "tag": "AI",
+    "mentions": "1680건",
+    "trend": "+155%"
+  },
+  {
     "rank": 3,
-    "tag": "엔비디아",
-    "mentions": "1550건",
-    "trend": "+135%"
+    "tag": "금리",
+    "mentions": "1680건",
+    "trend": "+155%"
   }
 ];
 // ====AUTO-GENERATED-END====
