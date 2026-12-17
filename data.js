@@ -1,15 +1,61 @@
 // ====AUTO-GENERATED-START====
-// 마지막 업데이트: 2026-12-17 01:58:12
+// 마지막 업데이트: 2026-12-17 08:01:15
 window.NEWS_DB = [
   {
-    "id": "n4567177b",
+    "id": "n72a1f89b",
     "category": "IT",
-    "source": "시사뉴스",
-    "time": "1시간 전",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15VFBZOEtaM2JDLWFka1hDaDM2N2NIRGs1VS1rOGtvaVV0TFozbzFtRkEwMGNiZTRGM0Q0bXI1aXg5azRDRjRmNTlod1FkekZVNFBqRDloWUFsUGhaVU9BTjhpMA?oc=5",
-    "title": "스페이스X, 브로드컴과 손잡고 AI 반도체 개발…엔비디아 의존도 낮추나",
+    "source": "중앙이코노미뉴스",
+    "time": "2시간 전",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QQ3llNGlTaF9TY3h3X2dNOU9SbklzdkJwSUI1LWtmVDU2WkhqekVwdU5fcXpJbVQxOEcxWTREZGNDSUxMSXlpXzlVWmM1NHB1OGJHVHhEX0xuekRoMk82cVJvUEZGVV93aWlsdW5wSlRUQQ?oc=5",
+    "title": "AI칩 팔려 돈까지 빌려주는 엔비디아…삼성전자·SK하이닉스엔 호재",
     "summary": [
-      "스페이스X, 브로드컴과 손잡고 AI 반도체 개발…엔비디아 의존도 낮추나 시사뉴스."
+      "AI칩 팔려 돈까지 빌려주는 엔비디아…삼성전자·SK하이닉스엔 호재 중앙이코노미뉴스."
+    ],
+    "chips": [
+      "#AI",
+      "#엔비디아",
+      "#삼성전자",
+      "#SK하이닉스"
+    ]
+  },
+  {
+    "id": "n953f0c8d",
+    "category": "IT",
+    "source": "이투데이",
+    "time": "2시간 전",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lcWRfM3dnanI0SHpCZFY2bnBZQ1BxRkkyeUNxbi16MEEwOW5PeTdiWTc3SHI0dkdqQ3I4U2F2N1NTeXNwRDNYclpxS0p2ZTk0STNOaA?oc=5",
+    "title": "메모리가 파운드리 살린다…삼성전자, 美 텍사스에 '첨단 칩 허브' 구축",
+    "summary": [
+      "메모리가 파운드리 살린다…삼성전자, 美 텍사스에 '첨단 칩 허브' 구축 이투데이."
+    ],
+    "chips": [
+      "#반도체",
+      "#삼성전자"
+    ]
+  },
+  {
+    "id": "ne6cfe0b2",
+    "category": "IT",
+    "source": "아이티데일리",
+    "time": "2시간 전",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VLUo1LUFyN0RMNHRZUFlLb2VvWWxUbXRyem5HdWI4MG1MSEVrVUFXcUdka1BDVnBVV2FwVlM5bV91cTRkUDNSQ0JQZlVSR1lhVXpwVU1JcFBnUUlwVWdqWGVWUVRVblpo?oc=5",
+    "title": "삼성, 美 테일러 반도체 팹 3곳 증설…HBM 베이스 다이 생산 추진",
+    "summary": [
+      "삼성, 美 테일러 반도체 팹 3곳 증설…HBM 베이스 다이 생산 추진 아이티데일리."
+    ],
+    "chips": [
+      "#반도체"
+    ]
+  },
+  {
+    "id": "n743912fd",
+    "category": "IT",
+    "source": "한국경제",
+    "time": "7시간 전",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlclNsVTlMS2RlblFnc0lBd0lTZjhsV2h4T0dTem9VdVFqYWhjUlJENjZIeV80UnNubENfdGFUa0RaYzhfbmE2Q0RUaG04QlJLbG1rX2RaeWFxZw?oc=5",
+    "title": "'엔비디아·화웨이' 반도체 활용했다더니…中 AI 비서 공개",
+    "summary": [
+      "'엔비디아·화웨이' 반도체 활용했다더니…中 AI 비서 공개 한국경제."
     ],
     "chips": [
       "#AI",
@@ -18,10 +64,25 @@ window.NEWS_DB = [
     ]
   },
   {
+    "id": "n0840be86",
+    "category": "IT",
+    "source": "지디넷코리아",
+    "time": "7시간 전",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CN1FBaDFlWlBBUnIwUDBxemZTTkxQck42WFl4T2phc2JtT1dHVm1KZGQ1VkVhbWZmZU5MdkZ1bDFFa20tSHVOVDhwejBoejF2SnBfeXhR?oc=5",
+    "title": "[AI 고속도로] 앤트로픽, 엔비디아 AI 칩 구매에 170억 달러 조달 추진",
+    "summary": [
+      "[AI 고속도로] 앤트로픽, 엔비디아 AI 칩 구매에 170억 달러 조달 추진 지디넷코리아."
+    ],
+    "chips": [
+      "#AI",
+      "#엔비디아"
+    ]
+  },
+  {
     "id": "nb30281ec",
     "category": "IT",
     "source": "파이낸셜투데이",
-    "time": "2시간 전",
+    "time": "8시간 전",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uV0h3TzNoQXVZdFRYY0pfTFhrM0lEQ2NCSUotSDRSZ0JxNmxkbi1GdGtDSE5aN2ZQUXozQkRIZ2hLMF9JcUJFWHpqZ29MbGR3aEhPNmlWNmllcXJJSW5jcVFIUWxuVlhWekHSAW5BVV95cUxPd0tIX0dTdjhxMHNtWUd6U3ZiZnFSU2N6cHJ1N2UzazNhVWcyM2pFZFhHZkFVRXhHeHBQVHlZM3RzWDRmaFZLdWdvYVdua1ltdTh2QnBUMjU4NElFdzNvZTlHZl81M3dNeUsySS1TUQ?oc=5",
     "title": "삼성전자, SK하이닉스 HBM 턱밑 추격…HBM4E 주도권 경쟁 본격화",
     "summary": [
@@ -34,26 +95,10 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "ndcd69304",
-    "category": "IT",
-    "source": "대한데일리",
-    "time": "3시간 전",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaNmE5VFl0NnBlRlZZeTJrTzZYY0ZONmIzTkthOGdKRF9uVHFFU2MtZVc4WDZDb2VndVMzQWU5b1IzQ1dYcklIcXgtV3BYUl8xU1dOdFdyWmdiSnRtZ2N2VXhKbVhRU09lT2Y4?oc=5",
-    "title": "스페이스X도 자체 AI 반도체 개발 가세…엔비디아 독주에 도전하는 빅테크",
-    "summary": [
-      "스페이스X도 자체 AI 반도체 개발 가세…엔비디아 독주에 도전하는 빅테크 대한데일리."
-    ],
-    "chips": [
-      "#AI",
-      "#반도체",
-      "#엔비디아"
-    ]
-  },
-  {
     "id": "n203060b1",
     "category": "IT",
     "source": "서울일보",
-    "time": "4시간 전",
+    "time": "10시간 전",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tMnJQdzJoX2prZU83UGJOa0hEZmhjcVlFcXR4ZnRUOEJidVE4Mng2UjNfbThaZnVqX0dSUzdNZWJybXVsTnl2V2Rwd3l1SzFQTGoxWkVWOEhwcXhnNmtISm9NM2JKWnozRmxsd9IBb0FVX3lxTFA3emVzd3pDa0FFODh4UlJBenJxZ0dzRmtpZzM5SXhGd3ltenJ5M3VkcVFfeElaNVpCWGs0TVlhZDgxR2FoWFQ5MUFkeEZyTUQ1eWItb1NoazBCekdUbUlHVlZKYXk3QlMzZnladEdObw?oc=5",
     "title": "관악, 유망 스타트업 14개사 관악S밸리로… 미래 유니콘 키운다",
     "summary": [
@@ -61,39 +106,6 @@ window.NEWS_DB = [
     ],
     "chips": [
       "#스타트업"
-    ]
-  },
-  {
-    "id": "ne1b76a77",
-    "category": "IT",
-    "source": "핀포인트뉴스",
-    "time": "5시간 전",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Mck1oXzllSnBlSzZGdXFMdzYtTElLUjdpckU4Sl9Yc3Z4ZjZEQnplQ2xabHVvWURKZGhmTVZXeUxKNEQ1OHVKZXBLaWpJZDJVUHI3MS00WEJtZjZrYmRKYWF0UXlhdC1rVTc3dDRzcTlzQmPSAXdBVV95cUxONDlMRk5nb3dvcUI2MGlEU3NYbkpyQ2tHMXU0Mnk1MVptWnpvRFJHV2haQjNldTZBZDVOdkVSOG1ScDNDdjZ5T1dnMk1iN3lwbno0YkJsZkVQWVAwTEFjSmx0UXVqVkVJRFE4MVNaanZVb1VtUktzaw?oc=5",
-    "title": "AI 반도체 거대한 뭉칫돈 몰렸다…삼성전자·SK하이닉스에 훈풍 불까",
-    "summary": [
-      "AI 반도체 거대한 뭉칫돈 몰렸다…삼성전자·SK하이닉스에 훈풍 불까 핀포인트뉴스."
-    ],
-    "chips": [
-      "#AI",
-      "#반도체",
-      "#삼성전자",
-      "#SK하이닉스"
-    ]
-  },
-  {
-    "id": "ne35268e9",
-    "category": "IT",
-    "source": "한겨레",
-    "time": "17시간 전",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rZ3g0QnRmYlo1VEo4OGU3TlBZM1BwWi1lQ0U0YWp4NlZtU2dmdUs2VDVINzNoUmZTdUZ2bzlQcXlTUFBlRENYZ1RmdUJlSm1mTzdqVXMxMHg4SlY2MUpieGJtdi1tU00xcEFhaQ?oc=5",
-    "title": "“엔비디아, 중국 판매 허용된 저사양 AI 반도체도 공급 중단”",
-    "summary": [
-      "“엔비디아, 중국 판매 허용된 저사양 AI 반도체도 공급 중단” 한겨레."
-    ],
-    "chips": [
-      "#AI",
-      "#반도체",
-      "#엔비디아"
     ]
   },
   {
@@ -114,7 +126,7 @@ window.NEWS_DB = [
     "id": "n4690d1c4",
     "category": "스포츠",
     "source": "부산일보",
-    "time": "1일 전",
+    "time": "2일 전",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12UV9kUWtEdnFmMVpRZnpPTHQ1NWhrSWZaaFVhZDgwcmtQNDdpVFRrM0hyZy1qb1FmNUwyZ1drQ29OemRlcXlRMGM1QVpBbU5XRmUwVWNNQ1F2QnZqODhwZFl2WGg2Rjl5S3pxN3hkcUZNYlJmWWlTTg?oc=5",
     "title": "‘캡틴’ 손흥민, 10년 연속 한국을 빛낸 스포츠 스타 1위",
     "summary": [
@@ -139,26 +151,10 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "ndd1b2d87",
-    "category": "IT",
-    "source": "조선일보",
-    "time": "2일 전",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRzlWeElRVEk3Y0VQejNJN0xORmtaR1M2cXByaFlaU05ES0NMUXE2LU4wZFNndHE2endiT1kwOW5VVTJ5RHFSdEhWZENPRTFHMlAtVUxpeGdTWk9mWFNfZ25BNkJJLXhMX1ZTYzJxa2pjcW04NXZkM180M1QwUXM5Vzg5UQ?oc=5",
-    "title": "SK하이닉스·삼성전자 HBM 점유율 격차 한자릿수로…HBM4에 시장 판도 변화",
-    "summary": [
-      "SK하이닉스·삼성전자 HBM 점유율 격차 한자릿수로…HBM4에 시장 판도 변화 조선일보."
-    ],
-    "chips": [
-      "#반도체",
-      "#삼성전자",
-      "#SK하이닉스"
-    ]
-  },
-  {
     "id": "n368c6831",
     "category": "스포츠",
     "source": "연합뉴스",
-    "time": "2일 전",
+    "time": "3일 전",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GZTV4a09WeU55ZEwwQU5oczA2Unl0R05zcU5NN0J1RHQ1VndLUTk5c1J5WlRLV3VmclZ2OU95dTktajlXSnJVU1NCcl9mSFlOX2xzSHpQMWdoZk1iOGlZTtIBYEFVX3lxTE1GZTV4a09WeU55ZEwwQU5oczA2Unl0R05zcU5NN0J1RHQ1VndLUTk5c1J5WlRLV3VmclZ2OU95dTktajlXSnJVU1NCcl9mSFlOX2xzSHpQMWdoZk1iOGlZTg?oc=5",
     "title": "손흥민, 10년 연속 한국을 빛낸 스포츠 스타 1위…한국갤럽 조사",
     "summary": [
@@ -172,7 +168,7 @@ window.NEWS_DB = [
     "id": "nf1040792",
     "category": "부동산",
     "source": "한국주택경제신문",
-    "time": "13일 전",
+    "time": "14일 전",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TWEo2dXVlWXRTQm5OWVRfS1lzUkZCRlhEV3ZheGkxNkdFak42cVM1LVhCRXJXNmJCTjRxTEJLYl9TS3dkQ0p6bmtEVjYwYnFuRlB4VFNMOUZMZ3MwTlgyRjJWYXRncE5k?oc=5",
     "title": "강남 지고 강북·경기 떴다…수도권 집값 혼조세",
     "summary": [
@@ -186,7 +182,7 @@ window.NEWS_DB = [
     "id": "nfdb63cc0",
     "category": "경제",
     "source": "업코리아",
-    "time": "19일 전",
+    "time": "20일 전",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CMkFEdXBqQ3dRX0x4c3Y4M00tU1Z3LWxqcjJEWkFIbTNOR2JNUDNXZFllMExnYkdxVUFDNmQybTJSM2VhQWl4MS1WTDdmYmVDMGMzMUZPWC1WN0pYRmdPWFZCWXVxR0M4a1YwSW93?oc=5",
     "title": "[오늘 증시 전망] 코스피 4,700선 회복했지만 상승폭 축소…27일 외국인 수급·환율이 관건",
     "summary": [
@@ -200,7 +196,7 @@ window.NEWS_DB = [
     "id": "nfc044467",
     "category": "IT",
     "source": "네이버 프리미엄콘텐츠",
-    "time": "21일 전",
+    "time": "22일 전",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNUl6MGIwT1lrUTA0Q3hkbUd0dzhzQzQxRnVVTGhUaThaLW1YS2x5YTdaTzFINVdwbTliYTBLY2RXQzd4NDd3cUxyenl2WndidWFqOG9CZFBhcEMwaEtmUERFWEl0QldWcTFuRTdTMGV1Q0gzdG9PTldNOHhhSmpkZ0xXY0tYNHE2YUF3bWZiellXYU93?oc=5",
     "title": "내일 금통위, 기준금리 3.25%로 오를까… 반도체 호황이 부른 금리 인상, 과거 25번은 '왜 올리느냐'가 갈랐다",
     "summary": [
@@ -232,7 +228,7 @@ window.NEWS_DB = [
     "id": "n1dfabbf3",
     "category": "부동산",
     "source": "뉴스핌",
-    "time": "22일 전",
+    "time": "23일 전",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SWGtlNU5OTkxTUkdDS2l2dmVWZmd2dnVsbE5LanJBcmRhZnBMbHRkMG10aktXMHZsX0tQNHB1ZEd6QTAyazRTTUhOcmZTVk5BTzFEOF9zODVQb2oz?oc=5",
     "title": "서울 집값 상승폭 반토막…전세 매물 줄고 분양도 급감",
     "summary": [
@@ -264,7 +260,7 @@ window.NEWS_DB = [
     "id": "nc29dfbb1",
     "category": "사회",
     "source": "더코리아",
-    "time": "25일 전",
+    "time": "26일 전",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGVWVtOENPSzNxaTA2cXprTjBtQW90MFlZRkdCUlNkSlNLaXdxaGhPX1NiNHZueGpOWnpaNFpzZXB6TncyUWh1dGNOSQ?oc=5",
     "title": "수원특례시, 11월 ‘구인·구직의 날’ 개최 > 뉴스",
     "summary": [
@@ -276,14 +272,14 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "na6b89cf5",
+    "id": "n9f89c52e",
     "category": "부동산",
-    "source": "한국경제",
-    "time": "36일 전",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VYUp5S011XzZqQ0JLWFg4cVBPbU12dXdTWWRTTWhjbTJYT28yQW0wc3VvVVJyVjZLQkZmYjlkd3p4THRTN19JWkFPUnRuSmRwWlM2NDJzWkc2QQ?oc=5",
-    "title": "\"집값 6억 빠졌는데 전세 5억 뛰었다\"…서울 이 동네 '초비상' [시장톡]",
+    "source": "경인방송 뉴스",
+    "time": "58일 전",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hTGtaTjd3UkVySkFocW43aGNPS2paSkxrZWFZY0lrQ2hxVERmWm9yX0pBTy1EZ05xUUlqUzlNcGdDaWhXczRPdXhhdGNTYkZOa1hBeExzZ0hWYjlISmRPUTk4VUzSAWhBVV95cUxOMi05bVdQRHJ0YU5MdHNKekdPblNLS3k1WjZ3ZEdwSU91eHEtNGZYRFo3UzdFQWh5WGJ6dXRaellNWlhrakp2Um5ZYzM5Nnp0eS0tWjNhbzNDN0g3LU44algxYnUxYXpvUg?oc=5",
+    "title": "수도권 집값 다시 들썩이는데, 내 집 마련은 더 멀어져…매매·전세·분양 '삼중 부담'",
     "summary": [
-      "\"집값 6억 빠졌는데 전세 5억 뛰었다\"…서울 이 동네 '초비상' [시장톡] 한국경제."
+      "수도권 집값 다시 들썩이는데, 내 집 마련은 더 멀어져…매매·전세·분양 '삼중 부담' 경인방송 뉴스."
     ],
     "chips": [
       "#부동산",
@@ -291,25 +287,10 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "n6b5df4e8",
-    "category": "IT",
-    "source": "KDI 경제교육·정보센터",
-    "time": "100일 전",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JWU9vamN0cmh0VkpaLXZ3aTVjX194d2JMcmhCQ2ZIX1pQVFBKOFhEMGl5dGtxZEduRDhWczJoTkpBQlhYNGhpOEdIcUoxR01MX0pTZzh2dWptdEh1cDZkRzNxLVgybUxINXNqcw?oc=5",
-    "title": "스타트업 강국으로 가는길: 국가전략과 유니콘의 탄생",
-    "summary": [
-      "스타트업 강국으로 가는길: 국가전략과 유니콘의 탄생 KDI 경제교육·정보센터."
-    ],
-    "chips": [
-      "#스타트업",
-      "#교육"
-    ]
-  },
-  {
     "id": "n657e0140",
     "category": "경제",
     "source": "연합뉴스TV",
-    "time": "111일 전",
+    "time": "112일 전",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rdGZhcGJlUmFqWjByaGFpZG1TZHEtUnpFbjM5NF9QdzlWOXliTW0tX0ZYa0pEQXdHbUt3S3pPYVNzUGJJZEtqZHotSHZDVTVFTTlNaW1UZUstNjFGTEt2Rk1hWmZ5MjA?oc=5",
     "title": "7,000선 넘보던 코스피…금리 인상에 상승폭 축소",
     "summary": [
@@ -320,155 +301,110 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "n591ac725",
+    "id": "nbc27bc5a",
     "category": "IT",
-    "source": "머니투데이",
-    "time": "1분 전",
-    "url": "https://www.mt.co.kr/tech/2026/12/17/2026121709431974315",
-    "title": "\"더 뛰어난 AI 활용하면 AI 해킹 방어 가능\"…오픈AI, 보안 인재 1000명 키운다",
+    "source": "연합뉴스",
+    "time": "295일 전",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UNnlsSTY5eHFYNEZ6ZktBM216dFF6Q0J5Z1NVYm56M3A2TUFNMDM0U081NTNsZVNJTy1MWklmVGc0cEdLVk5NRHFiTWtHbmx2b2ItSkVEV1A2ZFnSAWBBVV95cUxOV3Z3V2F3aWJvV3dDNDc4OXpfRmpyaDgtaExGWC1ZTUxvX2M4ZVZPNC1rZHpQeUtSNXlIZjc0dHdGWTdfUXpJQXdac1lZU3Mza3NvdHVweFFNYXhmdDMyZWs?oc=5",
+    "title": "스타트업·벤처를 유니콘으로…전북도, '창업 천국' 구상 발표",
     "summary": [
-      "\"AI를 활용해 방어자는 공격자보다 한발 앞서 대응할 수 있습니다.\" 제이슨 권 오픈AI 최고전략책임자(CSO)는 17일 서울 강남구 그랜드 인터컨티넨탈 서울 파르나스에서 '방어자의 시간'을 주제로 진행된 오픈AI 기자간담회에서 \"AI의 발전으로 보안 전문가들은 그 어느 때보다 훨씬 빠르게 취약점을 찾아 고칠 수 있게 됐다\"면서 이 같이 밝혔다.",
-      "공격자들 역시 오픈소스 AI 모델을 바탕으로 더 강력한 도구를 쓸수 있게 됐지만, 여전히 방어자가."
+      "스타트업·벤처를 유니콘으로…전북도, '창업 천국' 구상 발표 연합뉴스."
     ],
     "chips": [
-      "#AI"
+      "#스타트업"
     ]
   },
   {
-    "id": "n53a22fa4",
-    "category": "IT",
-    "source": "아시아경제",
-    "time": "1분 전",
-    "url": "https://view.asiae.co.kr/article/2026121710564831675",
-    "title": "귀뚜라미보일러 AI 숏폼 챌린지에 900여 편 몰려…수상작 8편 선정",
+    "id": "nae139793",
+    "category": "사회",
+    "source": "테크M",
+    "time": "방금 전",
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158463",
+    "title": "티머니모빌리티, 결제내역 8만6000여건 유출...가맹점·직원 정보 포함",
     "summary": [
-      "귀뚜라미는 생성형 인공지능(AI)을 활용한 '2026 귀뚜라미 AI 숏폼 영상 챌린지'에 900여 편의 작품이 접수된 가운데 최우수상과 우수상 등 수상작 8편을 선정했다고 17일 밝혔다.",
-      "'따뜻함도 AI 시대'를 주제로 진행한 이번 챌린지는 귀뚜라미보일러의 'AI 방방 난방 시스템'을 소재로 고객들이 직접 홍보 영상을 제작하는 참여형 이벤트다.",
-      "지난 11월 11일부터 30일까지 AI 콘텐츠 제작에 관심 있는 성인을 대상으로 15초 내외의 숏폼."
-    ],
-    "chips": [
-      "#AI"
-    ]
-  },
-  {
-    "id": "n9226c184",
-    "category": "스포츠",
-    "source": "동아일보",
-    "time": "1분 전",
-    "url": "https://www.donga.com/news/Sports/article/all/20261217/135217125/1",
-    "title": "여자배구, 샐러리캡 3억원 삭감…개인 보수 상한은 남자부 절반 이하",
-    "summary": [
-      "여자 프로배구 선수들의 몸값이 또 한 번 낮아진다.",
-      "올 시즌을 앞두고 개인 보수 상한액을 대폭 줄인 데 이어 다음 시즌부터는 구단별 샐러리캡(연봉 총액 상한)도 축소한다.한국배구연맹(KOVO)은 지난 14일 서울 중구 코트야드 메리어트 서울 명동 호텔에서 제23기 제3차 이사회 및 임시총회를 열고 여자부 선수 정원 및 보수 변경안을 의결했다고 17일 밝혔다.이에 따라 2027~2028시즌부터 두 시즌 동안 여자부 구단당 국내 선수 보수 총액은."
+      "티머니 자회사 티머니모빌리티에서 가맹점 정보와 임직원 정보, 결제내역이 유출되는 침해사고가 발생했다.티머니모빌리티는 지난 14일 PG관리자웹에 대한 침해사고를 인지하고 ▲가맹점 정보 141건(중복 포함 256건) ▲내부 임직원 정보 60건(중복 포함 180건) ▲결제내역 6만2659개(중복 포함 8만6734건) 등이 유출된 사실을 확인했다고 17일 밝혔다.",
+      "PG관리자웹은 가맹점의 결제내역을 조회하고 정산 업무를 수행할 수 있는 내부 업무용 시스."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "n42e741dc",
-    "category": "스포츠",
-    "source": "동아일보",
-    "time": "1분 전",
-    "url": "https://www.donga.com/news/Entertainment/article/all/20261217/135217118/1",
-    "title": "류현진, LA 다저스 계약 비화…“마감 20초 전 600만 달러 더 올렸다”",
+    "id": "naa58a3f2",
+    "category": "IT",
+    "source": "테크M",
+    "time": "방금 전",
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158462",
+    "title": "삼성전자, AI-RAN 시장 뚫었다...日 KDDI 전국망 구축",
     "summary": [
-      "프로야구 한화 이글스의 류현진이 미국 메이저리그(MLB) 진출 당시 LA 다저스와의 극적인 계약 협상 비화를 공개했다.16일 방송된 MBC 예능 프로그램 ‘라디오 스타’에는 류현진, 윤석민, 황재균, 양현종이 게스트로 출연했다.이날 류현진은 메이저리그 진출 당시 LA 다저스와의 계약 협상 비화를 전했다.그는 “계약 데드라인 오후 2시까지 1초도 늦으면 안 되는 상황이었다”며 “그 사이 금액이 조금 더 올라서 마지막 20초를 남기고 600만 달러."
+      "삼성전자가 인공지능(AI)-무선접속망(RAN) 시장 교두보를 마련했다.",
+      "일본 2위 통신사 KDDI를 뚫었다.",
+      "KDDI는 2027년부터 삼성전자 장비를 이용해 AI-RAN 전국망을 구축한다.17일 삼성전자는 지난 16일 KDDI와 '장기 협력 전략적 파트너십'을 체결했다고 밝혔다.KDDI는 통신망 AI-RAN 전환에 삼성전자 장비를 투입한다."
     ],
     "chips": [
-      "#KBO"
+      "#AI",
+      "#삼성전자"
     ]
   },
   {
-    "id": "n1407680a",
+    "id": "n14a8d42f",
     "category": "사회",
-    "source": "머니투데이",
-    "time": "1분 전",
-    "url": "https://www.mt.co.kr/society/2026/12/17/2026121710114896821",
-    "title": "면직 당한 박상용 검사, 조작기소 특검법 헌법소원 제기",
+    "source": "테크M",
+    "time": "방금 전",
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158461",
+    "title": "\"타 지역 매출 비중 44.1%\"...트레이더스 의정부점이 증명한 광역상권 공식",
     "summary": [
-      "쌍방울 대북송금 사건 수사 과정에서 비위를 저질렀다는 사유로 면직 처분을 받은 박상용 전 인천지방공소청 부부장검사가 조작기소 특검법에 대한 헌법소원심판을 청구했다.",
-      "박 전 검사 측은 17일 오전 10시 헌법재판소에 조작기소 특검법의 위헌 여부를 판단해 달라는 헌법소원 심판 청구서를 제출했다.",
-      "박 전 검사 측은 특검법에 총 6가지 위헌 사유가 존재한다고 주장했다."
-    ],
-    "chips": [
-      "#정치"
-    ]
-  },
-  {
-    "id": "n1915ea0e",
-    "category": "사회",
-    "source": "뉴시스",
-    "time": "2분 전",
-    "url": "https://www.newsis.com/view/NISX20261217_0003912826",
-    "title": "아시아나 모델 출신 한가인 작별 인사 \"그간 감사했다\"",
-    "summary": [
-      "[서울=뉴시스]전소영 인턴 기자 = 배우 한가인이 24년 전 사진을 공개하며 아시아나항공에 작별 인사를 건넸다.",
-      "한가인은 17일 소셜미디어에 \"아름다운 사람들 아시아나항공 그간 감사했습니다 수고많으셨습니다\"라는 글과 함께 사진 한 장을 게시했다.",
-      "공개된 사진에는 한가인이 과거 아시아나항공 모델로 활동하던 시절의 모습이 담겨 있다."
+      "온라인 쇼핑의 공세가 거센 가운데 대형 창고형 할인점이 발휘하는 광역 집객력이 다시 한번 숫자로 확인됐습니다.지난 10일 문을 연 이마트 트레이더스 홀세일 클럽 의정부점은 13일 의무휴업을 제외한 영업 첫 4일 동안 자체 추산 약 10만명의 방문객을 끌어모았습니다.",
+      "단순히 인근 주민의 장보기 수요를 흡수하는 수준을 넘어 서울과 강원 등 원거리 고객의 발길까지 모으며 경기 동북부 핵심 쇼핑 거점으로 거듭난 모습입니다.통상 비중 3배 가까운 외부."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "n3572acf9",
-    "category": "사회",
-    "source": "뉴시스",
-    "time": "2분 전",
-    "url": "https://www.newsis.com/view/NISX20261217_0003912896",
-    "title": "中 매체 “中, 마이애미 G20 협력에 실질적 해결책 제시” 자평",
+    "id": "nd3027c2f",
+    "category": "IT",
+    "source": "테크M",
+    "time": "방금 전",
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158460",
+    "title": "\"6개월 노력이 하룻밤에\"...오픈AI에 추월당한 美 스타트업",
     "summary": [
-      "[서울=뉴시스] 구자룡 기자 = “중국이 G20 협력에 실질적인 해결책을 제시했다” 시진핑 중국 국가주석은 14일과 15일 미국 플로리다주 마이애미에서 열린 주요 20국(G20) 정상회의에서 도널드 트럼프 대통령과 올해 4번째로 만나는 등 주목을 받았다.",
-      "시 주석은 정상회의와 기념촬영에서 트럼프 대통령 바로 옆에 서고, 정상 만찬장에 함께 들어갔으며 15일에는 이번 회의 참석 정상 중 유일하게 단독 저녁 식사를 하기도 했다."
+      "\"컴퓨팅의 미래에 대한 내 판단이 맞았다.",
+      "다만 내게 남은 시간을 잘못 알았다.\"미국 AI 스타트업 보이스OS의 공동창업자 카이 브로커링은 16일(현지시간) 자신의 X(옛 트위터)에 이같이 밝혔다.",
+      "음성으로 컴퓨터를 조작하는 '스카이다이브'가 공개된 지 이틀이 지난 시점이다.스카이다이브는 오픈AI가 개발했다."
     ],
     "chips": [
-      "#정치"
+      "#AI",
+      "#스타트업"
     ]
   },
   {
-    "id": "n0fc3eb59",
-    "category": "스포츠",
-    "source": "머니투데이",
-    "time": "1분 전",
-    "url": "https://www.mt.co.kr/policy/2026/12/17/2026121710355768610",
-    "title": "김포 태리IC 개량사업 국가계획 확정…국비 530억 투입",
-    "summary": [
-      "국토부 제6차 국도·국지도 건설계획 반영…2.5km 구간 교통체계 개선 이기형 시장 \"김포 동남부권 교통 주요 전환점\"…우선 추진 건의 경기 김포시 동남부권역 상습 정체 구간인 국도48호선 태리나들목(IC) 개량사업이 국가계획에 반영됐다.",
-      "시는 국토교통부가 도로정책심의위원회 심의를 거쳐 태리IC 개량사업을 포함한 '제6차 국도·국지도 건설계획(2026~2030)'을 지난 16일 확정 발표했다고 17일 밝혔다.",
-      "이번 사업은 총사업비 530억원 전."
-    ],
-    "chips": [
-      "#정책"
-    ]
-  },
-  {
-    "id": "ne7306d69",
+    "id": "n425a3919",
     "category": "경제",
-    "source": "뉴시스",
-    "time": "2분 전",
-    "url": "https://www.newsis.com/view/NISX20261217_0003912874",
-    "title": "중국산구명조끼 국산 둔갑시켜 납품한 업체대표 덜미",
+    "source": "머니투데이",
+    "time": "방금 전",
+    "url": "https://www.mt.co.kr/industry/2026/12/17/2026121716580079739",
+    "title": "SK이노, 인천석화 지분 50% 비톨에 매각…공동경영",
     "summary": [
-      "[인천=뉴시스] 전예준 기자 = 정부의 구명조끼 보급 한시 지원사업에서 형식승인을 받지 않거나, 주요 부품을 저가 부속으로 교체해 어업인에게 납품한 구명조끼 제조업체 대표가 적발됐다.",
-      "중부지방해양경찰청은 업체 대표 A씨(70대)를 특정경제범죄 가중처벌법, 어선법, 보조금 관리법 위반 등의 혐의로 불구속 송치했다고 17일 밝혔다.",
-      "구명조끼를 팽창시키는 핵심부품 인플레이터(자동팽창장치)를 정품이 아닌, 중국산 위조품으로 둔갑시켜 유통시킨 50대 남."
+      "SK이노베이션이 글로벌 에너지 트레이딩 기업 비톨(Vitol)로부터 전략적 투자를 유치해 SK인천석유화학의 공동경영에 나선다.",
+      "SK이노베이션은 17일 이사회를 열고 비톨과 SK인천석유화학 지분 50%에 대한 주식매매계약(SPA)을 체결하는 안건을 승인했다고 밝혔다.",
+      "거래금액은 약 9185억4400만원 (6억8000만 달러)으로, 향후 SK인천석유화학의 경영성과에 따라 추가 대가를 수취할 수 있는 조건도 포함됐다."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "n0c74156d",
+    "id": "n48ce7b89",
     "category": "IT",
-    "source": "아시아경제",
-    "time": "2분 전",
-    "url": "https://view.asiae.co.kr/article/2026121710504867267",
-    "title": "동아대 국어문화원, 우리말 공모전 3종 수상작 22편 발표",
+    "source": "머니투데이",
+    "time": "방금 전",
+    "url": "https://www.mt.co.kr/policy/2026/12/17/2026121716340364877",
+    "title": "AI 기술개발 넘어 시민 일상으로…전남광주 4557억 실증사업 시동",
     "summary": [
-      "우리말의 아름다움부터 부산 지역어의 매력, 인공지능 분야의 낯선 외래어를 다룬 작품까지 일상 속 언어문화를 담아낸 공모전 수상작 22편이 공개됐다.",
-      "동아대학교 국어문화원은 '아름다운 우리말 달력 만들기', '부산 지역어 알리기 한 장 만화', '쉽고 바른 정보통신기술(ICT) 공공언어 웹툰' 등 공모전 3종의 수상작을 국어문화원 누리집을 통해 발표했다고 17일 전했다.",
-      "이번 공모전은 580돌 한글날을 기념하고 우리말의 가치를 알리는 한편, 바르."
+      "2030년까지 48개 연구개발 과제 추진…173개 기관 참여 헬스케어·안전부터 모빌리티·에너지까지 AI 전환 가속 전남광주시가 인공지능(AI) 산업 기반 구축을 넘어 시민의 일상과 산업현장에 AI 기술을 적용하는 대규모 실증사업에 나선다.",
+      "기술 상용화와 시민 체감형 서비스 확산에 속도를 낸다.",
+      "전남광주시는 17일 김대중컨벤션센터에서 민형배 시장과 중앙부처, 기업, 대학, 연구기관 관계자 등 250여명이 참석한 가운데 'AX(인공지능 전환)실증밸."
     ],
     "chips": [
       "#AI",
@@ -476,166 +412,239 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "n12a3eaf9",
-    "category": "사회",
-    "source": "아시아경제",
-    "time": "2분 전",
-    "url": "https://view.asiae.co.kr/article/2026121710552322026",
-    "title": "박상용, '조작기소 특검법' 헌법소원…“대통령이 특검 임명, 이해충돌”",
-    "summary": [
-      "'쌍방울 대북송금 사건'을 수사했던 박상용 전 검사가 조작기소 특별검사법이 기본권을 침해한다며 헌법소원을 제기했다.",
-      "이재명 대통령이 자신과 관련된 사건을 수사할 특별검사를 임명하는 것은 이해충돌에 해당한다는 주장이다.",
-      "박 전 검사는 17일 오전 서울 종로구 헌법재판소를 찾아 조작기소 특검법에 대한 헌법소원심판청구서를 제출했다."
-    ],
-    "chips": [
-      "#정치"
-    ]
-  },
-  {
-    "id": "nfd02b4f5",
+    "id": "n6043e92e",
     "category": "IT",
     "source": "머니투데이",
-    "time": "2분 전",
-    "url": "https://www.mt.co.kr/world/2026/12/17/2026121710004670885",
-    "title": "애플, '미국산 메모리' 쓴다…마이크론과 11.5조 '메모리 동맹'",
+    "time": "1분 전",
+    "url": "https://www.mt.co.kr/economy/2026/12/17/2026121716121323764",
+    "title": "이소영 중기장관, 전북서 지역 혁신성장 이끌 기업·인재와 성장 전략 찾는다",
     "summary": [
-      "10나노급 4세대 공정 적용해 美 최초 LPDDR5X 생산 2028년 생산 시작해 2030년 이후까지 공급 애플이 설계하는 5세대 이동통신(5G) 모뎀에 들어갈 저전력 메모리를 미국 메모리기업 마이크론과 함께 생산하기로 했다.",
-      "85억달러(약 11조5000억원) 규모의 메모리 동맹을 맺었다는 평가다.",
-      "16일(현지시간) 인베스팅닷컴에 따르면 애플과 마이크론은 이날 이 같은 내용의 전략적 계약을 체결했다."
+      "이소영 중소벤처기업부 장관이 17일 전북 지역의 창업·제조혁신·기술인재 양성 현장을 찾아 지역 혁신성장의 주역들과 소통하며 세 번째 '1박 2일 현장 속으로' 행보를 마무리한다.",
+      "이 장관은 전날 서남권 반도체 생태계를 점검하고 광주 양동시장에서 '전통시장 활성화 방안'을 발표한 데 이어 이날 전주와 익산을 찾아 지역 내 창업을 활성화하고 중소기업의 혁신과 기술인재의 성장을 뒷받침하기 위한 방안을 모색했다.",
+      "이 장관은 이날 첫 일정으로 전북창조경."
     ],
     "chips": [
-      "#뉴스"
+      "#반도체",
+      "#스타트업"
     ]
   },
   {
-    "id": "n5b64cb52",
+    "id": "nc9dc9b29",
     "category": "경제",
-    "source": "뉴시스",
-    "time": "2분 전",
-    "url": "https://www.newsis.com/view/NISX20261217_0003912918",
-    "title": "아산시, 올해 678억원 특례보증…소상공인 부담 완화",
+    "source": "머니투데이",
+    "time": "1분 전",
+    "url": "https://www.mt.co.kr/finance/2026/12/17/2026121712555030522",
+    "title": "금융위, 기업공시 개선안 마련한 이지호 사무관 등 8명 '적극행정' 선정",
     "summary": [
-      "[아산=뉴시스]최영민 기자 = 충남 아산시가 경기침체와 경영비용 상승으로 어려움을 겪는 소상공인의 자금난 해소와 경영안정을 위해 올해 678억원 규모의 특례보증을 지원, 민생경제 회복에 힘을 보탰다고 17일 밝혔다.",
-      "시에 따르면 특례보증은 담보나 신용이 부족해 대출받기 어려운 소상공인이 신용보증재단의 보증을 통해 경영자금을 마련할 수 있도록 돕는 제도다.",
-      "시의 소상공인 특례보증 지원 규모는 2024년 96억 원에서 2025년 510억 원, 20."
+      "이억원 금융위원장은 17일 금융위원회 적극행정 우수사례 경진대회를 통해 하반기 적극행정 우수공무원으로 선정된 8명의 담당 공무원을 시상했다.",
+      "우수공무원 선정 공모에는 12사례가 접수됐으며 적극행정 모니터링단 및 적극행정위원회 민간위원 평가, 내부 직원 투표 등을 거쳐 우수 6건, 장려 2건의 수상자를 확정했다.",
+      "자본시장 접근성 및 주주권익 제고를 위한 기업공시 개선방안 마련 한 이지호 사무관, 금융회사 신속정리제도 도입방안 마련한 변후정 서기관."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "n2fc15e7e",
-    "category": "사회",
-    "source": "동아일보",
-    "time": "3분 전",
-    "url": "https://www.donga.com/news/Society/article/all/20261217/135217110/1",
-    "title": "돈받고 사설탐정에 수배정보 넘긴 경찰관 2명…실형 구형",
-    "summary": [
-      "공소청이 사설 탐정에게 지명수배자의 수배 정보를 유출하고 단가표까지 만들어 개인정보를 판매한 경찰관들에게 실형을 구형했다.17일 법조계에 따르면 수원지법 형사11부(부장판사 송병훈)는 전날 부정처사후수뢰, 공무상비밀누설 등의 혐의로 기소된 전 경감 A(47)씨와 경사 B(41)씨 등 5명에 대한 결심공판을 진행했다.",
-      "A씨와 B씨는 범행 당시 서로 다른 일선 경찰서에서 근무했다.공소청은 A씨에게 징역 2년과 벌금 500만원·추징금 100만원을,."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "ncfa4aad2",
+    "id": "nfef36b74",
     "category": "IT",
     "source": "아시아경제",
-    "time": "3분 전",
-    "url": "https://view.asiae.co.kr/article/2026121710365295935",
-    "title": "bhc, 고객 성원 보답 '연말 감사제'…1.5만원 쿠폰팩 이벤트",
+    "time": "1분 전",
+    "url": "https://view.asiae.co.kr/article/2026121716553783829",
+    "title": "전북 찾은 이소영 장관 \"애그테크 사각지대 점검·국민연금 벤처투자 확대 논의\"",
     "summary": [
-      "bhc는 오는 31일까지 애플리케이션(앱)에서 올해 동안 보내준 고객 성원에 보답하기 위해 '2026 연말 감사제'를 진행한다고 17일 밝혔다.",
-      "감사제는 신메뉴 인기투표와 모바일교환권 사용 이벤트, 개인별 이용 기록을 확인하는 연말결산 등 총 3가지 이벤트로 구성됐다.",
-      "'올해의 bhc 신인상'은 2026년 선보인 신메뉴 4종 ▲커링클 ▲쏘이갈릭킹 ▲알싹킹 ▲콰삭모짜킹 가운데 고객이 가장 선호하는 메뉴에 직접 투표하는 이벤트다."
+      "비수도권 창업 생태계의 신흥 거점으로 떠오른 전북에 이소영 중소벤처기업부 장관이 방문했다.",
+      "전북은 가장 먼저 지역성장펀드를 조성하고 '모두의창업' 2기 비수도권 최다 참여 신청자가 나온 곳이기도 하다.",
+      "이 장관은 딥테크 창업가와 투자사 등의 애로사항을 청취하며 지원책 마련에 나섰다."
     ],
     "chips": [
-      "#뉴스"
+      "#스타트업"
     ]
   },
   {
-    "id": "nf011d7d2",
-    "category": "IT",
-    "source": "연합뉴스",
-    "time": "6분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261217061500017",
-    "title": "코오롱베니트, SAS코리아와 AI 분석 사업 확대 추진",
+    "id": "ndd6a8a57",
+    "category": "사회",
+    "source": "아시아경제",
+    "time": "1분 전",
+    "url": "https://view.asiae.co.kr/article/2026121716212853979",
+    "title": "서울시, 올해 2800여명에게 장학금… 오세훈 \"누구나 도전할 수 있도록\"",
     "summary": [
-      "(서울=연합뉴스) 유현민 기자 = 코오롱그룹의 인공지능 전환(AX) 전문기업 코오롱베니트가 SAS코리아와 협력해 파트너사 기술지원 역량을 강화하..."
+      "서울시가 올해 서울미래인재재단을 통해 청소년과 청년 2800여명에게 73억8200만원의 장학금을 지원한 것으로 나타났다.",
+      "오세훈 서울시장은 \"앞으로도 누구나 형편에 관계없이 배우고 도전할 수 있도록 뒷받침하겠다\"고 밝혔다.",
+      "17일 서울시는 올해 10개 교육기회확대사업의 성과를 공유하기 위해 서울시청에서 '2026 서울미래인재 청년페스타'를 개최했다 서울시는 '약자와의 동행'이라는 시정철학을 바탕으로 서울런과 장학사업 등 교육격차 해소를 위한 다."
+    ],
+    "chips": [
+      "#교육"
+    ]
+  },
+  {
+    "id": "n4905458e",
+    "category": "IT",
+    "source": "아시아경제",
+    "time": "1분 전",
+    "url": "https://view.asiae.co.kr/article/2026121710282242849",
+    "title": "금융위, 기업공시 개선 등 적극행정 우수공무원 8명 시상",
+    "summary": [
+      "금융위원회는 올해 하반기 적극행정 우수공무원 8명을 선정해 시상했다고 17일 밝혔다.",
+      "우수 사례로는 자본시장 접근성 및 주주권익 제고를 위한 기업공시 개선방안 마련(이지호 사무관), 금융회사 신속정리제도 도입방안 마련(변후정 서기관) 등이 선정됐다.",
+      "금융행정 인공지능(AI) 활용 및 디지털 전환 추진(신동의 사무관), 보이스피싱 피해 예방을 위한 사전차단 체계 구축(이다행 사무관), 전자금융업 결제수수료 공시 확대 및 전자지급결제대행(PG)업."
     ],
     "chips": [
       "#AI"
     ]
   },
   {
-    "id": "n9dead915",
-    "category": "경제",
-    "source": "연합뉴스(경제)",
-    "time": "6분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261217077200008",
-    "title": "메리츠증권, 차트분석 기업 손잡고 플랫폼에 투자분석 기능 강화",
+    "id": "n32db2747",
+    "category": "IT",
+    "source": "뉴시스",
+    "time": "1분 전",
+    "url": "https://www.newsis.com/view/NISX20261217_0003913582",
+    "title": "\"딥테크 창업기업 키우려면 단계별 지원 늘려야\"",
     "summary": [
-      "(서울=연합뉴스) 조현영 기자 = 메리츠증권은 글로벌 차트 분석 기업 '트레이딩뷰'와 손잡고 투자 플랫폼 'MOUM'(모음)의 투자 분석 기능을..."
+      "[전북=뉴시스]강은정 기자 = 인공지능(AI), 로봇, 반도체 등 첨단기술 기반의 '딥테크' 분야는 기술 개발과 시제품 제작에 오랜 시간이 걸리는 만큼, 성장 단계별 지원을 더 늘려야 한다는 목소리가 나왔다.",
+      "17일 스타트업계 등에 따르면 중소벤처기업부(중기부)가 이날 전북 전주 전북 창조경제혁신센터(창경)에서 개최한 '전북 스타트업 생태계 소통 간담회'에서 이 같은 의견이 제시됐다.",
+      "지역 창업 활성화 방안을 논의하고자 마련된 이번 간담회에는."
+    ],
+    "chips": [
+      "#AI",
+      "#반도체",
+      "#스타트업"
+    ]
+  },
+  {
+    "id": "n4ad4363e",
+    "category": "IT",
+    "source": "뉴시스",
+    "time": "1분 전",
+    "url": "https://www.newsis.com/view/NISX20261217_0003913053",
+    "title": "농식품부, 충남 보령서 AI 방역 점검…\"대형 산란계 농장 관리 강화\"",
+    "summary": [
+      "[세종=뉴시스]이수정 기자 = 농림축산식품부가 고병원성 조류인플루엔자(AI) 확산을 막기 위해 충남지역의 방역관리 실태를 점검했다.",
+      "농식품부는 김정욱 식량정책실장이 17일 충남 보령시 재난상황실과 거점 세척·소독시설을 방문해 가축전염병 방역관리 추진 상황을 점검했다고 밝혔다.",
+      "충남의 산란계 사육 규모는 올해 3분기 기준 약 1281만 마리로 전국의 14.8%를 차지한다."
+    ],
+    "chips": [
+      "#AI",
+      "#정책",
+      "#의료"
+    ]
+  },
+  {
+    "id": "n5138d9a0",
+    "category": "사회",
+    "source": "뉴시스",
+    "time": "1분 전",
+    "url": "https://www.newsis.com/view/NISX20261217_0003913391",
+    "title": "금융위, 하반기 적극행정 공무원 8명 시상…'주주권익 제고' 공시 개선 등",
+    "summary": [
+      "[서울=뉴시스]이지민 기자 = 금융위원회가 기업 공시 제도 개선과 금융회사 신속정리제도 도입, 보이스피싱 예방체계 구축 등에 기여한 적극행정 우수공무원 8명을 선정해 시상했다.",
+      "17일 금융위에 따르면 이억원 금융위원장은 이날 '2026년 하반기 적극행정 우수공무원' 8명을 시상했다.",
+      "우수 사례에는 주주총회 표결 결과 공시 강화, 임원보수 공시 내실화, 영문공시 대상 확대 등을 담은 '자본시장 접근성 및 주주권익 제고를 위한 기업공시 개선방안 마."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "ndc29c3b7",
+    "id": "n7f04e2cf",
     "category": "IT",
-    "source": "연합뉴스",
-    "time": "7분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261217076100062",
-    "title": "속초시립박물관 캐릭터 이모티콘 무료 배포…'모리·노리·어리'",
+    "source": "뉴시스",
+    "time": "1분 전",
+    "url": "https://www.newsis.com/view/NISX20261217_0003913401",
+    "title": "\"성장주역은 인재\"…이소영, '호남 1박2일' 마무리",
     "summary": [
-      "(속초=연합뉴스) 류호준 기자 = 강원 속초시립박물관의 대표 캐릭터 '모리·노리·어리'가 카카오톡 이모티콘으로 제작돼 시민들에게 무료로 배포된다..."
+      "[전북=뉴시스]강은정 기자 = 이소영 중소벤처기업부(중기부) 장관이 17일 전북에서 창업 인재들과의 소통을 끝으로 세 번째 '1박 2일 현장 속으로' 일정을 마쳤다.",
+      "전날 서남권 반도체 기업들과 간담회를 시작으로 광주 양동시장, 전북 창조경제혁신센터(창경), 전북 테크노파크(TP), 전북기계공고를 찾았다.",
+      "중기부는 이번 현장 행보에서 나온 목소리를 반영해 이달 말 '지역주력산업기반 중소기업 육성방안'을 발표할 예정이다."
     ],
     "chips": [
-      "#카카오"
+      "#반도체",
+      "#스타트업"
     ]
   },
   {
-    "id": "n78865bf1",
+    "id": "n73d22155",
+    "category": "경제",
+    "source": "아시아경제",
+    "time": "1분 전",
+    "url": "https://view.asiae.co.kr/article/2026121716280983478",
+    "title": "농심, 소외계층에 '사랑의 신라면' 10만봉 후원",
+    "summary": [
+      "농심은 연말을 맞아 서울 본사와 전국 7개 공장 인근 지역 소외계층에게 '사랑의 신라면' 10만봉을 전달한다고 17일 밝혔다.",
+      "사랑의 신라면은 매년 연말 지역사회와 온정을 나누기 위해 펼치는 농심의 대표적인 사회공헌 활동이다.",
+      "2008년 시작해 올해로 19년째를 맞았다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "nf8415a71",
+    "category": "사회",
+    "source": "조선일보",
+    "time": "3분 전",
+    "url": "https://www.chosun.com/culture-life/culture_general/2026/12/17/7H5KPFNDYNE3JDC46CGWGQNPX4/",
+    "title": "청년들 전통주 안 마시는 이유 “맛을 몰라서”",
+    "summary": [
+      "청년들 전통주 안 마시는 이유 “맛을 몰라서”."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n2e1f825d",
+    "category": "사회",
+    "source": "연합뉴스",
+    "time": "4분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261217161800061",
+    "title": "인천경기기자협회 '2026 올해의 기자상' 시상식 열려",
+    "summary": [
+      "(수원=연합뉴스) 김솔 기자 = 인천경기기자협회는 17일 '여주 소양천 샴악어 출몰' 사건을 계기로 국제적 멸종위기종의 불법 유통과 사육 실태를..."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "nb03875e4",
+    "category": "사회",
+    "source": "연합뉴스",
+    "time": "5분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261217156600052",
+    "title": "진주시의회, 내년 예산 73억 삭감…시 \"시민 혜택 축소 우려\"",
+    "summary": [
+      "(진주=연합뉴스) 박정헌 기자 = 경남 진주시가 내년도 본예산이 약 73억원이 삭감되자 민생과 원도심 활성화, 공공시설 운영 등에 차질이 생길 ..."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n7de36e76",
     "category": "사회",
     "source": "연합뉴스",
     "time": "7분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261217075500065",
-    "title": "'선거법 위반' 영종구청장 첫 재판…\"허위사실 공표 의사 없어\"",
+    "url": "https://www.yna.co.kr/view/AKR20261217159800052",
+    "title": "요금 1천원 통영 '섬 택시' 이용 횟수 확대…내년부터 월 5회",
     "summary": [
-      "(인천=연합뉴스) 황정환 기자 = 지난 6·3 지방선거를 앞두고 영종 지역 거주 이력을 허위 공표한 혐의로 기소된 손화정 인천 영종구청장 측은 ..."
-    ],
-    "chips": [
-      "#정치"
-    ]
-  },
-  {
-    "id": "n3b4d2036",
-    "category": "부동산",
-    "source": "연합뉴스(경제)",
-    "time": "7분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261217073800061",
-    "title": "광명시, 아파트단지 조성에 따른 보행로 단절 막는다",
-    "summary": [
-      "(광명=연합뉴스) 김광호 기자 = 경기 광명시는 대규모 공동주택 단지 조성에 따른 인근 주민의 보행로 단절을 막기 위해 '공공보행로' 조성 및 ..."
-    ],
-    "chips": [
-      "#부동산"
-    ]
-  },
-  {
-    "id": "nd74e8d63",
-    "category": "경제",
-    "source": "한국경제",
-    "time": "10분 전",
-    "url": "https://www.hankyung.com/article/202612175743i",
-    "title": "코인은 빌려도 현금은 못 빌린다…가상자산 대출의 경계[디지털자산법 대해부⑪]",
-    "summary": [
-      "코인은 빌려도 현금은 못 빌린다…가상자산 대출의 경계[디지털자산법 대해부⑪]."
+      "(통영=연합뉴스) 정종호 기자 = 경남 통영시는 내년부터 섬 주민이 1회에 1천원을 내고 타는 '브라보 섬 택시'(이하 섬 택시) 이용 횟수를 ..."
     ],
     "chips": [
       "#뉴스"
+    ]
+  },
+  {
+    "id": "n81058aa8",
+    "category": "IT",
+    "source": "조선일보",
+    "time": "7분 전",
+    "url": "https://www.chosun.com/economy/tech_it/2026/12/17/YWONG3NEWJGLVPFKTQRMUQZORU/",
+    "title": "오픈AI, 내년 한국서 사이버 보안 인재 1000명 키운다",
+    "summary": [
+      "오픈AI, 내년 한국서 사이버 보안 인재 1000명 키운다."
+    ],
+    "chips": [
+      "#AI"
     ]
   }
 ];
@@ -645,20 +654,20 @@ window.KEYWORD_TOP = [
   {
     "rank": 1,
     "tag": "AI",
-    "mentions": "2070건",
-    "trend": "+215%"
+    "mentions": "2330건",
+    "trend": "+255%"
   },
   {
     "rank": 2,
     "tag": "뉴스",
-    "mentions": "2070건",
-    "trend": "+215%"
+    "mentions": "2200건",
+    "trend": "+235%"
   },
   {
     "rank": 3,
     "tag": "반도체",
-    "mentions": "1810건",
-    "trend": "+175%"
+    "mentions": "1940건",
+    "trend": "+195%"
   }
 ];
 // ====AUTO-GENERATED-END====
