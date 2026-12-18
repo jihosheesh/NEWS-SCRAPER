@@ -1,318 +1,6 @@
 // ====AUTO-GENERATED-START====
-// 마지막 업데이트: 2026-12-18 10:52:42
+// 마지막 업데이트: 2026-12-18 16:33:37
 window.NEWS_DB = [
-  {
-    "id": "nc4e68014",
-    "category": "IT",
-    "source": "제민일보",
-    "time": "43분 전",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8teDZ4VVYxek1JN0ppcm1WSFJPVDFOYldjdXkwdGR1eVdnVF9lYm1ReHFyckE5TzkwUlBXRXR0d0hOdWE2cElZa0oteTdieG1BclNpQVBhNG1EU0F5RjZvV2ZHMGREVnc?oc=5",
-    "title": "삼성전기, 엔비디아 AI 반도체 공급망 공략…4조 2,700억원 투자해 루빈 기판 생산",
-    "summary": [
-      "삼성전기, 엔비디아 AI 반도체 공급망 공략…4조 2,700억원 투자해 루빈 기판 생산 제민일보."
-    ],
-    "chips": [
-      "#AI",
-      "#반도체",
-      "#엔비디아"
-    ]
-  },
-  {
-    "id": "n6425db39",
-    "category": "IT",
-    "source": "이데일리",
-    "time": "3시간 전",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZzY1REdocE1ZN1NQMmgxNGtSTG54MTZxcWtoZl9BeVZ4bElZWmdhSU9udWVpQkh4eFpjSm1VZzVhcS1QODF0T3dnd1JqNG5LcDlOdzVTUDZEQ19ZUEFrYW1sQmUtRU5MTUpOVWpnWktRcWVQUHYtdTlHNDdaNXNvdg?oc=5",
-    "title": "삼성 180조 美 투자 승부수…SK하이닉스도 고객 곁으로 가나",
-    "summary": [
-      "삼성 180조 美 투자 승부수…SK하이닉스도 고객 곁으로 가나 이데일리."
-    ],
-    "chips": [
-      "#SK하이닉스"
-    ]
-  },
-  {
-    "id": "n19f9acda",
-    "category": "IT",
-    "source": "이데일리",
-    "time": "4시간 전",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzM2Rk1iWHlGLWQ1a2tsclV1ZVc1bHpqbTBRU212YllQazlxc3ozcDBEWE4xdWVlc2NwXzViOVFtd2xPZXJoSE1nVURQdVh5N0ZqZHJxUTNhUklkMGlZVHAwY1hjdFY2MnBuWWtfUzJxNEQ2b0dmUUJISkwxSHd2VQ?oc=5",
-    "title": "엔비디아 위기는 화웨이에 기회…내년 AI칩 출하량 두 배로 늘린다",
-    "summary": [
-      "엔비디아 위기는 화웨이에 기회…내년 AI칩 출하량 두 배로 늘린다 이데일리."
-    ],
-    "chips": [
-      "#AI",
-      "#엔비디아"
-    ]
-  },
-  {
-    "id": "n91093ae6",
-    "category": "IT",
-    "source": "PRESS9",
-    "time": "9시간 전",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wSDI4RjN3dWR4TmRxQ1N4WUo5UlZJTmVvUVd2ckJndlRjRjFVekpGREh4dDAyUW83dmFJblZROHFxbXZrQ3c1NllRSk5aM3VaUWltRWt2SmJJZy1pN2pXUW1lNTY2dw?oc=5",
-    "title": "중국 반도체 생산능력 확대…삼성·SK, AI 중심 글로벌 경쟁력 강화",
-    "summary": [
-      "중국 반도체 생산능력 확대…삼성·SK, AI 중심 글로벌 경쟁력 강화 PRESS9."
-    ],
-    "chips": [
-      "#AI",
-      "#반도체"
-    ]
-  },
-  {
-    "id": "n2da92942",
-    "category": "부동산",
-    "source": "리얼캐스트",
-    "time": "10시간 전",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92UnRGOUc2d2ZTdkE3OFREcURTMGhyZ1Q0TEY3RXMwUmwzcnFfYXR2R3htaXNhWlNsVUxaNldUTEZtRjZmaEFSZWJ0czltNUNLdVB6dEo2OFVWNUg0OFhreHZJNHEtRWVD0gFsQVVfeXFMT2VucVZmMzRpTWMwNlp5V0RTQnVWOEhPbmQyYmdzbkRtSFNjbUI1RHJkel9YTGM0UWVaR2JUSERNTHZsWG1CdTVvUGl1LWQ3cXZyTW1xMkk5TjNwLVRKR3V5djJld2NaQjhzd2oy?oc=5",
-    "title": "대출은 막혔는데 집값은 올랐다… 2026년 부동산 시장 핫이슈",
-    "summary": [
-      "대출은 막혔는데 집값은 올랐다… 2026년 부동산 시장 핫이슈 리얼캐스트."
-    ],
-    "chips": [
-      "#부동산"
-    ]
-  },
-  {
-    "id": "na7708189",
-    "category": "IT",
-    "source": "한국경제",
-    "time": "12시간 전",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtRHk1V0w5X0M4eVR4YjRPQmFmNDlWcjZFUjl2c0w3d080aDgxaFBtWmpKZ3NqeG5CbDE2UEgySm1YaElWa04yQzh6NktUcEpuMGFVOHZzV2hwUQ?oc=5",
-    "title": "AI 반도체 이틀째 질주…상무장관 옹호에 엔비디아 12%↑ [뉴욕증시 브리핑]",
-    "summary": [
-      "AI 반도체 이틀째 질주…상무장관 옹호에 엔비디아 12%↑ [뉴욕증시 브리핑] 한국경제."
-    ],
-    "chips": [
-      "#AI",
-      "#반도체",
-      "#엔비디아"
-    ]
-  },
-  {
-    "id": "n203060b1",
-    "category": "IT",
-    "source": "서울일보",
-    "time": "1일 전",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tMnJQdzJoX2prZU83UGJOa0hEZmhjcVlFcXR4ZnRUOEJidVE4Mng2UjNfbThaZnVqX0dSUzdNZWJybXVsTnl2V2Rwd3l1SzFQTGoxWkVWOEhwcXhnNmtISm9NM2JKWnozRmxsd9IBb0FVX3lxTFA3emVzd3pDa0FFODh4UlJBenJxZ0dzRmtpZzM5SXhGd3ltenJ5M3VkcVFfeElaNVpCWGs0TVlhZDgxR2FoWFQ5MUFkeEZyTUQ1eWItb1NoazBCekdUbUlHVlZKYXk3QlMzZnladEdObw?oc=5",
-    "title": "관악, 유망 스타트업 14개사 관악S밸리로… 미래 유니콘 키운다",
-    "summary": [
-      "관악, 유망 스타트업 14개사 관악S밸리로… 미래 유니콘 키운다 서울일보."
-    ],
-    "chips": [
-      "#스타트업"
-    ]
-  },
-  {
-    "id": "n06afbc17",
-    "category": "IT",
-    "source": "서울Pn",
-    "time": "1일 전",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RMzV4VEpBM0RabnJXTEVnTGYwYV9nZFpwaG5sUjVxeEpuc1lURHE5ZmZTYzExN0stbjJ3LVpoQnFQcTNQT0k4aWVFV0tnY2ltTWFiVEtXMDNKWFFVV0hkVnByTXd6WTFpWFdZUy1EWUtxMzc0UkFjWl9n?oc=5",
-    "title": "스타트업·벤처의 유니콘 도약을 돕는 성장사다리 「유니콘브릿지」 참여기업 모집",
-    "summary": [
-      "스타트업·벤처의 유니콘 도약을 돕는 성장사다리 「유니콘브릿지」 참여기업 모집 서울Pn."
-    ],
-    "chips": [
-      "#스타트업",
-      "#채용"
-    ]
-  },
-  {
-    "id": "n5be9f1fe",
-    "category": "IT",
-    "source": "뉴스홈(newshome)",
-    "time": "2일 전",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RUGZMRnFXdjlkeDB0Z3MyVW9mX2hva3RBU3hYNVBLVGFTdTBDRVBfMC1BWlZxSkd0S2FQcy1lVkxldllHRW1NTmNUTkp2REkyTjRRRTV1a1luSUpZdWZ2V1I4THhmVkhDazluZGJB?oc=5",
-    "title": "관악구, 유망 스타트업 14개사 관악S밸리 입주…글로벌 유니콘 육성",
-    "summary": [
-      "관악구, 유망 스타트업 14개사 관악S밸리 입주…글로벌 유니콘 육성 뉴스홈(newshome)."
-    ],
-    "chips": [
-      "#스타트업"
-    ]
-  },
-  {
-    "id": "n4690d1c4",
-    "category": "스포츠",
-    "source": "부산일보",
-    "time": "3일 전",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12UV9kUWtEdnFmMVpRZnpPTHQ1NWhrSWZaaFVhZDgwcmtQNDdpVFRrM0hyZy1qb1FmNUwyZ1drQ29OemRlcXlRMGM1QVpBbU5XRmUwVWNNQ1F2QnZqODhwZFl2WGg2Rjl5S3pxN3hkcUZNYlJmWWlTTg?oc=5",
-    "title": "‘캡틴’ 손흥민, 10년 연속 한국을 빛낸 스포츠 스타 1위",
-    "summary": [
-      "‘캡틴’ 손흥민, 10년 연속 한국을 빛낸 스포츠 스타 1위 부산일보."
-    ],
-    "chips": [
-      "#손흥민"
-    ]
-  },
-  {
-    "id": "nae3d6a74",
-    "category": "스포츠",
-    "source": "데일리스포츠한국",
-    "time": "4일 전",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83OHNPWFcyMXZSVmIwaG9kZEIzVDhVNWJod3NYVDVPNVVyTFRQdVNaUFkxUnBZX3M1OHhEcUQtS2Qyamp0WXg4OVJGOEEtamhmZ09KRTVjbXhfdTNJQ2N5eGZXV0dyM3NjTnhIaUVrMHY1OTBPbFVsWU1kVdIBf0FVX3lxTFBvRjMzY0J3X0kxR0FsZjNBaGcyQW5ETjhoNEdIc0MyU24zdVBRRE1xRk9IX2lUYldpV0Q2TXRaVHpsdVN0N2NLaExvYzhsSmloZmdDVG04cXJqUWtWdk94ejFTWERaeVZXZXc3UjFYTGNGejA4VzZ0VG96OWlVbWM?oc=5",
-    "title": "손흥민, 10년 연속 올해 한국 빛낸 스포츠 스타 1위…지지율 59.2% 압도",
-    "summary": [
-      "손흥민, 10년 연속 올해 한국 빛낸 스포츠 스타 1위…지지율 59.2% 압도 데일리스포츠한국."
-    ],
-    "chips": [
-      "#손흥민"
-    ]
-  },
-  {
-    "id": "ndd1b2d87",
-    "category": "IT",
-    "source": "조선일보",
-    "time": "4일 전",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRzlWeElRVEk3Y0VQejNJN0xORmtaR1M2cXByaFlaU05ES0NMUXE2LU4wZFNndHE2endiT1kwOW5VVTJ5RHFSdEhWZENPRTFHMlAtVUxpeGdTWk9mWFNfZ25BNkJJLXhMX1ZTYzJxa2pjcW04NXZkM180M1QwUXM5Vzg5UQ?oc=5",
-    "title": "SK하이닉스·삼성전자 HBM 점유율 격차 한자릿수로…HBM4에 시장 판도 변화",
-    "summary": [
-      "SK하이닉스·삼성전자 HBM 점유율 격차 한자릿수로…HBM4에 시장 판도 변화 조선일보."
-    ],
-    "chips": [
-      "#반도체",
-      "#삼성전자",
-      "#SK하이닉스"
-    ]
-  },
-  {
-    "id": "n368c6831",
-    "category": "스포츠",
-    "source": "연합뉴스",
-    "time": "4일 전",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GZTV4a09WeU55ZEwwQU5oczA2Unl0R05zcU5NN0J1RHQ1VndLUTk5c1J5WlRLV3VmclZ2OU95dTktajlXSnJVU1NCcl9mSFlOX2xzSHpQMWdoZk1iOGlZTtIBYEFVX3lxTE1GZTV4a09WeU55ZEwwQU5oczA2Unl0R05zcU5NN0J1RHQ1VndLUTk5c1J5WlRLV3VmclZ2OU95dTktajlXSnJVU1NCcl9mSFlOX2xzSHpQMWdoZk1iOGlZTg?oc=5",
-    "title": "손흥민, 10년 연속 한국을 빛낸 스포츠 스타 1위…한국갤럽 조사",
-    "summary": [
-      "손흥민, 10년 연속 한국을 빛낸 스포츠 스타 1위…한국갤럽 조사 연합뉴스."
-    ],
-    "chips": [
-      "#손흥민"
-    ]
-  },
-  {
-    "id": "nf1040792",
-    "category": "부동산",
-    "source": "한국주택경제신문",
-    "time": "15일 전",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TWEo2dXVlWXRTQm5OWVRfS1lzUkZCRlhEV3ZheGkxNkdFak42cVM1LVhCRXJXNmJCTjRxTEJLYl9TS3dkQ0p6bmtEVjYwYnFuRlB4VFNMOUZMZ3MwTlgyRjJWYXRncE5k?oc=5",
-    "title": "강남 지고 강북·경기 떴다…수도권 집값 혼조세",
-    "summary": [
-      "강남 지고 강북·경기 떴다…수도권 집값 혼조세 한국주택경제신문."
-    ],
-    "chips": [
-      "#부동산"
-    ]
-  },
-  {
-    "id": "nfdb63cc0",
-    "category": "경제",
-    "source": "업코리아",
-    "time": "21일 전",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CMkFEdXBqQ3dRX0x4c3Y4M00tU1Z3LWxqcjJEWkFIbTNOR2JNUDNXZFllMExnYkdxVUFDNmQybTJSM2VhQWl4MS1WTDdmYmVDMGMzMUZPWC1WN0pYRmdPWFZCWXVxR0M4a1YwSW93?oc=5",
-    "title": "[오늘 증시 전망] 코스피 4,700선 회복했지만 상승폭 축소…27일 외국인 수급·환율이 관건",
-    "summary": [
-      "[오늘 증시 전망] 코스피 4,700선 회복했지만 상승폭 축소…27일 외국인 수급·환율이 관건 업코리아."
-    ],
-    "chips": [
-      "#환율"
-    ]
-  },
-  {
-    "id": "nfc044467",
-    "category": "IT",
-    "source": "네이버 프리미엄콘텐츠",
-    "time": "23일 전",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNUl6MGIwT1lrUTA0Q3hkbUd0dzhzQzQxRnVVTGhUaThaLW1YS2x5YTdaTzFINVdwbTliYTBLY2RXQzd4NDd3cUxyenl2WndidWFqOG9CZFBhcEMwaEtmUERFWEl0QldWcTFuRTdTMGV1Q0gzdG9PTldNOHhhSmpkZ0xXY0tYNHE2YUF3bWZiellXYU93?oc=5",
-    "title": "내일 금통위, 기준금리 3.25%로 오를까… 반도체 호황이 부른 금리 인상, 과거 25번은 '왜 올리느냐'가 갈랐다",
-    "summary": [
-      "내일 금통위, 기준금리 3.25%로 오를까… 반도체 호황이 부른 금리 인상, 과거 25번은 '왜 올리느냐'가 갈랐다 네이버 프리미엄콘텐츠."
-    ],
-    "chips": [
-      "#반도체",
-      "#금리",
-      "#네이버"
-    ]
-  },
-  {
-    "id": "nb7e6c7fd",
-    "category": "사회",
-    "source": "https://www.newsgb.co.kr/",
-    "time": "23일 전",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jazVaZWlJM2J5YWNjZ0laWTdWa0ZmZTBkWE1nb29pVXF2QlFCNzdHMFVyRG50YVNTdDVmYm5Tbklad3BWWkljZmc3bkZfSXNvQVZZQnByM1NrVVpYazBXeA?oc=5",
-    "title": "강릉시 일자리지원센터, 지역청년 고용 활성화를 위한 구인·구직 만남의 날 운영",
-    "summary": [
-      "강릉시 일자리지원센터, 지역청년 고용 활성화를 위한 구인·구직 만남의 날 운영 https://www.newsgb.co.kr/."
-    ],
-    "chips": [
-      "#채용",
-      "#취업",
-      "#고용"
-    ]
-  },
-  {
-    "id": "n1dfabbf3",
-    "category": "부동산",
-    "source": "뉴스핌",
-    "time": "24일 전",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SWGtlNU5OTkxTUkdDS2l2dmVWZmd2dnVsbE5LanJBcmRhZnBMbHRkMG10aktXMHZsX0tQNHB1ZEd6QTAyazRTTUhOcmZTVk5BTzFEOF9zODVQb2oz?oc=5",
-    "title": "서울 집값 상승폭 반토막…전세 매물 줄고 분양도 급감",
-    "summary": [
-      "서울 집값 상승폭 반토막…전세 매물 줄고 분양도 급감 뉴스핌."
-    ],
-    "chips": [
-      "#부동산",
-      "#전세"
-    ]
-  },
-  {
-    "id": "n0a509221",
-    "category": "사회",
-    "source": "스페셜경제",
-    "time": "25일 전",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mM2syanVvQUJmcmh2eVdZWGl4NlVVRTZGbl9qOXV0ZGlYQVJNaE9mR0IzdGVlSG9HVlpITE4xemxvTGNvazVFSExDYk9feDZ4WUVmV2QzWHkwOF81UVNDZWJ0VGRIX3hXOE5xRg?oc=5",
-    "title": "대학생 45% 취업난 체감…AI에 청년 일자리 위협",
-    "summary": [
-      "대학생 45% 취업난 체감…AI에 청년 일자리 위협 스페셜경제."
-    ],
-    "chips": [
-      "#AI",
-      "#취업",
-      "#고용",
-      "#교육"
-    ]
-  },
-  {
-    "id": "nc29dfbb1",
-    "category": "사회",
-    "source": "더코리아",
-    "time": "27일 전",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGVWVtOENPSzNxaTA2cXprTjBtQW90MFlZRkdCUlNkSlNLaXdxaGhPX1NiNHZueGpOWnpaNFpzZXB6TncyUWh1dGNOSQ?oc=5",
-    "title": "수원특례시, 11월 ‘구인·구직의 날’ 개최 > 뉴스",
-    "summary": [
-      "수원특례시, 11월 ‘구인·구직의 날’ 개최 > 뉴스 더코리아."
-    ],
-    "chips": [
-      "#채용",
-      "#취업"
-    ]
-  },
-  {
-    "id": "n657e0140",
-    "category": "경제",
-    "source": "연합뉴스TV",
-    "time": "113일 전",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rdGZhcGJlUmFqWjByaGFpZG1TZHEtUnpFbjM5NF9QdzlWOXliTW0tX0ZYa0pEQXdHbUt3S3pPYVNzUGJJZEtqZHotSHZDVTVFTTlNaW1UZUstNjFGTEt2Rk1hWmZ5MjA?oc=5",
-    "title": "7,000선 넘보던 코스피…금리 인상에 상승폭 축소",
-    "summary": [
-      "7,000선 넘보던 코스피…금리 인상에 상승폭 축소 연합뉴스TV."
-    ],
-    "chips": [
-      "#금리"
-    ]
-  },
   {
     "id": "n28bc904d",
     "category": "IT",
@@ -378,16 +66,476 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "ne6569b86",
+    "id": "n970926b8",
+    "category": "경제",
+    "source": "연합뉴스",
+    "time": "7분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261219000900071",
+    "title": "방미 통상본부장 \"美와 디지털 등 비관세장벽 합의이행 논의\"",
+    "summary": [
+      "(워싱턴=연합뉴스) 홍정규 특파원 = 미국을 방문한 박정성 통상교섭본부장은 18일(현지시간) 제이미슨 그리어 미 무역대표부(USTR) 대표와 만..."
+    ],
+    "chips": [
+      "#수출"
+    ]
+  },
+  {
+    "id": "n64f702bd",
     "category": "사회",
     "source": "뉴시스",
-    "time": "3분 전",
-    "url": "https://www.newsis.com/view/NISX20261218_0003915671",
-    "title": "대구 하늘에 뜬 정체불명 비행체…북한이 두려워하는 전략폭격기?",
+    "time": "13분 전",
+    "url": "https://www.newsis.com/view/NISX20261219_0003915764",
+    "title": "유럽·중동 8개국 외교장관, 독일서 호르무즈·흑해 안전 논의",
     "summary": [
-      "[서울=뉴시스]정지연 인턴 기자 = 대구 하늘에서 촬영된 미확인 비행 물체가 온라인에서 화제를 모으고 있다.",
-      "독특한 날개 형태를 두고 미군의 스텔스 전략폭격기라는 추측이 나왔지만 당시 해당 지역에서 주한미군 공군 전력의 비행은 확인되지 않은 것으로 전해졌다.",
-      "지난 17일 온라인 커뮤니티에는 '오늘자 대구 하늘에 뜬 공산국가 발작 버튼'이라는 제목의 게시글이 올라왔다."
+      "[서울=뉴시스] 신효령 기자 = 유럽과 중동 등 8개국 외교장관이 독일 베를린에서 만나 주요 해상 교역로의 안전 확보 방안을 논의했다.",
+      "18일(현지 시간) AP통신에 따르면 요한 바데풀 독일 외무장관은 이날 프랑스와 영국, 이탈리아, 이집트, 파키스탄, 사우디아라비아, 튀르키예 외교장관을 초청해 회의를 개최했다.",
+      "이번 회의는 유럽 4개국과 중동·아시아 4개국 간 협력을 강화하기 위한 비공식 협의체의 일환이다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n69bac4a0",
+    "category": "사회",
+    "source": "연합뉴스",
+    "time": "17분 전",
+    "url": "https://www.yna.co.kr/view/AKR20261219001100004",
+    "title": "고려대·서울대 이어 연세대도 '대법원장 탄핵규탄' 학생총회 연다",
+    "summary": [
+      "(서울=연합뉴스) 이민영 기자 = 고려대 학생총회에서 조희대 대법원장 탄핵소추 규탄안이 의결된 데 이어 연세대에서도 학생총회가 열린다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n44486694",
+    "category": "IT",
+    "source": "조선일보",
+    "time": "18분 전",
+    "url": "https://www.chosun.com/entertainments/broadcast/2026/12/19/GU2DSMTFGNSDQOBWMUZDQZBXHE/",
+    "title": "반백살에 20대 변신..강수정에 \"AI야?\" 금융권 남편x아들 반응 폭소",
+    "summary": [
+      "[OSEN=김수형 기자] 방송인 강수정이 헤어와 메이크업 대변신에 나선 가운데, 금융권에 종사하는 남편부터 4개 국어를 구사하는 아들까지 뜻밖의 반응을 보여 웃음을 안겼다.18일 강수정의 유튜브 채널에는 '구독자들의 오랜 숙원사업, 강수정 헤메 대변신'이라는 제목의 영상이 게재됐다.이날 강수정은 기존의 스타일에서 벗어나 요즘 유행하는 헤어와 메이크업에 도전."
+    ],
+    "chips": [
+      "#AI"
+    ]
+  },
+  {
+    "id": "n2c3bd9fc",
+    "category": "사회",
+    "source": "조선일보",
+    "time": "20분 전",
+    "url": "https://www.chosun.com/entertainments/broadcast/2026/12/19/MJSWMMLGGZRTANBTMIYDQOJTME/",
+    "title": "노재원, 13살 나이 차 구성환과 친구 역이라니 “처음 보고 놀라..완전 선배님”",
+    "summary": [
+      "[OSEN=임혜영 기자] 노재원이 구성환과의 첫 만남을 회상했다.18일 방송된 MBC ‘나 혼자 산다’에서는 구성환의 일상이 그려졌다.구성환은 촬영 휴차를 즐기기 위해 자전거에 탑승했다.",
+      "자전거를 타고 시장에 도착한 구성환은 함께 일하는 동료들을 위해 방한용품을 대량 구입했다.",
+      "감기에 좋은 유자차도 함께 구입했다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n1e9c9c66",
+    "category": "경제",
+    "source": "뉴시스",
+    "time": "20분 전",
+    "url": "https://www.newsis.com/view/NISX20261219_0003915768",
+    "title": "산업장관 이어 통상본부장 방미 \"디지털 등 비관세장벽 논의\"",
+    "summary": [
+      "[워싱턴=뉴시스] 이윤희 특파원 = 도널드 트럼프 미국 행정부가 한국의 디지털 정책의 불공정 여부에 대한 무역법 301조 조사를 검토 중인 것으로 알려진 가운데, 박정성 산업통상부 통상본부장이 우리 정부 입장을 직접 전달하기 위해 18일(현지 시간) 미국을 방문했다.",
+      "박 본부장은 이날 워싱턴DC 인근 레이건국제공항으로 입국하며 특파원들과 만나 \"투자보다는 미국무역대표부(USTR)와 비관세 부분을 집중 논의하기 위해서 왔다\"고 말했다."
+    ],
+    "chips": [
+      "#정책",
+      "#수출"
+    ]
+  },
+  {
+    "id": "nf6ae5928",
+    "category": "스포츠",
+    "source": "조선일보",
+    "time": "22분 전",
+    "url": "https://www.chosun.com/sports/baseball/2026/12/19/HA3GEZDCGEZTINTFMJSTAMJWGI/",
+    "title": "박찬호 후계자→오지환 후계자, KIA가 호주 유학 보냈던 군필 25세 내야수, 보상선수로 LG에서 꽃 피울까",
+    "summary": [
+      "[OSEN=한용섭 기자] 군 복무를 마쳤고, 수비력이 좋은 젊은 내야 유틸리티.",
+      "프로야구 LG 트윈스가 KIA 타이거즈로 이적한 100억 FA 홍창기의 보상선수로 박민(25)을 지명한 이유들이다.",
+      "KBO 수비상에서 올해 처음 신설된 유틸리티 부문을 수상한 구본혁(29)과 닮은 점이 많다."
+    ],
+    "chips": [
+      "#KBO"
+    ]
+  },
+  {
+    "id": "n44b7eeb1",
+    "category": "사회",
+    "source": "뉴시스",
+    "time": "32분 전",
+    "url": "https://www.newsis.com/view/NISX20261218_0003915455",
+    "title": "\"계단 중간에서 숨이 턱\"…나이 탓인 줄 알았는데[몸의경고]",
+    "summary": [
+      "[서울=뉴시스]송종호 기자 = A(65)씨는 계단을 오르며 숨이 찬 이유를 나이 탓으로 돌렸다.",
+      "계단을 오를 때뿐만 아니라 짧은 거리를 걷는 데도 숨이 가빴다.",
+      "오래전부터 가래가 끓고 기침도 잦았다."
+    ],
+    "chips": [
+      "#의료"
+    ]
+  },
+  {
+    "id": "nb6ef908d",
+    "category": "사회",
+    "source": "뉴시스",
+    "time": "33분 전",
+    "url": "https://www.newsis.com/view/NISX20261218_0003915181",
+    "title": "스키장에 눈이 없다…연말 성수기 앞둔 日 관광업계 울상",
+    "summary": [
+      "[서울=뉴시스]김혜경 기자 = 연말연시 성수기를 앞두고 일본의 대표적인 겨울 관광지인 나가노현에서 눈 부족으로 스키장 개장이 연기되거나 영업이 중단되는 사례가 잇따르고 있다.",
+      "17일 일본 요미우리신문에 따르면 나가노현에서는 이달 들어 높은 기온이 이어지면서 충분한 양의 눈이 내리지 않아 스키장 운영에 차질이 빚어지고 있다.",
+      "나가노지방기상대에 따르면 지난달 하순 현 내 일부 지역에 폭설이 내렸으나 이후 겨울형 기압 배치가 약해졌다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n3e13b815",
+    "category": "스포츠",
+    "source": "조선일보",
+    "time": "33분 전",
+    "url": "https://www.chosun.com/sports/world-football/2026/12/19/GYYWEZJQGEZDQYJVGUZDQNZYGQ/",
+    "title": "'팀은 강등 직전인데 나이트클럽' 래시포드, 하필 '단두대 매치' 패배 몇 시간 만에 포착...포체티노가 직접 불렀다",
+    "summary": [
+      "[OSEN=정승우 기자] 리그 최하위 팀에 패배한 지 불과 몇 시간 만에 나이트클럽에서 포착된 마커스 래시포드(29, 맨체스터 유나이티드)를 마우리시오 포체티노 감독이 따로 불렀다.영국 '스카이스포츠'는 18일(이하 한국시간) \"포체티노 맨체스터 유나이티드 감독이 이번 주 초 래시포드와 선수단 규율에 관한 대화를 나눴으며 면담 내용에 만족한다고 밝혔다\"라고."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n72198cb1",
+    "category": "스포츠",
+    "source": "머니투데이",
+    "time": "35분 전",
+    "url": "https://www.mt.co.kr/sports/2026/12/19/2026121821575993996",
+    "title": "황인범 얼마나 잘했길래, 포르투 감독 2도움에만 놀란 게 아니었다... \"재능 뛰어난 선수, 활동량도 믿기 어려울 정도\"",
+    "summary": [
+      "한국 축구대표팀의 핵심 미드필더 황인범(30·FC포르투)이 모처럼 찾아온 선발 출전 기회에서 맹활약을 펼치며 소속팀 사령탑의 마음을 사로잡았다.",
+      "포르투는 지난 18일(한국시간) 포르투갈 레이리아의 이스타디우 도토르 마갈량이스 페소아에서 열린 2026~2027시즌 타사 드 포르투갈(포르투갈컵) 16강 UD 레이리아와 원정경기에서 2-0으로 승리했다.",
+      "이날 승리의 중심에는 황인범이 있었다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "nb54c0ac9",
+    "category": "사회",
+    "source": "연합뉴스",
+    "time": "1시간 전",
+    "url": "https://www.yna.co.kr/view/AKR20261219000400071",
+    "title": "美비자 취득 더 어려워지나…\"이민국 전담팀이 심사 강화\"",
+    "summary": [
+      "(워싱턴=연합뉴스) 박성민 특파원 = 도널드 트럼프 미국 행정부가 전 세계에서 들어오는 미국 이민 비자 신청을 더욱 면밀히 심사하기 위해 유럽 ..."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n15a61921",
+    "category": "스포츠",
+    "source": "머니투데이",
+    "time": "1시간 전",
+    "url": "https://www.mt.co.kr/sports/2026/12/19/2026121820024373974",
+    "title": "스페인 '충격' 혹평 \"이강인, 그리즈만 축구화 닦아주는 수준... 이적료 아깝다\"",
+    "summary": [
+      "최근 소속팀 아틀레티코 마드리드에서 맹활약을 펼치고 있는 이강인(25)을 향해 스페인 현지 방송 패널들이 거친 혹평을 쏟아내며 논란이 일고 있다.",
+      "유망주 아르나우 오르티스의 국왕컵 4골 활약과 비교해 이강인의 입지와 몸값을 정면으로 비판한 것이다.",
+      "스페인 매체 '마르카'는 18일(한국시간) \"라디오 마르카의 프로그램 라 트리부 패널들이 디에고 시메오네 감독 체제에서 아틀레티코 선수들의 출전 기회를 놓고 토론을 벌였다\"며 \"진행자 라울 바렐라가."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n33db1e07",
+    "category": "경제",
+    "source": "아시아경제",
+    "time": "1시간 전",
+    "url": "https://view.asiae.co.kr/article/2026121712100003033",
+    "title": "[이 책 어때]은행이 무너질 때, 사람이 무너질 때",
+    "summary": [
+      "주방에서 일하다 무릎 관절 수술을 받은 사람이 서민금융통합지원센터를 찾아왔다.",
+      "일을 쉬는 동안 생활비가 떨어졌다.",
+      "아르바이트와 대출로 생활비를 충당하다 빚을 연체한 대학생도 그곳을 찾았다."
+    ],
+    "chips": [
+      "#금리",
+      "#교육"
+    ]
+  },
+  {
+    "id": "ncbf066c4",
+    "category": "경제",
+    "source": "아시아경제",
+    "time": "1시간 전",
+    "url": "https://view.asiae.co.kr/article/2026121711184057383",
+    "title": "[이 주의 책]투자자 케인스 外",
+    "summary": [
+      "투자자 케인스1920년, 존 메이너드 케인스는 독일 마르크와 프랑스 프랑의 가치 하락에 베팅했다가 투자조합의 자본금을 모두 날렸다.",
+      "1929년에는 원자재 투기에 매달리다 대공황을 맞아 재산의 80%를 잃었다.",
+      "거시경제학의 창시자로 알려진 케인스가 실은 20년 넘게 금융시장에서 투기와 투자를 반복한 실전 투자자였다는 사실은 낯설다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "nd8c2eadf",
+    "category": "경제",
+    "source": "아시아경제",
+    "time": "1시간 전",
+    "url": "https://view.asiae.co.kr/article/2026121715572385936",
+    "title": "[남산길 산책]증시 흔들리는데 마이애미는 뜨거웠다…미술시장의 달라진 공식",
+    "summary": [
+      "미술시장과 주식시장은 오랫동안 닮은꼴이면서도 시차를 두고 움직이는 거울이었다.",
+      "금융권과 미술계에서는 이른바 '부의 효과(Wealth Effect)'라는 공식이 통용돼 왔다.",
+      "주가가 오르면 자산이 불어난 투자자들이 아트페어로 향하고, 반대로 증시가 급락하면 현금을 확보하기 위해 지갑을 닫는 패턴이다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n016489d2",
+    "category": "사회",
+    "source": "연합뉴스",
+    "time": "1시간 전",
+    "url": "https://www.yna.co.kr/view/AKR20261218180300085",
+    "title": "버킹엄궁 심기 건드렸나…영국 '귀족 상원 폐지' 추진 후폭풍",
+    "summary": [
+      "(런던=연합뉴스) 김지연 특파원 = 앤디 버넘 영국 총리가 700여 년 만에 귀족 상원을 폐지하는 방안을 추진하겠다고 발표한 파장이 이어지고 있..."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n47615962",
+    "category": "스포츠",
+    "source": "머니투데이",
+    "time": "1시간 전",
+    "url": "https://www.mt.co.kr/sports/2026/12/19/2026121819331984067",
+    "title": "'(오)지환 선배 기억하나요' 글러브 받았던 KIA 후배, 이제 함께 잠실 내야 지킨다! LG 박민 \"2루·3루·유격수 모두 자신 있습니다\"",
+    "summary": [
+      "신인 시절 글러브를 선물해 준 대선배부터 군대에서 1년 6개월간 같은 방을 썼던 형까지.",
+      "프로 입단 후 처음으로 팀을 옮기는 박민(25·LG 트윈스)이 새로운 환경에 대한 걱정보다 설렘이 더 있었던 데에는 이유가 있었다.",
+      "LG는 18일 프리에이전트(FA) 자격을 통해 KIA 타이거즈로 이적한 홍창기(33)의 보상선수로 내야수 박민을 지명했다."
+    ],
+    "chips": [
+      "#환경"
+    ]
+  },
+  {
+    "id": "n2d61a832",
+    "category": "스포츠",
+    "source": "동아일보",
+    "time": "1시간 전",
+    "url": "https://www.donga.com/news/Sports/article/all/20261219/135229191/1",
+    "title": "KLPGA 유지나, 타이완 모바일 레이디스 오픈 우승",
+    "summary": [
+      "유지나가 한국여자프로골프(KLPGA)와 대만여자프로골프협회(TLPGA)가 공동 주관한 2026 타이완 모바일 레이디스 오픈(총상금 4억1000만원)에서 정상에 우뚝 섰다.유지나는 18일 대만 타이훵 골프클럽(파72)에서 벌어진 대회 최종 3라운드에서 4언더파 68타를 쳤다.최종 합계 15언더파 201타를 작성한 유지나는 9언더파 207타를 적어낸 2위 촐체바 웡그라스(태국)를 6타 차로 따돌리고 우승을 차지했다.2022년 KLPGA 정규투어에."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "nb7c85710",
+    "category": "스포츠",
+    "source": "동아일보",
+    "time": "1시간 전",
+    "url": "https://www.donga.com/news/Entertainment/article/all/20261219/135229188/1",
+    "title": "태연, 빨간 머리에 짙은 메이크업으로 파격 변신…몽환적 눈빛까지",
+    "summary": [
+      "소녀시대 태연이 빨간 머리로 파격 변신했다.지난 17일 태연은 자신의 사회관계망서비스(SNS) 계정에 여러 장의 사진을 게재했다.공개된 사진 속 태연은 차량 내부에서 턱에 손을 괸 포즈로 셀카를 촬영하는 모습이다.",
+      "그는 머리를 빨갛게 물들이고 여기에 스모키 화장을 더해 파격적인 스타일링을 선보였다.특히 무심한 듯 시크한 표정으로 몽환적인 분위기를 자아냈다.한편 태연은 오는 2027년 1월 15일부터 17일까지 서울 올림픽 체조경기장에서 단독 콘."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n86737575",
+    "category": "스포츠",
+    "source": "머니투데이",
+    "time": "1시간 전",
+    "url": "https://www.mt.co.kr/sports/2026/12/19/2026121818220118478",
+    "title": "승부처서 비예나 또.또. 막혔다! 셧아웃 충격패에 빛바랜 트리플크라운, 박철우 감독은 어떻게 바라봤나 [수원 현장]",
+    "summary": [
+      "외국인 주포 안드레스 비예나(33·등록명 비예나)의 트리플크라운에도 셧아웃 패배를 당했다.",
+      "그러나 박철우(41) 우리카드 감독은 결정적인 순간 에이스에게 공격을 맡긴 선택이 잘못됐다고 생각하지 않았다.",
+      "우리카드는 18일 경기 수원체육관에서 열린 한국전력과 2026~2027 HK흥국금융 V리그 남자부 정규리그 2라운드 원정 경기에서 세트 점수 0-3(24-26, 26-28, 17-25)으로 패했다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n0f476233",
+    "category": "사회",
+    "source": "동아일보",
+    "time": "1시간 전",
+    "url": "https://www.donga.com/news/Entertainment/article/all/20261219/135229184/1",
+    "title": "신인가수 주우재 “가수들 존경하기로”…앨범 발매 기념 음감회",
+    "summary": [
+      "가수로 데뷔한 모델 겸 방송인 주우재가 첫 앨범 발매 기념 음악 감상회를 열었다.18일 유튜브 채널 ‘오늘의 주우재’에는 주우재의 ‘나 가수 되고 싶어요’ 프로젝트 최종화가 공개됐다.앞서 가수 데뷔 프로젝트 ‘나 가수 되고 싶어요’ 콘텐츠를 통해 앨범을 준비한 주우재의 첫 EP 앨범 ‘마이 시트’(my seat)가 오늘 18일 발매됐다.",
+      "이를 기념하기 위한 음악 감상회가 열린 가운데, 10CM, 최유리, 김민석, 궤도 등이 함께했다.주우재는 음."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n8dcc9015",
+    "category": "사회",
+    "source": "동아일보",
+    "time": "1시간 전",
+    "url": "https://www.donga.com/news/Culture/article/all/20261219/135229181/1",
+    "title": "한고은 남편, 구운계란 200개 머리에 이고 촬영장 등장",
+    "summary": [
+      "배우 한고은의 남편 신영수가 아내를 위해 구운 계란 200개를 들고 방송국을 찾았다.한고은은 17일 유튜브 채널 ‘고은언니 한고은’에서 남편이 드라마 ‘가족관계증명서’ 촬영 현장을 찾은 모습을 보여줬다.신영수는 “아내 스케줄이 들쭉날쭉 대기도 길어서 한 번도 안 가봤다”고 했다.",
+      "이날 신영수는 구운계란 200개에 한고은이 얼굴이 그려진 스티커를 일일이 붙였다.",
+      "방송국에 도착한 그는 한고은을 만나자마자 입을 맞췄다.한고은은 “우리 신랑”이라며 동."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n0446891e",
+    "category": "경제",
+    "source": "아시아경제",
+    "time": "2시간 전",
+    "url": "https://view.asiae.co.kr/article/2026121823030819298",
+    "title": "한밤중 산후조리원 침입해 산모들 강제 추행한 30대 입건",
+    "summary": [
+      "새벽 시간 산후조리원에 침입해 산모들을 강제 추행한 30대 남성이 경찰에 붙잡혔다.",
+      "경남 양산경찰서는 30대 A 씨를 강제추행 혐의로 불구속 입건했다고 18일 밝혔다.",
+      "경찰에 따르면 A 씨는 이날 오전 3시 30분께 양산시의 한 산후조리원에 침입해 여러 호실을 돌며 잠을 자고 있던 산모들을 성추행한 혐의를 받는다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "nc2405e99",
+    "category": "경제",
+    "source": "연합뉴스(경제)",
+    "time": "3시간 전",
+    "url": "https://www.yna.co.kr/view/AKR20261218176200002",
+    "title": "\"한은·금융 공공기관 이전, 서울 금융허브 경쟁력 약화 우려\"",
+    "summary": [
+      "(서울=연합뉴스) 이도흔 기자 = 한국은행과 주요 금융 공공기관의 지방 이전이 금융기관 간 집적 효과를 약화시켜 서울의 국제금융허브 경쟁력에 부..."
+    ],
+    "chips": [
+      "#한은"
+    ]
+  },
+  {
+    "id": "n6114000e",
+    "category": "IT",
+    "source": "ZDNet Korea",
+    "time": "4시간 전",
+    "url": "https://zdnet.co.kr/view/?no=20261218212308",
+    "title": "'원익 계열사' 티엘아이, 원익디투아이 흡수합병 재추진",
+    "summary": [
+      "[지디넷코리아]티엘아이가 원익디투타이 흡수합병을 다시 추진한다고 18일 밝혔다.",
+      "티엘아이는 2025년 4월에도 흡수합병 계획을 발표했지만 같은 해 6월 철회했다.",
+      "철회 18개월 만에 다시 합병을 결정했다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n3d1ab12b",
+    "category": "IT",
+    "source": "ZDNet Korea",
+    "time": "4시간 전",
+    "url": "https://zdnet.co.kr/view/?no=20261218203410",
+    "title": "대덕전자, 반도체기판 5040억원 추가투자...올해만 1.8조원 투자발표",
+    "summary": [
+      "[지디넷코리아]반도체 기판업체 대덕전자가 '반도체 제품 생산설비와 부대시설' 확보에 5040억원을 투자한다고 18일 밝혔다.투자목적은 \"반도체 시장 수요 증가에 대응하기 위한 생산설비와 부대시설 투자\"다.",
+      "투자기간은 2030년 12월까지다.",
+      "대덕전자가 이번에 발표한 5040억원까지 올해 발표한 신규시설 투자 규모는 모두 1조 8290억원이다."
+    ],
+    "chips": [
+      "#반도체"
+    ]
+  },
+  {
+    "id": "nf742a134",
+    "category": "경제",
+    "source": "연합뉴스(경제)",
+    "time": "5시간 전",
+    "url": "https://www.yna.co.kr/view/AKR20261218173400051",
+    "title": "BNK경남은행장에 김태한 연임…BNK시스템 대표에 배진호",
+    "summary": [
+      "(부산=연합뉴스) = BNK금융지주가 BNK경남은행과 BNK시스템의 차기 대표이사 최종 후보를 확정했다."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n222a5ad0",
+    "category": "IT",
+    "source": "ZDNet Korea",
+    "time": "5시간 전",
+    "url": "https://zdnet.co.kr/view/?no=20261218200114",
+    "title": "국방혁신기술보안협회, 'K-RMF 실무교육' 내년 첫 개설",
+    "summary": [
+      "[지디넷코리아]국방혁신기술보안협회(회장 김승주)가 세종대 사이버안보연구소랑 공동으로 국방 사이버보안 위험관리제도(K-RMF) 실무 인력 양성에 나선다.",
+      "내년 2월 ‘K-RMF 실무교육’ 1기를 세종대에서 연다.",
+      "현재 수강생을 모집하고 있다.'K-RMF'는 국방정보시스템과 소프트웨어가 내장된 무기체계·전력지원체계의 사이버보안 위험을 소요기획부터 폐기까지 전 수명주기에 걸쳐 관리하는 제도다."
+    ],
+    "chips": [
+      "#채용",
+      "#교육"
+    ]
+  },
+  {
+    "id": "nfbdfddb9",
+    "category": "IT",
+    "source": "ZDNet Korea",
+    "time": "5시간 전",
+    "url": "https://zdnet.co.kr/view/?no=20261218194131",
+    "title": "건강정보 방송인 줄 알았는데 홈쇼핑 광고…방미통위, 연계편성 규제 강화 검토",
+    "summary": [
+      "[지디넷코리아]건강정보 프로그램에서 특정 식품이나 성분의 효능을 강조한 뒤 홈쇼핑에서 관련 상품을 판매하는 연계편성 관행을 개선해야 한다는 목소리가 커지고 있다.",
+      "특히 고령 시청자가 방송과 전문가에 대한 신뢰를 바탕으로 상품을 구매하는 과정에서 경제적 피해는 물론 건강권까지 침해받을 수 있다는 지적이다.방송미디어통신위원회(방미통위)는 사업자의 자율규제를 유도하는 동시에 방송미디어통신심의위원회(방미심위)와의 심의 협력을 강화하고 관련 법·제도 개."
+    ],
+    "chips": [
+      "#정책",
+      "#의료"
+    ]
+  },
+  {
+    "id": "ne503abc4",
+    "category": "경제",
+    "source": "연합뉴스(경제)",
+    "time": "5시간 전",
+    "url": "https://www.yna.co.kr/view/AKR20261218171000008",
+    "title": "VIP운용 \"법원, 대원산업 장부 열람 가처분 일부 인용\"",
+    "summary": [
+      "(서울=연합뉴스) 강수지 기자 = VIP자산운용은 18일 대원산업[005710]을 상대로 낸 회계장부 등 열람·등사 가처분 신청을 수원지방법원 ..."
     ],
     "chips": [
       "#뉴스"
@@ -397,7 +545,7 @@ window.NEWS_DB = [
     "id": "n77832653",
     "category": "경제",
     "source": "연합뉴스(경제)",
-    "time": "6분 전",
+    "time": "5시간 전",
     "url": "https://www.yna.co.kr/view/AKR20261218169800002",
     "title": "[인사] 우리금융그룹",
     "summary": [],
@@ -406,231 +554,84 @@ window.NEWS_DB = [
     ]
   },
   {
-    "id": "n697b1d95",
-    "category": "사회",
-    "source": "조선일보",
-    "time": "7분 전",
-    "url": "https://www.chosun.com/entertainments/broadcast/2026/12/18/GQYTQMRYMRSDQZRVHBQTMNJVGA/",
-    "title": "‘재혼’ 오윤아, 자립청년 위해 기부 바자회 “입던 옷까지 판매..사이즈 작아 문제”(Oh!윤아)",
-    "summary": [
-      "[OSEN=임혜영 기자] 오윤아가 기부를 위해 바자회에 참여했다.18일 유튜브 채널 ‘Oh!윤아’에는 ‘언니가 싸게 팔잖아~ 바자회 판매왕 오윤아’라는 영상이 게재됐다.이날 오윤아는 자립준비청년들을 도와주고 기부하는 바자회에 참여했다.",
-      "이는 신애라가 주축으로 하는 바자회로, 전인화, 최지우, 윤유선, 지소연 등 배우들도 많이 방문했다고 덧붙였다.오윤아는 바."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "nf6c5e2cc",
-    "category": "사회",
-    "source": "머니투데이",
-    "time": "7분 전",
-    "url": "https://www.mt.co.kr/society/2026/12/18/2026121818074742299",
-    "title": "특검, '선거장비 남품 비리' 관련 선관위 직원 2명 구속영장 청구",
-    "summary": [
-      "투표용지 부족 사태와 선거 장비 납품 비리 의혹을 수사하는 선거관리위원회 특검팀이 중앙선거관리위원회 전·현직 직원 2명의 신병 확보에 나섰다.",
-      "선관위 특검팀은 18일 오후 5시30분 쯤 선거 장비 납품 관련 업무를 담당한 중앙선관위 전·현직 5급 공무원 2명에 대해 구속영장을 청구했다고 밝혔다.",
-      "두 사람에게는 각각 특정경제범죄 가중처벌 등에 관한 법률 위반(배임), 허위공문서 작성·행사, 공무상비밀누설, 입찰방해 혐의가 적용됐다."
-    ],
-    "chips": [
-      "#정치"
-    ]
-  },
-  {
-    "id": "ncb40f8ca",
-    "category": "사회",
-    "source": "뉴시스",
-    "time": "9분 전",
-    "url": "https://www.newsis.com/view/NISX20261218_0003915683",
-    "title": "'올해 4명 사망' 인천 정신병원서 환자간 폭행 '의식불명'",
-    "summary": [
-      "[인천=뉴시스] 전예준 기자 = 올해 1월부터 6월까지 입원환자 4명이 사망한 인천 미추홀구 한 정신병원에서 20대 환자가 60대 환자를 폭행했다는 신고가 접수돼 경찰이 수사에 나섰다.",
-      "18일 인천경찰청 광역범죄수사대에 따르면 피해자인 A(60대)씨의 가족은 지난 14일 국민신문고를 통해 관련 신고를 접수했고 인천청 광수대에 사건이 배당됐다.",
-      "A씨는 지난 3일 밤 이 병원에서 B(20대)씨에게 머리를 맞아 뇌출혈로 쓰러져 의식을 되찾지 못하고."
-    ],
-    "chips": [
-      "#의료"
-    ]
-  },
-  {
-    "id": "n1bc4ca0d",
-    "category": "경제",
-    "source": "머니투데이",
-    "time": "9분 전",
-    "url": "https://www.mt.co.kr/finance/2026/12/18/2026121819235041621",
-    "title": "[인사]우리금융지주·우리은행",
-    "summary": [
-      "◆우리금융지주 <승진> ▷ 부사장 △전략부문 양기현 △경영지원부문 박제성 △브랜드부문 이정섭 △소비자보호부문 오지영 △홍보실 김익중 ▷ 본부장 △전략기획부 조가창 △회계부 이동익 <전보> ▷ 부사장 △리스크관리부문 김지일 ▷ 상무 △성장지원부문 고원명 <신임> ▷ 상무 △정보보호센터 박진호 ◆우리은행 <승진> ▷ 부행장 △기관그룹 박성민 △금융소비자보호그룹 한오현 △브랜드전략그룹 이정섭 △HR그룹 김병규 △홍보실 김익중 ▷ 상무 △연금신탁그룹."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n22b9762b",
-    "category": "사회",
-    "source": "아시아경제",
-    "time": "10분 전",
-    "url": "https://view.asiae.co.kr/article/2026121819421553056",
-    "title": "[단독]\"주민번호도 털렸다\" 경희대 개인정보 유출…사고 일주일 만에 통지",
-    "summary": [
-      "경희대학교에서 주민등록번호를 포함한 광범위한 개인정보 유출 사고가 발생했다.",
-      "학교 측은 사고 발생 나흘 만에 유출 정황을 파악하고, 사흘이 더 지난 뒤에야 피해자들에게 이메일로 사고 사실을 알렸다.",
-      "재학생뿐 아니라 졸업생과 외국인 유학생까지 피해 대상에 포함된 것으로 알려졌다."
-    ],
-    "chips": [
-      "#교육"
-    ]
-  },
-  {
-    "id": "n4be08248",
-    "category": "스포츠",
-    "source": "머니투데이",
-    "time": "11분 전",
-    "url": "https://www.mt.co.kr/sports/2026/12/18/2026121818223087194",
-    "title": "\"제 첫 가을야구, KIA에서 해서 좋았습니다\" 떠나는 100억 FA 보상선수의 진심 \"광주는 제2의 고향... 정말 감사합니다\" [인터뷰]",
-    "summary": [
-      "고등학교를 졸업하고 처음으로 가족 곁을 떠나 생활한 도시였다.",
-      "프로야구 선수로서 첫 안타와 첫 홈런, 첫 가을야구의 기쁨을 모두 KIA에서 경험했다.",
-      "박민(25·LG 트윈스)에게 광주는 어느덧 제2의 고향이 돼 있었다."
-    ],
-    "chips": [
-      "#KBO",
-      "#교육"
-    ]
-  },
-  {
-    "id": "nd512edb0",
-    "category": "사회",
-    "source": "동아일보",
-    "time": "11분 전",
-    "url": "https://www.donga.com/news/Politics/article/all/20261218/135227964/1",
-    "title": "장동혁, 한동훈 겨냥해 “尹 비방글, IP 하나로 계정 8개 접속…전담팀 있었을 것”",
-    "summary": [
-      "국민의힘 장동혁 대표가 18일 무소속 한동훈 의원의 제명 이유가 된 ‘당원게시판 사건’과 관련해 당시 윤석열 대통령 부부를 비난하는 내용의 글을 작성한 계정이 기존에 공개된 한 의원 가족 명의 5개 외에 3개가 더 있다고 밝혔다.",
-      "장 대표는 이 제3자 명의 계정을 포함해 8개의 계정이 동일한 인터넷주소(IP)로 접속했다며 글 작성을 전담하는 인력이나 팀이 있었을 가능성을 제기했다.장 대표는 이날 유튜브와 언론공지를 통해 “해당 고정 IP를 통해."
-    ],
-    "chips": [
-      "#정치"
-    ]
-  },
-  {
-    "id": "n288713b5",
-    "category": "사회",
-    "source": "뉴시스",
-    "time": "12분 전",
-    "url": "https://www.newsis.com/view/NISX20261218_0003915337",
-    "title": "박은영, 하석진 닮은 꼴 남편 자랑에 윤남노 \"지석진 닮아\"",
-    "summary": [
-      "[서울=뉴시스] 남정현 기자 = 박은영 셰프가 남편을 향한 애정을 드러냈다.",
-      "19일 오후 방송되는 JTBC '아는 형님'에 셰프 윤나라·윤남노·박은영이 찾아온다.",
-      "이날 박은영은 \"배우 하석진을 실제로 보고 내 남편인 줄 알고 안길 뻔했다\"며 남편이 하석진 닮은꼴이라고 밝힌다."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n2a6384ad",
-    "category": "스포츠",
-    "source": "조선일보",
-    "time": "12분 전",
-    "url": "https://www.chosun.com/sports/baseball/2026/12/18/MQ3WKNDCG4ZDOOLEGQ4GGZJVMM/",
-    "title": "'야구를 그만하겠다'는 말을 꺼내기까지 29년 걸렸다…20년 삼성맨 백정현이 끝내 쓰지 못한 작별 편지",
-    "summary": [
-      "[OSEN=손찬익 기자] 야구를 시작한 뒤 그만하겠다는 말을 꺼내기까지 29년이 걸렸다.",
-      "막상 현역 생활을 마무리하고 팬들에게 마지막 인사를 전하려니 좀처럼 글이 써지지 않았다.",
-      "며칠간 고민한 끝에 그 이유를 알게 됐다."
-    ],
-    "chips": [
-      "#KBO"
-    ]
-  },
-  {
-    "id": "n5f4adf60",
+    "id": "n5c526901",
     "category": "IT",
-    "source": "연합뉴스(경제)",
-    "time": "14분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261218164200008",
-    "title": "DI동일 \"미국 법인 주식 162억원어치 취득…지분율 9.7%\"",
+    "source": "조선비즈IT",
+    "time": "7시간 전",
+    "url": "https://biz.chosun.com/it-science/ict/2026/12/18/GH4PQUGKPZAVHGFO3YK4FFNWRA/",
+    "title": "레드햇, 기업 양자내성암호 전환 지원… 준비도 무료 진단 서비스 출시",
     "summary": [
-      "(서울=연합뉴스) 코스피 상장사 DI동일[001530]은 미국의 피지컬 AI 로봇(자동 조리로봇) 개발 및 판매 업체(Aniai)의 주식 82만..."
+      "레드햇, 기업 양자내성암호 전환 지원… 준비도 무료 진단 서비스 출시."
+    ],
+    "chips": [
+      "#뉴스"
+    ]
+  },
+  {
+    "id": "n75aa0dac",
+    "category": "IT",
+    "source": "조선비즈IT",
+    "time": "8시간 전",
+    "url": "https://biz.chosun.com/it-science/ict/2026/12/18/O6BP3RVZPNEYXIHCHWSRHJW63M/",
+    "title": "삼성전자, 연말 멕시코 오븐 생산라인 철수… TV 사업 집중",
+    "summary": [
+      "삼성전자, 연말 멕시코 오븐 생산라인 철수… TV 사업 집중."
+    ],
+    "chips": [
+      "#삼성전자"
+    ]
+  },
+  {
+    "id": "nd501b1d2",
+    "category": "IT",
+    "source": "조선비즈IT",
+    "time": "8시간 전",
+    "url": "https://biz.chosun.com/it-science/ict/2026/12/18/7RY6SDLZVBAGXPNVPFUWCGSUXQ/",
+    "title": "삼성전자, 올해 D램 점유율 38% 전망… 1년 만에 1위 탈환",
+    "summary": [
+      "삼성전자, 올해 D램 점유율 38% 전망… 1년 만에 1위 탈환."
+    ],
+    "chips": [
+      "#삼성전자"
+    ]
+  },
+  {
+    "id": "ndb41a510",
+    "category": "IT",
+    "source": "조선비즈IT",
+    "time": "8시간 전",
+    "url": "https://biz.chosun.com/it-science/ict/2026/12/18/PG2KLS4FFJGNFNBCTLCTK24AWM/",
+    "title": "애니플러스, 국내 웹툰 IP·제작사 15곳과 AI 애니메이션 공동 제작",
+    "summary": [
+      "애니플러스, 국내 웹툰 IP·제작사 15곳과 AI 애니메이션 공동 제작."
     ],
     "chips": [
       "#AI"
     ]
   },
   {
-    "id": "n23eb2165",
-    "category": "IT",
-    "source": "연합뉴스(경제)",
-    "time": "14분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261218164800008",
-    "title": "DI동일 \"계열사 디아이로보틱스 주식 27억원에 추가취득\"",
-    "summary": [
-      "(서울=연합뉴스) 코스피 상장사 DI동일[001530]은 피지컬 AI·휴머노이드 로봇 위탁생산(EMS/ODM) 계열사 디아이로보틱스의 주식 53..."
-    ],
-    "chips": [
-      "#AI"
-    ]
-  },
-  {
-    "id": "n62da21e0",
-    "category": "경제",
-    "source": "연합뉴스(경제)",
-    "time": "14분 전",
-    "url": "https://www.yna.co.kr/view/AKR20261218162800008",
-    "title": "DI동일, 100억원 제3자배정 유상증자",
-    "summary": [
-      "(서울=연합뉴스) 코스피 상장사 DI동일[001530]은 타법인증권취득자금 등 약 100억원을 조달하고자 제3자배정 유상증자를 결정했다고 18일..."
-    ],
-    "chips": [
-      "#뉴스"
-    ]
-  },
-  {
-    "id": "n1860ccc7",
+    "id": "n479330b7",
     "category": "사회",
-    "source": "뉴시스",
-    "time": "14분 전",
-    "url": "https://www.newsis.com/view/NISX20261218_0003915681",
-    "title": "\"노사 갈등 해법있나\"…대전시교육청 노사관계 자체연수",
+    "source": "한겨레",
+    "time": "방금 전",
+    "url": "https://www.hani.co.kr/arti/international/europe/1292702.html",
+    "title": "독일 연방상원, ‘대안당 해산 검토그룹 구성 촉구’ 결의안 통과",
     "summary": [
-      "[대전=뉴시스]유순상 기자 = 대전시교육청이 노사관계 이해를 높이고 다양한 갈등상황 대응 역량을 높이는 자리를 마련했다.",
-      "시교육청은 18일 대전 선샤인호텔에서 오석진 교육감과 본청 및 교육지원청 사무관 이상 일반직 관리자 등이 참석한 가운데 '공무원 노사관계 자체연수'를 실시했다.",
-      "공공부문에서도 지속적으로 노동조합과의 협의·교섭 및 갈등 사안이 증가하고 있어 마련했다."
-    ],
-    "chips": [
-      "#교육"
-    ]
-  },
-  {
-    "id": "nc6c62c8d",
-    "category": "스포츠",
-    "source": "동아일보",
-    "time": "14분 전",
-    "url": "https://www.donga.com/news/list/article/all/20261218/135228468/2",
-    "title": "지커, 동탄 롯데백화점서 전기 SUV ‘7X’ 팝업 운영",
-    "summary": [
-      "에이치모빌리티지케이가 18일부터 27일까지 경기 화성시 동탄 롯데백화점 1층 명품관 중앙 광장에서 전기 스포츠유틸리티차 ‘7X’ 팝업스토어를 운영한다.이번 행사에는 7X 울트라 트림 2대가 전시된다.",
-      "방문객은 차량의 디자인과 실내 공간, 편의 사양 등을 살펴보고 현장 세일즈 컨설턴트에게 구매 상담을 받을 수 있다.현장 상담 및 고객 등록을 마친 방문객에게는 브랜드 보냉 머그컵을 증정한다.",
-      "계약 고객에게는 스파클링 와인을 제공할 예정이다."
+      "독일 연방상원, ‘대안당 해산 검토그룹 구성 촉구’ 결의안 통과."
     ],
     "chips": [
       "#뉴스"
     ]
   },
   {
-    "id": "n56e96bbd",
-    "category": "스포츠",
-    "source": "머니투데이",
-    "time": "15분 전",
-    "url": "https://www.mt.co.kr/sports/2026/12/18/2026121818545857007",
-    "title": "'와' 류현진·마에다 만났다! 그것도 韓에서→아내들까지 함께한 다저스 절친의 만남 \"다시 봐서 반가워\"",
+    "id": "nff56c536",
+    "category": "사회",
+    "source": "한겨레",
+    "time": "방금 전",
+    "url": "https://www.hani.co.kr/arti/culture/book/1292701.html",
+    "title": "수녀·신부·스님과 시인·소설가 한데 모여 ‘님의 침묵’ 낭독회",
     "summary": [
-      "메이저리그(MLB) LA 다저스에서 한솥밥을 먹었던 류현진(39·한화 이글스)과 마에다 겐타(38·라쿠텐 골든이글스)가 한국에서 재회한 것으로 보인다.",
-      "류현진의 아내 배지현(39) 전 아나운서는 18일 오후 자신의 사회관계망서비스(SNS)를 통해 두 선수의 만남이 담긴 사진을 공개했다.",
-      "사진 속 류현진과 마에다는 국내 유명 베이글 전문점인 런던 베이글 뮤지엄 앞에서 다정하게 어깨를 맞댄 채 카메라를 바라보고 있다."
+      "수녀·신부·스님과 시인·소설가 한데 모여 ‘님의 침묵’ 낭독회."
     ],
     "chips": [
       "#뉴스"
@@ -643,20 +644,20 @@ window.KEYWORD_TOP = [
   {
     "rank": 1,
     "tag": "뉴스",
-    "mentions": "2200건",
-    "trend": "+235%"
+    "mentions": "4280건",
+    "trend": "+555%"
   },
   {
     "rank": 2,
     "tag": "AI",
-    "mentions": "2070건",
-    "trend": "+215%"
+    "mentions": "1420건",
+    "trend": "+115%"
   },
   {
     "rank": 3,
-    "tag": "반도체",
-    "mentions": "1550건",
-    "trend": "+135%"
+    "tag": "수출",
+    "mentions": "1160건",
+    "trend": "+75%"
   }
 ];
 // ====AUTO-GENERATED-END====
